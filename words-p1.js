@@ -1,0 +1,75 @@
+// 歌德 A1+A2 完整词库 - Part 1: 词组分类 + A-B
+const W1 = [
+// === 职业 Berufe ===
+{de:"der Angestellte",zh:"职员",pos:"n"},{de:"der Arzt",zh:"医生",pos:"n"},{de:"die Ärztin",zh:"女医生",pos:"n"},
+{de:"der Auszubildende",zh:"学徒",pos:"n"},{de:"der Autor",zh:"作者",pos:"n"},{de:"der Babysitter",zh:"保姆",pos:"n"},
+{de:"der Bäcker",zh:"面包师",pos:"n"},{de:"der Doktor",zh:"博士/医生",pos:"n"},{de:"der Fahrer",zh:"司机",pos:"n"},
+{de:"der Friseur",zh:"理发师",pos:"n"},{de:"der Handwerker",zh:"手工匠",pos:"n"},{de:"der Hausmann",zh:"家庭主夫",pos:"n"},
+{de:"die Hausfrau",zh:"家庭主妇",pos:"n"},{de:"der Journalist",zh:"记者",pos:"n"},{de:"der Kaufmann",zh:"商人",pos:"n"},
+{de:"der Kellner",zh:"服务员",pos:"n"},{de:"der Koch",zh:"厨师",pos:"n"},{de:"der Krankenpfleger",zh:"护士(男)",pos:"n"},
+{de:"die Krankenschwester",zh:"护士(女)",pos:"n"},{de:"der Künstler",zh:"艺术家",pos:"n"},{de:"der Lehrer",zh:"老师",pos:"n"},
+{de:"die Lehrerin",zh:"女老师",pos:"n"},{de:"der Mechaniker",zh:"技工",pos:"n"},{de:"das Model",zh:"模特",pos:"n"},
+{de:"der Musiker",zh:"音乐家",pos:"n"},{de:"der Polizist",zh:"警察",pos:"n"},{de:"der Rentner",zh:"退休者",pos:"n"},
+{de:"der Sänger",zh:"歌手",pos:"n"},{de:"der Schauspieler",zh:"演员",pos:"n"},{de:"der Techniker",zh:"技术员",pos:"n"},
+{de:"der Verkäufer",zh:"售货员",pos:"n"},
+// === 家庭 Familie ===
+{de:"der Bruder",zh:"兄弟",pos:"n"},{de:"der Cousin",zh:"表兄弟",pos:"n"},{de:"die Cousine",zh:"表姐妹",pos:"n"},
+{de:"die Eltern",zh:"父母",pos:"n"},{de:"der Enkel",zh:"孙子",pos:"n"},{de:"die Enkelin",zh:"孙女",pos:"n"},
+{de:"die Geschwister",zh:"兄弟姐妹",pos:"n"},{de:"die Großeltern",zh:"祖父母",pos:"n"},{de:"die Großmutter",zh:"祖母",pos:"n"},
+{de:"der Großvater",zh:"祖父",pos:"n"},{de:"das Kind",zh:"孩子",pos:"n"},{de:"die Mutter",zh:"母亲",pos:"n"},
+{de:"der Onkel",zh:"叔叔",pos:"n"},{de:"die Schwester",zh:"姐妹",pos:"n"},{de:"der Sohn",zh:"儿子",pos:"n"},
+{de:"die Tante",zh:"阿姨",pos:"n"},{de:"die Tochter",zh:"女儿",pos:"n"},{de:"der Vater",zh:"父亲",pos:"n"},
+{de:"die Verwandte",zh:"亲戚",pos:"n"},
+// === 婚姻状态 ===
+{de:"ledig",zh:"未婚的",pos:"adj"},{de:"verheiratet",zh:"已婚的",pos:"adj"},{de:"getrennt",zh:"分居的",pos:"adj"},
+{de:"geschieden",zh:"离婚的",pos:"adj"},
+// === 颜色 Farben ===
+{de:"blau",zh:"蓝色的",pos:"adj"},{de:"braun",zh:"棕色的",pos:"adj"},{de:"gelb",zh:"黄色的",pos:"adj"},
+{de:"grau",zh:"灰色的",pos:"adj"},{de:"grün",zh:"绿色的",pos:"adj"},{de:"lila",zh:"紫色的",pos:"adj"},
+{de:"orange",zh:"橙色的",pos:"adj"},{de:"rosa",zh:"粉色的",pos:"adj"},{de:"rot",zh:"红色的",pos:"adj"},
+{de:"schwarz",zh:"黑色的",pos:"adj"},{de:"weiß",zh:"白色的",pos:"adj"},
+// === 方向 ===
+{de:"der Norden",zh:"北方",pos:"n"},{de:"der Süden",zh:"南方",pos:"n"},{de:"der Osten",zh:"东方",pos:"n"},{de:"der Westen",zh:"西方",pos:"n"},
+// === 国家 ===
+{de:"Deutschland",zh:"德国",pos:"n"},{de:"Österreich",zh:"奥地利",pos:"n"},{de:"die Schweiz",zh:"瑞士",pos:"n"},
+{de:"Europa",zh:"欧洲",pos:"n"},{de:"deutsch",zh:"德国的/德语的",pos:"adj"},{de:"europäisch",zh:"欧洲的",pos:"adj"},
+// === 学校 Schule ===
+{de:"das Abitur",zh:"高中毕业考试",pos:"n"},{de:"der Direktor",zh:"校长",pos:"n"},{de:"die Hausaufgabe",zh:"家庭作业",pos:"n"},
+{de:"die Klasse",zh:"班级",pos:"n"},{de:"die Klassenfahrt",zh:"班级旅行",pos:"n"},{de:"das Sekretariat",zh:"秘书处",pos:"n"},
+{de:"der Stundenplan",zh:"课程表",pos:"n"},{de:"die Biologie",zh:"生物",pos:"n"},{de:"die Chemie",zh:"化学",pos:"n"},
+{de:"die Mathematik",zh:"数学",pos:"n"},{de:"die Physik",zh:"物理",pos:"n"},{de:"die Geschichte",zh:"历史",pos:"n"},
+{de:"die Kunst",zh:"艺术",pos:"n"},{de:"die Musik",zh:"音乐",pos:"n"},{de:"der Sport",zh:"体育",pos:"n"},
+{de:"die Religion",zh:"宗教",pos:"n"},{de:"die Geografie",zh:"地理",pos:"n"},
+// === 时间 Zeit ===
+{de:"der Frühling",zh:"春天",pos:"n"},{de:"der Sommer",zh:"夏天",pos:"n"},{de:"der Herbst",zh:"秋天",pos:"n"},
+{de:"der Winter",zh:"冬天",pos:"n"},{de:"der Januar",zh:"一月",pos:"n"},{de:"der Februar",zh:"二月",pos:"n"},
+{de:"der März",zh:"三月",pos:"n"},{de:"der April",zh:"四月",pos:"n"},{de:"der Mai",zh:"五月",pos:"n"},
+{de:"der Juni",zh:"六月",pos:"n"},{de:"der Juli",zh:"七月",pos:"n"},{de:"der August",zh:"八月",pos:"n"},
+{de:"der September",zh:"九月",pos:"n"},{de:"der Oktober",zh:"十月",pos:"n"},{de:"der November",zh:"十一月",pos:"n"},
+{de:"der Dezember",zh:"十二月",pos:"n"},{de:"der Montag",zh:"星期一",pos:"n"},{de:"der Dienstag",zh:"星期二",pos:"n"},
+{de:"der Mittwoch",zh:"星期三",pos:"n"},{de:"der Donnerstag",zh:"星期四",pos:"n"},{de:"der Freitag",zh:"星期五",pos:"n"},
+{de:"der Samstag",zh:"星期六",pos:"n"},{de:"der Sonntag",zh:"星期日",pos:"n"},{de:"das Wochenende",zh:"周末",pos:"n"},
+{de:"der Tag",zh:"天",pos:"n"},{de:"der Morgen",zh:"早晨",pos:"n"},{de:"der Vormittag",zh:"上午",pos:"n"},
+{de:"der Mittag",zh:"中午",pos:"n"},{de:"der Nachmittag",zh:"下午",pos:"n"},{de:"der Abend",zh:"晚上",pos:"n"},
+{de:"die Nacht",zh:"夜晚",pos:"n"},{de:"die Mitternacht",zh:"午夜",pos:"n"},{de:"die Sekunde",zh:"秒",pos:"n"},
+{de:"die Minute",zh:"分钟",pos:"n"},{de:"die Stunde",zh:"小时",pos:"n"},{de:"die Woche",zh:"周",pos:"n"},
+{de:"der Monat",zh:"月",pos:"n"},{de:"das Jahr",zh:"年",pos:"n"},{de:"täglich",zh:"每天的",pos:"adv"},
+{de:"morgens",zh:"在早上",pos:"adv"},{de:"mittags",zh:"在中午",pos:"adv"},{de:"abends",zh:"在晚上",pos:"adv"},
+{de:"nachts",zh:"在夜里",pos:"adv"},
+// === 节日 ===
+{de:"der Karneval",zh:"狂欢节",pos:"n"},{de:"Ostern",zh:"复活节",pos:"n"},{de:"Weihnachten",zh:"圣诞节",pos:"n"},
+{de:"Silvester",zh:"除夕",pos:"n"},{de:"Neujahr",zh:"新年",pos:"n"},
+// === 数字 ===
+{de:"eins",zh:"一",pos:"num"},{de:"zwei",zh:"二",pos:"num"},{de:"drei",zh:"三",pos:"num"},{de:"vier",zh:"四",pos:"num"},
+{de:"fünf",zh:"五",pos:"num"},{de:"sechs",zh:"六",pos:"num"},{de:"sieben",zh:"七",pos:"num"},{de:"acht",zh:"八",pos:"num"},
+{de:"neun",zh:"九",pos:"num"},{de:"zehn",zh:"十",pos:"num"},{de:"elf",zh:"十一",pos:"num"},{de:"zwölf",zh:"十二",pos:"num"},
+{de:"dreizehn",zh:"十三",pos:"num"},{de:"vierzehn",zh:"十四",pos:"num"},{de:"fünfzehn",zh:"十五",pos:"num"},
+{de:"sechzehn",zh:"十六",pos:"num"},{de:"siebzehn",zh:"十七",pos:"num"},{de:"achtzehn",zh:"十八",pos:"num"},
+{de:"neunzehn",zh:"十九",pos:"num"},{de:"zwanzig",zh:"二十",pos:"num"},{de:"dreißig",zh:"三十",pos:"num"},
+{de:"vierzig",zh:"四十",pos:"num"},{de:"fünfzig",zh:"五十",pos:"num"},{de:"sechzig",zh:"六十",pos:"num"},
+{de:"siebzig",zh:"七十",pos:"num"},{de:"achtzig",zh:"八十",pos:"num"},{de:"neunzig",zh:"九十",pos:"num"},
+{de:"hundert",zh:"一百",pos:"num"},{de:"tausend",zh:"一千",pos:"num"},{de:"eine Million",zh:"一百万",pos:"num"},
+// === 缩写 ===
+{de:"circa",zh:"大约",pos:"adv"},{de:"das heißt",zh:"也就是说",pos:"phr"},{de:"und so weiter",zh:"等等",pos:"phr"},
+{de:"zum Beispiel",zh:"例如",pos:"phr"},
+];

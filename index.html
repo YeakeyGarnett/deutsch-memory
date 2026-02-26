@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>德语病毒记忆 | Deutsch A2</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: #0a0a0a;
+  color: #e0e0e0;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  overflow: hidden;
+}
+.top-bar {
+  position: fixed; top: 0; left: 0; right: 0;
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 12px 20px;
+  background: rgba(10,10,10,0.95);
+  border-bottom: 1px solid #222;
+  font-size: 13px; color: #888;
+  z-index: 10;
+}
+.top-bar .stats span { margin-left: 16px; }
+.top-bar .stats .highlight { color: #4ecdc4; font-weight: 600; }
+.top-bar .controls { display: flex; gap: 8px; }
+.top-bar button {
+  background: #1a1a1a; border: 1px solid #333; color: #aaa;
+  padding: 4px 10px; border-radius: 6px; font-size: 12px; cursor: pointer;
+}
+.top-bar button:hover { border-color: #4ecdc4; color: #4ecdc4; }
+.top-bar button.active { border-color: #4ecdc4; color: #4ecdc4; background: #1a2a28; }
+
+.card-area {
+  display: flex; flex-direction: column; align-items: center;
+  justify-content: center; flex: 1; width: 100%; padding: 80px 20px 160px;
+}
+.level-badge {
+  font-size: 12px; color: #666; margin-bottom: 16px;
+  letter-spacing: 2px; text-transform: uppercase;
+}
+.level-badge .lv { color: #4ecdc4; font-weight: 600; }
+.word {
+  font-size: clamp(48px, 10vw, 80px);
+  font-weight: 700; color: #fff;
+  text-align: center; line-height: 1.2;
+  margin-bottom: 20px;
+  transition: opacity 0.3s;
+}
+.translation {
+  font-size: clamp(20px, 4vw, 32px);
+  color: #888; text-align: center;
+  margin-bottom: 8px;
+  transition: opacity 0.3s;
+}
+.article {
+  font-size: 14px; color: #555;
+  margin-bottom: 24px;
+}
+.play-status {
+  font-size: 14px; color: #555;
+  height: 24px; margin-bottom: 20px;
+  transition: color 0.3s;
+}
+.play-status.playing { color: #4ecdc4; }
+
+.player {
+  display: flex; align-items: center; gap: 12px; margin-bottom: 32px;
+}
+.player button {
+  width: 48px; height: 48px; border-radius: 50%;
+  border: 2px solid #333; background: #111;
+  color: #e0e0e0; font-size: 20px; cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  transition: all 0.2s;
+}
+.player button:hover { border-color: #4ecdc4; color: #4ecdc4; }
+.player button.playing { border-color: #4ecdc4; color: #4ecdc4; animation: pulse 1s infinite; }
+.player .speed {
+  font-size: 13px; color: #666; min-width: 40px; text-align: center;
+}
+
+@keyframes pulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(78,205,196,0.3); }
+  50% { box-shadow: 0 0 0 8px rgba(78,205,196,0); }
+}
+
+.actions {
+  position: fixed; bottom: 0; left: 0; right: 0;
+  display: flex; gap: 12px; padding: 20px;
+  background: rgba(10,10,10,0.95);
+  border-top: 1px solid #222;
+  justify-content: center;
+}
+.actions button {
+  flex: 1; max-width: 200px; padding: 16px 24px;
+  border: 2px solid; border-radius: 12px;
+  font-size: 16px; font-weight: 600; cursor: pointer;
+  transition: all 0.2s;
+}
+.btn-forget {
+  background: rgba(255,107,107,0.1); border-color: #ff6b6b; color: #ff6b6b;
+}
+.btn-forget:hover { background: rgba(255,107,107,0.2); }
+.btn-next {
+  background: rgba(78,205,196,0.1); border-color: #4ecdc4; color: #4ecdc4;
+}
+.btn-next:hover { background: rgba(78,205,196,0.2); }
+.btn-skip {
+  background: rgba(150,150,150,0.1); border-color: #555; color: #888;
+  flex: 0.5;
+}
+
+.progress-bar {
+  position: fixed; top: 48px; left: 0; right: 0; height: 3px;
+  background: #1a1a1a;
+}
+.progress-bar .fill {
+  height: 100%; background: #4ecdc4;
+  transition: width 0.5s ease;
+}
+
+.empty-state {
+  text-align: center; color: #666;
+}
+.empty-state h2 { color: #4ecdc4; margin-bottom: 12px; font-size: 24px; }
+.empty-state p { margin-bottom: 8px; }
+.empty-state button {
+  margin-top: 20px; padding: 12px 32px;
+  background: #4ecdc4; color: #0a0a0a; border: none;
+  border-radius: 8px; font-size: 16px; font-weight: 600; cursor: pointer;
+}
+
+.settings-overlay {
+  display: none; position: fixed; inset: 0;
+  background: rgba(0,0,0,0.8); z-index: 100;
+  align-items: center; justify-content: center;
+}
+.settings-overlay.show { display: flex; }
+.settings-panel {
+  background: #1a1a1a; border: 1px solid #333;
+  border-radius: 16px; padding: 24px; width: 90%; max-width: 400px;
+}
+.settings-panel h3 { color: #4ecdc4; margin-bottom: 16px; }
+.setting-row {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 12px 0; border-bottom: 1px solid #222;
+}
+.setting-row label { color: #aaa; font-size: 14px; }
+.setting-row input[type=range] { width: 120px; }
+.setting-row .val { color: #4ecdc4; font-size: 14px; min-width: 30px; text-align: right; }
+.settings-panel .close-btn {
+  margin-top: 16px; width: 100%; padding: 10px;
+  background: #333; border: none; color: #e0e0e0;
+  border-radius: 8px; font-size: 14px; cursor: pointer;
+}
+</style>
+</head>
+<body>
+
+<div class="top-bar">
+  <div class="stats">
+    <span>今日 <span class="highlight" id="todayCount">0</span></span>
+    <span>已学 <span class="highlight" id="learnedCount">0</span>/<span id="totalCount">0</span></span>
+    <span>待复习 <span class="highlight" id="dueCount">0</span></span>
+  </div>
+  <div class="controls">
+    <button onclick="toggleSettings()">⚙️</button>
+    <button onclick="resetProgress()" title="重置进度">🔄</button>
+  </div>
+</div>
+
+<div class="progress-bar"><div class="fill" id="progressFill"></div></div>
+
+<div class="card-area" id="cardArea">
+  <div class="level-badge">LEVEL <span class="lv" id="wordLevel">0</span> · <span id="intervalText">新词</span></div>
+  <div class="word" id="wordDE"></div>
+  <div class="article" id="wordArticle"></div>
+  <div class="translation" id="wordZH"></div>
+  <div class="play-status" id="playStatus"></div>
+  <div class="player">
+    <button id="btnPlay" onclick="togglePlay()" title="播放/暂停">▶</button>
+    <button onclick="replayWord()" title="重播10遍">🔁</button>
+    <div class="speed" id="speedLabel">1x</div>
+    <button onclick="changeSpeed()" title="语速">⚡</button>
+  </div>
+</div>
+
+<div class="actions">
+  <button class="btn-forget actions-btn" onclick="markWord(false)">不认识 ✗</button>
+  <button class="btn-next actions-btn" onclick="markWord(true)">下一个 →</button>
+</div>
+
+<div class="settings-overlay" id="settingsOverlay">
+  <div class="settings-panel">
+    <h3>⚙️ 设置</h3>
+    <div class="setting-row">
+      <label>德语重复次数</label>
+      <input type="range" min="3" max="20" value="10" id="deRepeat" oninput="updateSettings()">
+      <span class="val" id="deRepeatVal">10</span>
+    </div>
+    <div class="setting-row">
+      <label>中文重复次数</label>
+      <input type="range" min="3" max="20" value="10" id="zhRepeat" oninput="updateSettings()">
+      <span class="val" id="zhRepeatVal">10</span>
+    </div>
+    <div class="setting-row">
+      <label>每次新词数量</label>
+      <input type="range" min="5" max="50" value="20" id="newPerSession" oninput="updateSettings()">
+      <span class="val" id="newPerSessionVal">20</span>
+    </div>
+    <div class="setting-row">
+      <label>自动播放</label>
+      <button id="autoPlayBtn" onclick="toggleAutoPlay()" style="padding:4px 12px;border-radius:6px;border:1px solid #333;background:#111;color:#aaa;cursor:pointer;">开</button>
+    </div>
+    <button class="close-btn" onclick="toggleSettings()">关闭</button>
+  </div>
+</div>
+
+<script src="words-p1.js"></script>
+<script src="words-p2.js"></script>
+<script src="words-p3.js"></script>
+<script src="words-p4.js"></script>
+<script src="words-p5.js"></script>
+<script src="words-p6.js"></script>
+<script src="words-p7.js"></script>
+<script src="words-p8.js"></script>
+<script src="words-p9.js"></script>
+<script src="words-p10.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
