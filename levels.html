@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>选择词汇等级 | Deutsch Memory</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  min-height: 100vh;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background:
+    radial-gradient(circle at top, rgba(78,205,196,0.12), transparent 38%),
+    linear-gradient(180deg, #090909 0%, #131313 100%);
+  color: #e8e8e8;
+  padding: 28px 20px 40px;
+}
+.wrap {
+  max-width: 760px;
+  margin: 0 auto;
+}
+.hero {
+  margin-bottom: 30px;
+}
+.brand {
+  font-size: clamp(42px, 10vw, 72px);
+  line-height: 1.05;
+  margin-bottom: 26px;
+  text-align: center;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+.section-title {
+  color: #9b9b9b;
+  line-height: 1.3;
+  font-size: clamp(16px, 3.8vw, 22px);
+  font-weight: 600;
+  text-align: left;
+}
+.grid {
+  display: grid;
+  gap: 16px;
+}
+.card {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  background: rgba(255,255,255,0.04);
+  border: 1px solid #232323;
+  border-radius: 22px;
+  padding: 22px 20px;
+  transition: transform 0.18s ease, border-color 0.18s ease, background 0.18s ease;
+}
+.card:hover {
+  transform: translateY(-2px);
+  border-color: #4ecdc4;
+  background: rgba(78,205,196,0.08);
+}
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+.level {
+  font-size: 28px;
+  font-weight: 700;
+}
+.count {
+  color: #4ecdc4;
+  font-size: 14px;
+}
+.desc {
+  color: #adadad;
+  line-height: 1.6;
+  font-size: 15px;
+}
+.foot {
+  margin-top: 28px;
+  color: #777;
+  font-size: 14px;
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <section class="hero">
+    <h1 class="brand">Deutsch Memory</h1>
+    <div class="section-title">选择你要刷的词汇等级</div>
+  </section>
+
+  <section class="grid">
+    <a class="card" href="./index.html?level=A2" data-level="A2">
+      <div class="row">
+        <div class="level">A2</div>
+        <div class="count" id="countA2">词库加载中</div>
+      </div>
+      <div class="desc">首批基础到初中级词汇，偏日常生活、基础交流和高频常用表达。</div>
+    </a>
+
+    <a class="card" href="./index.html?level=B1" data-level="B1">
+      <div class="row">
+        <div class="level">B1</div>
+        <div class="count" id="countB1">词库加载中</div>
+      </div>
+      <div class="desc">首批中级词汇，偏日常表达、工作交流和考试常见主题。</div>
+    </a>
+
+    <a class="card" href="./index.html?level=B2" data-level="B2">
+      <div class="row">
+        <div class="level">B2</div>
+        <div class="count" id="countB2">词库加载中</div>
+      </div>
+      <div class="desc">首批中高级词汇，覆盖论证、学习、工作和较复杂场景表达。</div>
+    </a>
+
+    <a class="card" href="./index.html?level=C1" data-level="C1">
+      <div class="row">
+        <div class="level">C1</div>
+        <div class="count" id="countC1">词库加载中</div>
+      </div>
+      <div class="desc">首批高级词汇，偏抽象讨论、分析表达和正式书面语。</div>
+    </a>
+  </section>
+
+  <p class="foot">点进去就直接开始刷，对应等级的进度会分别存储。</p>
+</div>
+
+<script src="words-p1.js?v=20260319angebenfix"></script>
+<script src="words-p2.js?v=20260319angebenfix"></script>
+<script src="words-p3.js?v=20260319angebenfix"></script>
+<script src="words-p4.js?v=20260319angebenfix"></script>
+<script src="words-p5.js?v=20260319angebenfix"></script>
+<script src="words-p6.js?v=20260319angebenfix"></script>
+<script src="words-p7.js?v=20260319angebenfix"></script>
+<script src="words-p8.js?v=20260319angebenfix"></script>
+<script src="words-p9.js?v=20260319angebenfix"></script>
+<script src="words-p10.js?v=20260319angebenfix"></script>
+<script src="words-b1.js?v=20260319angebenfix"></script>
+<script src="words-b2.js?v=20260319angebenfix"></script>
+<script src="words-c1.js?v=20260319angebenfix"></script>
+<script>
+const SELECTED_LEVEL_KEY = "deutsch_memory_selected_level";
+
+function dedupeWords(words) {
+  const seen = new Set();
+  return words.filter((word) => {
+    const key = word.de.toLowerCase();
+    if (seen.has(key)) return false;
+    seen.add(key);
+    return true;
+  });
+}
+
+const COUNTS = {
+  A2: dedupeWords([...W1, ...W2, ...W3, ...W4, ...W5, ...W6, ...W7, ...W8, ...W9, ...W10]).length,
+  B1: dedupeWords(typeof WB1 !== "undefined" ? WB1 : []).length,
+  B2: dedupeWords(typeof WB2 !== "undefined" ? WB2 : []).length,
+  C1: dedupeWords(typeof WC1 !== "undefined" ? WC1 : []).length
+};
+
+document.getElementById("countA2").textContent = `${COUNTS.A2} 词`;
+document.getElementById("countB1").textContent = `${COUNTS.B1} 词`;
+document.getElementById("countB2").textContent = `${COUNTS.B2} 词`;
+document.getElementById("countC1").textContent = `${COUNTS.C1} 词`;
+
+document.querySelectorAll("[data-level]").forEach((card) => {
+  card.addEventListener("click", () => {
+    localStorage.setItem(SELECTED_LEVEL_KEY, card.dataset.level);
+  });
+});
+</script>
+</body>
+</html>

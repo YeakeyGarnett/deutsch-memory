@@ -36,10 +36,40 @@ body {
 }
 .top-bar button:hover { border-color: #4ecdc4; color: #4ecdc4; }
 .top-bar button.active { border-color: #4ecdc4; color: #4ecdc4; background: #1a2a28; }
+.level-switchbar {
+  position: fixed; top: 48px; left: 0; right: 0;
+  display: flex; justify-content: center; gap: 8px;
+  padding: 8px 16px;
+  background: rgba(10,10,10,0.95);
+  border-bottom: 1px solid #1d1d1d;
+  z-index: 9;
+}
+.level-switchbar button {
+  min-width: 52px;
+  background: #141414;
+  border: 1px solid #2f2f2f;
+  color: #8f8f8f;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.level-switchbar button:hover {
+  border-color: #4ecdc4;
+  color: #4ecdc4;
+}
+.level-switchbar button.active {
+  background: #1a2a28;
+  border-color: #4ecdc4;
+  color: #4ecdc4;
+}
 
 .card-area {
   display: flex; flex-direction: column; align-items: center;
-  justify-content: center; flex: 1; width: 100%; padding: 80px 20px 160px;
+  justify-content: center; flex: 1; width: 100%; padding: 126px 20px 160px;
 }
 .level-badge {
   font-size: 12px; color: #666; margin-bottom: 16px;
@@ -62,6 +92,35 @@ body {
 .article {
   font-size: 14px; color: #555;
   margin-bottom: 24px;
+}
+.example-block {
+  width: min(100%, 720px);
+  margin: 0 auto 24px;
+  padding: 16px 18px;
+  border: 1px solid #222;
+  border-radius: 16px;
+  background: rgba(255,255,255,0.02);
+}
+.example-block.hidden {
+  display: none;
+}
+.example-label {
+  font-size: 12px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #4ecdc4;
+  margin-bottom: 10px;
+}
+.example-de {
+  font-size: clamp(16px, 2.6vw, 22px);
+  color: #f3f3f3;
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+.example-zh {
+  font-size: clamp(14px, 2.2vw, 18px);
+  color: #8d8d8d;
+  line-height: 1.6;
 }
 .play-status {
   font-size: 14px; color: #555;
@@ -108,6 +167,15 @@ body {
   background: rgba(255,107,107,0.1); border-color: #ff6b6b; color: #ff6b6b;
 }
 .btn-forget:hover { background: rgba(255,107,107,0.2); }
+.btn-prev {
+  background: rgba(120,160,255,0.12); border-color: #7ea0ff; color: #7ea0ff;
+  flex: 0.75;
+}
+.btn-prev:hover { background: rgba(120,160,255,0.2); }
+.btn-prev:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
 .btn-next {
   background: rgba(78,205,196,0.1); border-color: #4ecdc4; color: #4ecdc4;
 }
@@ -118,7 +186,7 @@ body {
 }
 
 .progress-bar {
-  position: fixed; top: 48px; left: 0; right: 0; height: 3px;
+  position: fixed; top: 92px; left: 0; right: 0; height: 3px;
   background: #1a1a1a;
 }
 .progress-bar .fill {
@@ -171,9 +239,17 @@ body {
     <span>待复习 <span class="highlight" id="dueCount">0</span></span>
   </div>
   <div class="controls">
+    <button id="levelBtn" onclick="openLevels()">A2</button>
     <button onclick="toggleSettings()">⚙️</button>
     <button onclick="resetProgress()" title="重置进度">🔄</button>
   </div>
+</div>
+
+<div class="level-switchbar">
+  <button data-switch-level="A2" onclick="switchLevel('A2')">A2</button>
+  <button data-switch-level="B1" onclick="switchLevel('B1')">B1</button>
+  <button data-switch-level="B2" onclick="switchLevel('B2')">B2</button>
+  <button data-switch-level="C1" onclick="switchLevel('C1')">C1</button>
 </div>
 
 <div class="progress-bar"><div class="fill" id="progressFill"></div></div>
@@ -183,16 +259,22 @@ body {
   <div class="word" id="wordDE"></div>
   <div class="article" id="wordArticle"></div>
   <div class="translation" id="wordZH"></div>
+  <div class="example-block hidden" id="exampleBlock">
+    <div class="example-label">例句</div>
+    <div class="example-de" id="wordExampleDE"></div>
+    <div class="example-zh" id="wordExampleZH"></div>
+  </div>
   <div class="play-status" id="playStatus"></div>
   <div class="player">
     <button id="btnPlay" onclick="togglePlay()" title="播放/暂停">▶</button>
-    <button onclick="replayWord()" title="重播10遍">🔁</button>
+    <button onclick="replayWord()" title="重播整套">🔁</button>
     <div class="speed" id="speedLabel">1x</div>
     <button onclick="changeSpeed()" title="语速">⚡</button>
   </div>
 </div>
 
 <div class="actions">
+  <button class="btn-prev actions-btn" id="btnPrev" onclick="showPreviousWord()">← 上一个</button>
   <button class="btn-forget actions-btn" onclick="markWord(false)">不认识 ✗</button>
   <button class="btn-next actions-btn" onclick="markWord(true)">下一个 →</button>
 </div>
@@ -201,14 +283,14 @@ body {
   <div class="settings-panel">
     <h3>⚙️ 设置</h3>
     <div class="setting-row">
-      <label>德语重复次数</label>
+      <label>单词连读次数</label>
       <input type="range" min="3" max="20" value="10" id="deRepeat" oninput="updateSettings()">
       <span class="val" id="deRepeatVal">10</span>
     </div>
     <div class="setting-row">
-      <label>中文重复次数</label>
-      <input type="range" min="3" max="20" value="10" id="zhRepeat" oninput="updateSettings()">
-      <span class="val" id="zhRepeatVal">10</span>
+      <label>中德交替轮数</label>
+      <input type="range" min="1" max="10" value="5" id="pairRepeat" oninput="updateSettings()">
+      <span class="val" id="pairRepeatVal">5</span>
     </div>
     <div class="setting-row">
       <label>每次新词数量</label>
@@ -216,23 +298,26 @@ body {
       <span class="val" id="newPerSessionVal">20</span>
     </div>
     <div class="setting-row">
-      <label>自动播放</label>
+      <label>连续自动播放</label>
       <button id="autoPlayBtn" onclick="toggleAutoPlay()" style="padding:4px 12px;border-radius:6px;border:1px solid #333;background:#111;color:#aaa;cursor:pointer;">开</button>
     </div>
     <button class="close-btn" onclick="toggleSettings()">关闭</button>
   </div>
 </div>
 
-<script src="words-p1.js"></script>
-<script src="words-p2.js"></script>
-<script src="words-p3.js"></script>
-<script src="words-p4.js"></script>
-<script src="words-p5.js"></script>
-<script src="words-p6.js"></script>
-<script src="words-p7.js"></script>
-<script src="words-p8.js"></script>
-<script src="words-p9.js"></script>
-<script src="words-p10.js"></script>
-<script src="app.js"></script>
+<script src="words-p1.js?v=20260319angebenfix"></script>
+<script src="words-p2.js?v=20260319angebenfix"></script>
+<script src="words-p3.js?v=20260319angebenfix"></script>
+<script src="words-p4.js?v=20260319angebenfix"></script>
+<script src="words-p5.js?v=20260319angebenfix"></script>
+<script src="words-p6.js?v=20260319angebenfix"></script>
+<script src="words-p7.js?v=20260319angebenfix"></script>
+<script src="words-p8.js?v=20260319angebenfix"></script>
+<script src="words-p9.js?v=20260319angebenfix"></script>
+<script src="words-p10.js?v=20260319angebenfix"></script>
+<script src="words-b1.js?v=20260319angebenfix"></script>
+<script src="words-b2.js?v=20260319angebenfix"></script>
+<script src="words-c1.js?v=20260319angebenfix"></script>
+<script src="app.js?v=20260319angebenfix"></script>
 </body>
 </html>

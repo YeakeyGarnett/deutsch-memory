@@ -13,30 +13,77 @@ const INTERVALS = [
 ];
 
 const INTERVAL_LABELS = ["新词","20分钟","1小时","9小时","1天","2天","6天","已掌握"];
-const STORAGE_KEY = "deutsch_memory_v1";
+const EXAMPLE_REPEAT = 3;
+const SELECTED_LEVEL_KEY = "deutsch_memory_selected_level";
+const ARTICLE_PREFIX_RE = /^(?:der\/die|die\/der|der\/das|das\/der|die\/das|das\/die|der|die|das)\s+/i;
+
+const LEVEL_META = {
+  A2: { label: "A2", storageKey: "deutsch_memory_v1", title: "Deutsch A2" },
+  B1: { label: "B1", storageKey: "deutsch_memory_b1_v1", title: "Deutsch B1" },
+  B2: { label: "B2", storageKey: "deutsch_memory_b2_v1", title: "Deutsch B2" },
+  C1: { label: "C1", storageKey: "deutsch_memory_c1_v1", title: "Deutsch C1" }
+};
+
+let CURRENT_LEVEL = getSelectedLevel();
+let STORAGE_KEY = LEVEL_META[CURRENT_LEVEL].storageKey;
 
 // 合并词库（去重）
-const _raw = [...W1, ...W2, ...W3, ...W4, ...W5, ...W6, ...W7, ...W8, ...W9, ...W10];
-const _seen = new Set();
-const ALL_WORDS = _raw.filter(w => {
-  const key = w.de.toLowerCase();
-  if (_seen.has(key)) return false;
-  _seen.add(key);
-  return true;
-});
+const LEVEL_DECKS = {
+  A2: [...W1, ...W2, ...W3, ...W4, ...W5, ...W6, ...W7, ...W8, ...W9, ...W10],
+  B1: typeof WB1 !== 'undefined' ? WB1 : [],
+  B2: typeof WB2 !== 'undefined' ? WB2 : [],
+  C1: typeof WC1 !== 'undefined' ? WC1 : []
+};
+
+const ALL_WORDS = dedupeWords(LEVEL_DECKS[CURRENT_LEVEL] || []);
 
 // 状态
 let state = {
   progress: {},   // { wordIndex: { level, nextReview, lastReview } }
   todayCount: 0,
   todayDate: "",
-  settings: { deRepeat: 10, zhRepeat: 10, newPerSession: 20, autoPlay: true, speed: 1 }
+  settings: { deRepeat: 10, pairRepeat: 5, newPerSession: 20, autoPlay: true, speed: 1 }
 };
 
 let currentWordIdx = null;
 let isPlaying = false;
 let playGeneration = 0; // 每次播放递增，旧的自动失效
 let currentUtterance = null;
+let sessionHistory = [];
+let historyCursor = -1;
+
+function getSelectedLevel() {
+  const queryLevel = new URLSearchParams(window.location.search).get("level");
+  const savedLevel = localStorage.getItem(SELECTED_LEVEL_KEY);
+  const level = queryLevel || savedLevel || "A2";
+  if (!LEVEL_META[level]) return "A2";
+  localStorage.setItem(SELECTED_LEVEL_KEY, level);
+  return level;
+}
+
+function dedupeWords(words) {
+  const seen = new Set();
+  return words.filter((word) => {
+    const key = word.de.toLowerCase();
+    if (seen.has(key)) return false;
+    seen.add(key);
+    return true;
+  });
+}
+
+function openLevels() {
+  window.location.href = "./levels.html";
+}
+
+function switchLevel(level) {
+  if (!LEVEL_META[level]) return;
+  localStorage.setItem(SELECTED_LEVEL_KEY, level);
+  window.location.href = `./index.html?level=${level}`;
+}
+
+function isBrowsingHistory() {
+  return historyCursor > -1 && historyCursor < sessionHistory.length - 1;
+}
 
 // === 存储 ===
 function saveState() {
@@ -49,6 +96,11 @@ function loadState() {
     const saved = JSON.parse(raw);
     state = { ...state, ...saved, settings: { ...state.settings, ...(saved.settings || {}) } };
   }
+  state.settings.deRepeat = clampInt(state.settings.deRepeat, 3, 20, 10);
+  state.settings.pairRepeat = clampInt(state.settings.pairRepeat, 1, 10, 5);
+  state.settings.newPerSession = clampInt(state.settings.newPerSession, 5, 50, 20);
+  state.settings.speed = typeof state.settings.speed === 'number' ? state.settings.speed : 1;
+
   // 检查日期重置今日计数
   const today = new Date().toISOString().slice(0, 10);
   if (state.todayDate !== today) {
@@ -113,9 +165,12 @@ function pickNextWord() {
   return null; // 全部完成
 }
 
-function markWord(known) {
+function markWord(known, options = {}) {
   if (currentWordIdx === null) return;
-  stopPlayback();
+  const { autoAdvance = false } = options;
+  if (!autoAdvance) {
+    stopPlayback();
+  }
 
   const p = getWordProgress(currentWordIdx);
   const now = Date.now();
@@ -131,12 +186,19 @@ function markWord(known) {
   state.progress[currentWordIdx] = p;
   state.todayCount++;
   saveState();
-  showNextWord(true); // 传 true 表示用户主动点击，触发自动播放
+  showNextWord(state.settings.autoPlay);
 }
 
 function skipWord() {
   stopPlayback();
   showNextWord(true);
+}
+
+function showPreviousWord() {
+  if (historyCursor <= 0) return;
+  stopPlayback();
+  historyCursor -= 1;
+  showWordByIndex(sessionHistory[historyCursor], { autoPlayOnce: true, historyNavigation: true });
 }
 
 // === TTS 播放 ===
@@ -160,7 +222,42 @@ function getTTSText(zh) {
 
 // 提取德语 TTS 文本：去掉冠词 der/die/das
 function getDETTSText(de) {
-  return de.replace(/^(der|die|das|sich)\s+/i, '').trim();
+  return de.replace(/^(?:der\/die|die\/der|der\/das|das\/der|die\/das|das\/die|der|die|das|sich)\s+/i, '').trim();
+}
+
+function clampInt(value, min, max, fallback) {
+  const parsed = parseInt(value, 10);
+  if (Number.isNaN(parsed)) return fallback;
+  return Math.min(max, Math.max(min, parsed));
+}
+
+function hasExample(word) {
+  return Boolean(word.example_de && word.example_zh);
+}
+
+function renderExample(word) {
+  const block = document.getElementById('exampleBlock');
+  const exampleDE = document.getElementById('wordExampleDE');
+  const exampleZH = document.getElementById('wordExampleZH');
+  if (!block || !exampleDE || !exampleZH) return;
+
+  if (hasExample(word)) {
+    exampleDE.textContent = word.example_de;
+    exampleZH.textContent = word.example_zh;
+    block.classList.remove('hidden');
+  } else {
+    exampleDE.textContent = "";
+    exampleZH.textContent = "";
+    block.classList.add('hidden');
+  }
+}
+
+function formatWordMeta(word) {
+  if (!word.pos) return '';
+  if (word.pos === 'n') {
+    return ARTICLE_PREFIX_RE.test(word.de) ? '' : '[n]';
+  }
+  return `[${word.pos}]`;
 }
 
 async function playWordSequence(wordIdx) {
@@ -169,14 +266,15 @@ async function playWordSequence(wordIdx) {
   const deSpeak = getDETTSText(word.de);
   const zhSpeak = getTTSText(word.zh);
   const deRepeat = state.settings.deRepeat;
-  const zhRepeat = state.settings.zhRepeat;
+  const pairRepeat = state.settings.pairRepeat;
   const speed = state.settings.speed;
-  const gap = 80; // 每次重复之间的间隔
+  const gap = 120;
+  const hasWordExample = hasExample(word);
 
   isPlaying = true;
   updatePlayButton();
 
-  // 德语连珠炮
+  // 单词先连读，先把声音灌进去
   for (let i = 0; i < deRepeat; i++) {
     if (gen !== playGeneration) return;
     updatePlayStatus(`🇩🇪 ${deSpeak} ${i + 1}/${deRepeat}`);
@@ -188,20 +286,44 @@ async function playWordSequence(wordIdx) {
   if (gen !== playGeneration) return;
   await sleep(300);
 
-  // 中文连珠炮
-  for (let i = 0; i < zhRepeat; i++) {
+  // 再做德中交替，把发音和意思绑起来
+  for (let i = 0; i < pairRepeat; i++) {
     if (gen !== playGeneration) return;
-    updatePlayStatus(`🇨🇳 ${zhSpeak} ${i + 1}/${zhRepeat}`);
+    updatePlayStatus(`🇩🇪🇨🇳 锚定 ${i + 1}/${pairRepeat}`);
+    await speak(deSpeak, 'de-DE', speed, gen);
+    if (gen !== playGeneration) return;
+    await sleep(gap);
     await speak(zhSpeak, 'zh-CN', speed, gen);
     if (gen !== playGeneration) return;
     await sleep(gap);
+  }
+
+  if (hasWordExample) {
+    await sleep(320);
+
+    for (let i = 0; i < EXAMPLE_REPEAT; i++) {
+      if (gen !== playGeneration) return;
+      updatePlayStatus(`📝 例句 ${i + 1}/${EXAMPLE_REPEAT}`);
+      await speak(word.example_de, 'de-DE', Math.max(0.8, speed * 0.95), gen);
+      if (gen !== playGeneration) return;
+      await sleep(220);
+    }
   }
 
   // 只有当前代才更新状态
   if (gen === playGeneration) {
     isPlaying = false;
     updatePlayButton();
-    updatePlayStatus("✅ 播完了，按 🔁 重播 或 下一个 →");
+    if (state.settings.autoPlay && !isBrowsingHistory()) {
+      updatePlayStatus("⏭ 自动切到下一个...");
+      setTimeout(() => {
+        if (gen === playGeneration && currentWordIdx === wordIdx) {
+          markWord(true, { autoAdvance: true });
+        }
+      }, 420);
+      return;
+    }
+    updatePlayStatus("✅ 播完了，按 🔁 重播整套 或 下一个 →");
   }
 }
 
@@ -243,26 +365,40 @@ function sleep(ms) { return new Promise(r => setTimeout(r, ms)); }
 // === UI ===
 function showNextWord(autoPlayOnce) {
   const idx = pickNextWord();
-  currentWordIdx = idx;
-
   if (idx === null) {
     showEmptyState();
     return;
   }
+
+  if (historyCursor < sessionHistory.length - 1) {
+    sessionHistory = sessionHistory.slice(0, historyCursor + 1);
+  }
+  if (sessionHistory[sessionHistory.length - 1] !== idx) {
+    sessionHistory.push(idx);
+  }
+  historyCursor = sessionHistory.length - 1;
+  showWordByIndex(idx, { autoPlayOnce });
+}
+
+function showWordByIndex(idx, options = {}) {
+  const { autoPlayOnce = false, historyNavigation = false } = options;
+  currentWordIdx = idx;
 
   const word = ALL_WORDS[idx];
   const p = getWordProgress(idx);
 
   document.getElementById('wordDE').textContent = word.de;
   document.getElementById('wordZH').textContent = word.zh;
-  document.getElementById('wordArticle').textContent = word.pos === 'n' ? '' : `[${word.pos}]`;
+  document.getElementById('wordArticle').textContent = formatWordMeta(word);
   document.getElementById('wordLevel').textContent = p.level;
   document.getElementById('intervalText').textContent = INTERVAL_LABELS[p.level];
+  renderExample(word);
   updatePlayStatus("");
   updateStats();
+  updatePrevButton();
 
   // 只在用户按"下一个"时自动播放一次，播完就停
-  if (autoPlayOnce && state.settings.autoPlay) {
+  if (autoPlayOnce && (state.settings.autoPlay || historyNavigation)) {
     setTimeout(() => playWordSequence(idx), 300);
   }
 }
@@ -290,6 +426,12 @@ function updateStats() {
   document.getElementById('progressFill').style.width = `${(learned / ALL_WORDS.length) * 100}%`;
 }
 
+function updatePrevButton() {
+  const btn = document.getElementById('btnPrev');
+  if (!btn) return;
+  btn.disabled = historyCursor <= 0;
+}
+
 function updatePlayButton() {
   const btn = document.getElementById('btnPlay');
   if (isPlaying) {
@@ -313,10 +455,10 @@ function toggleSettings() {
   overlay.classList.toggle('show');
   if (overlay.classList.contains('show')) {
     document.getElementById('deRepeat').value = state.settings.deRepeat;
-    document.getElementById('zhRepeat').value = state.settings.zhRepeat;
+    document.getElementById('pairRepeat').value = state.settings.pairRepeat;
     document.getElementById('newPerSession').value = state.settings.newPerSession;
     document.getElementById('deRepeatVal').textContent = state.settings.deRepeat;
-    document.getElementById('zhRepeatVal').textContent = state.settings.zhRepeat;
+    document.getElementById('pairRepeatVal').textContent = state.settings.pairRepeat;
     document.getElementById('newPerSessionVal').textContent = state.settings.newPerSession;
     updateAutoPlayBtn();
   }
@@ -324,10 +466,10 @@ function toggleSettings() {
 
 function updateSettings() {
   state.settings.deRepeat = parseInt(document.getElementById('deRepeat').value);
-  state.settings.zhRepeat = parseInt(document.getElementById('zhRepeat').value);
+  state.settings.pairRepeat = parseInt(document.getElementById('pairRepeat').value);
   state.settings.newPerSession = parseInt(document.getElementById('newPerSession').value);
   document.getElementById('deRepeatVal').textContent = state.settings.deRepeat;
-  document.getElementById('zhRepeatVal').textContent = state.settings.zhRepeat;
+  document.getElementById('pairRepeatVal').textContent = state.settings.pairRepeat;
   document.getElementById('newPerSessionVal').textContent = state.settings.newPerSession;
   saveState();
 }
@@ -345,6 +487,18 @@ function updateAutoPlayBtn() {
   btn.style.color = state.settings.autoPlay ? '#4ecdc4' : '#aaa';
 }
 
+function initLevelUI() {
+  const btn = document.getElementById('levelBtn');
+  if (btn) {
+    btn.textContent = CURRENT_LEVEL;
+    btn.title = `当前词库等级：${CURRENT_LEVEL}`;
+  }
+  document.querySelectorAll('[data-switch-level]').forEach((levelBtn) => {
+    levelBtn.classList.toggle('active', levelBtn.dataset.switchLevel === CURRENT_LEVEL);
+  });
+  document.title = `德语病毒记忆 | ${LEVEL_META[CURRENT_LEVEL].title}`;
+}
+
 function resetProgress() {
   if (confirm('确定要重置所有进度吗？这个操作不可撤销。')) {
     localStorage.removeItem(STORAGE_KEY);
@@ -358,6 +512,7 @@ document.addEventListener('keydown', (e) => {
   switch(e.key) {
     case ' ':
     case 'Enter': e.preventDefault(); togglePlay(); break;
+    case 'ArrowUp': case 'a': showPreviousWord(); break;
     case 'ArrowRight': case 'j': markWord(true); break;
     case 'ArrowLeft': case 'f': markWord(false); break;
     case 'ArrowDown': case 's': skipWord(); break;
@@ -367,4 +522,5 @@ document.addEventListener('keydown', (e) => {
 
 // === 启动 ===
 loadState();
+initLevelUI();
 showNextWord(true); // 首次加载自动播放第一个词

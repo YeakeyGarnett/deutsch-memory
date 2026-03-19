@@ -1,0 +1,1202 @@
+[
+  {
+    "raw": "abbrechen, bricht ab, bracht ab, hat abgebrochen (Er hat sein Studium abgebrochen.)3/M1/1b",
+    "reason": "duplicate_head",
+    "head": "abbrechen"
+  },
+  {
+    "raw": "abnehmen, nimmt ab, nahm ab, hat abgenommen (eine Maske abnehmen)7/M1/1a",
+    "reason": "duplicate_head",
+    "head": "abnehmen"
+  },
+  {
+    "raw": "abschließen, schließt ab, schloss ab, hat abgeschlossen (das Auto abschließen)7/M1/4",
+    "reason": "duplicate_head",
+    "head": "abschließen"
+  },
+  {
+    "raw": "anführen (die Bestsellerliste anführen)7/M4/2a",
+    "reason": "duplicate_head",
+    "head": "anführen"
+  },
+  {
+    "raw": "angeben, gibt an, gab an, hat angegeben (eine Richtung angeben)2/M4/2a",
+    "reason": "duplicate_head",
+    "head": "angeben"
+  },
+  {
+    "raw": "angeben, gibt an, gab an, hat angegeben (mit seinem Reichtum angeben)7/M4/4",
+    "reason": "duplicate_head",
+    "head": "angeben"
+  },
+  {
+    "raw": "annehmen, nimmt an, nahm an, hat angenommen (Ich nehme das Stellenangebot an.)3/P",
+    "reason": "duplicate_head",
+    "head": "annehmen"
+  },
+  {
+    "raw": "ansprechen, spricht an, sprach an, hat angesprochen (die Sinne ansprechen)8/M1/1b",
+    "reason": "duplicate_head",
+    "head": "ansprechen"
+  },
+  {
+    "raw": "ansprechen, spricht an, sprach an, hat angesprochen (Mich spricht der Aspekt am meisten an, dass …)9/M2/2b",
+    "reason": "duplicate_head",
+    "head": "ansprechen"
+  },
+  {
+    "raw": "die Anzeige, -n (Die Anzeige im Fahrzeug leuchtet auf.)3/M3/2b",
+    "reason": "duplicate_head",
+    "head": "die Anzeige"
+  },
+  {
+    "raw": "aufgeben, gibt auf, gab auf, hat aufgegeben (das Rauchen aufgeben)5/M3/2a",
+    "reason": "duplicate_head",
+    "head": "aufgeben"
+  },
+  {
+    "raw": "die Aufnahme, -n (Ich war zur Aufnahme meines Albums im Tonstudio.)4/M4/6",
+    "reason": "duplicate_head",
+    "head": "die Aufnahme"
+  },
+  {
+    "raw": "aufnehmen, nimmt auf, nahm auf, hat aufgenommen (einen Kredit aufnehmen)4/A",
+    "reason": "duplicate_head",
+    "head": "aufnehmen"
+  },
+  {
+    "raw": "aufnehmen, nimmt auf, nahm auf, hat aufgenommen (etwas positiv/negativ aufnehmen)4/P",
+    "reason": "duplicate_head",
+    "head": "aufnehmen"
+  },
+  {
+    "raw": "aufnehmen, nimmt auf, nahm auf, hat aufgenommen (ins Gedächtnis aufnehmen)10/P",
+    "reason": "duplicate_head",
+    "head": "aufnehmen"
+  },
+  {
+    "raw": "aufspringen, springt auf, sprang auf, ist aufgesprungen (Sie sprang auf und lief zum Fluss.)10/M4/3a",
+    "reason": "duplicate_head",
+    "head": "aufspringen"
+  },
+  {
+    "raw": "auftauchen (aus dem Wasser auftauchen)10/M4/3a",
+    "reason": "duplicate_head",
+    "head": "auftauchen"
+  },
+  {
+    "raw": "auftreten, tritt auf, trat auf, ist aufgetreten (Die Band tritt europaweit auf.)2/P",
+    "reason": "duplicate_head",
+    "head": "auftreten"
+  },
+  {
+    "raw": "das Auge, -n (nicht aus den Augen lassen)10/M4/3c",
+    "reason": "duplicate_head",
+    "head": "das Auge"
+  },
+  {
+    "raw": "ausgehen, geht aus, ging aus, ist ausgegangen (Das Benzin geht aus, wir müssen tanken.)10/A",
+    "reason": "duplicate_head",
+    "head": "ausgehen"
+  },
+  {
+    "raw": "ausmachen (das Licht ausmachen)7/M1/4",
+    "reason": "duplicate_head",
+    "head": "ausmachen"
+  },
+  {
+    "raw": "behalten, behält, behielt, hat behalten (Informationen behalten)6/M4/4c",
+    "reason": "duplicate_head",
+    "head": "behalten"
+  },
+  {
+    "raw": "behalten, behält, behielt, hat behalten (den Überblick behalten)7/M4/2a",
+    "reason": "duplicate_head",
+    "head": "behalten"
+  },
+  {
+    "raw": "behandeln (Die Meldung behandelt das Thema \"Konsum\".)6/M4/2a",
+    "reason": "duplicate_head",
+    "head": "behandeln"
+  },
+  {
+    "raw": "beherrschen (Ich muss mich beherrschen, ihn nicht zu schimpfen.)10/M4/4a",
+    "reason": "duplicate_head",
+    "head": "beherrschen"
+  },
+  {
+    "raw": "die Beschwerde, -n (gesundheitliche Beschwerden haben)6/M2/2a",
+    "reason": "duplicate_head",
+    "head": "die Beschwerde"
+  },
+  {
+    "raw": "bestehen (aus + D.), besteht, bestand, hat bestanden (Die Klasse besteht aus 25 Schülern.)2/M4/2a",
+    "reason": "duplicate_head",
+    "head": "bestehen"
+  },
+  {
+    "raw": "bestehen (in + D.), besteht, bestand, hat bestanden (Die Firma möchte im internationalen Wettbewerb bestehen.)4/M3/2a",
+    "reason": "duplicate_head",
+    "head": "bestehen"
+  },
+  {
+    "raw": "der Bezug, \"-e (Bezug nehmen auf) 2/M4/4c",
+    "reason": "duplicate_head",
+    "head": "der Bezug"
+  },
+  {
+    "raw": "bilden (sich eine Meinung bilden zu)8/M1/1b",
+    "reason": "duplicate_head",
+    "head": "bilden"
+  },
+  {
+    "raw": "bilden (bildende Künste) 9/M3/2a",
+    "reason": "duplicate_head",
+    "head": "bilden"
+  },
+  {
+    "raw": "brechen, bricht, brach, ist gebrochen (durch das Dach brechen)10/M4/2a",
+    "reason": "duplicate_head",
+    "head": "brechen"
+  },
+  {
+    "raw": "bringen, bringt, brachte, hat gebracht (Vorteile/Nachteile bringen)2/M1/2a",
+    "reason": "duplicate_head",
+    "head": "bringen"
+  },
+  {
+    "raw": "bringen, bringt, brachte, hat gebracht (in einen Zusammenhang bringen mit)3/M1/1d",
+    "reason": "duplicate_head",
+    "head": "bringen"
+  },
+  {
+    "raw": "bringen, bringt, brachte, hat gebracht (in eine Reihenfolge bringen)3/M4/5",
+    "reason": "duplicate_head",
+    "head": "bringen"
+  },
+  {
+    "raw": "bringen, bringt, brachte, hat gebracht (neuen Wind bringen in )3/M4/4a",
+    "reason": "duplicate_head",
+    "head": "bringen"
+  },
+  {
+    "raw": "bringen, bringt, brachte, hat gebracht (Erträge bringen)6/M4/1b",
+    "reason": "duplicate_head",
+    "head": "bringen"
+  },
+  {
+    "raw": "bringen (auf + A.), bringt, brachte, hat gebracht (Italien bringt es auf 500 neue Gesetze.)7/M3/2b",
+    "reason": "duplicate_head",
+    "head": "bringen"
+  },
+  {
+    "raw": "bringen, bringt, brachte, hat gebracht (jmd. ins Grab bringen)7/M4/3",
+    "reason": "duplicate_head",
+    "head": "bringen"
+  },
+  {
+    "raw": "dicht (Die Museen stehen dicht an dicht.)9/P",
+    "reason": "duplicate_head",
+    "head": "dicht"
+  },
+  {
+    "raw": "die Disziplin (Sg.) (Ich bin so unkonzentriert. Mir fehlt heute die Disziplin beim Lernen.)8/P",
+    "reason": "duplicate_head",
+    "head": "die Disziplin"
+  },
+  {
+    "raw": "dran sein (Du bist dran. Würfle und zieh deine Figur.)4/A",
+    "reason": "duplicate_head",
+    "head": "dran sein"
+  },
+  {
+    "raw": "durchsetzen (sich) (Es hat sich die Erkenntnis durchgesetzt, dass …)6/M2/2a",
+    "reason": "duplicate_head",
+    "head": "sich durchsetzen"
+  },
+  {
+    "raw": "eingehen, geht ein, ging ein, ist eingegangen (Täglich gehen sehr viele E-Mails bei den Mitarbeitern ein.)5/M1/2a",
+    "reason": "duplicate_head",
+    "head": "eingehen"
+  },
+  {
+    "raw": "eintreten, tritt ein, trat ein, ist eingetreten (ins Berufsleben eintreten)3/M2/2a",
+    "reason": "duplicate_head",
+    "head": "eintreten"
+  },
+  {
+    "raw": "enthalten (sich), enthält, enthielt, hat enthalten (sich einer Meinung enthalten)4/M2/2c",
+    "reason": "duplicate_head",
+    "head": "enthalten"
+  },
+  {
+    "raw": "erfahren (Tina ist schon lange berufstätig und sehr erfahren.)9/M1/2b",
+    "reason": "duplicate_head",
+    "head": "erfahren"
+  },
+  {
+    "raw": "die Ergänzung, -en (Der Krimi dient mittlerweile als Ergänzung zum Reiseführer.)7/M4/2a",
+    "reason": "duplicate_head",
+    "head": "die Ergänzung"
+  },
+  {
+    "raw": "erhalten, erhält, erhielt, hat erhalten (Informationen erhalten)3/P",
+    "reason": "duplicate_head",
+    "head": "erhalten"
+  },
+  {
+    "raw": "erheben (sich), erhebt, erhob, hat erhoben (Mia erhebt sich langsam und geht zur Brücke.)10/M4/3a",
+    "reason": "duplicate_head",
+    "head": "erheben"
+  },
+  {
+    "raw": "erscheinen, erscheint, erschien, ist erschienen (Die Geschäftsidee erscheint ihm vielversprechend.)4/A",
+    "reason": "duplicate_head",
+    "head": "erscheinen"
+  },
+  {
+    "raw": "erscheinen, erscheint, erschien, ist erschienen (Sie erscheint plötzlich in der Tür.)5/M3/2a",
+    "reason": "duplicate_head",
+    "head": "erscheinen"
+  },
+  {
+    "raw": "fallen, fällt, fiel, ist gefallen (nicht auf den Mund gefallen sein)2/M2/1a",
+    "reason": "duplicate_head",
+    "head": "fallen"
+  },
+  {
+    "raw": "fallen, fällt, fiel, ist gefallen (ins Gewicht fallen)3/M2/2c",
+    "reason": "duplicate_head",
+    "head": "fallen"
+  },
+  {
+    "raw": "fallen, fällt, fiel, ist gefallen (Der Wert dieser Währung ist gefallen.)4/A",
+    "reason": "duplicate_head",
+    "head": "fallen"
+  },
+  {
+    "raw": "fallen, fällt, fiel, ist gefallen (auf den Kopf gefallen sein)8/M3/2d",
+    "reason": "duplicate_head",
+    "head": "fallen"
+  },
+  {
+    "raw": "fassen (einen Dieb fassen) 7/M1/1a",
+    "reason": "duplicate_head",
+    "head": "fassen"
+  },
+  {
+    "raw": "fest(der festen Überzeugung sein, dass ...)2/M4/3",
+    "reason": "duplicate_head",
+    "head": "fest"
+  },
+  {
+    "raw": "die Folge, -n (eine Folge \"Tatort\") 7/P",
+    "reason": "duplicate_head",
+    "head": "die Folge"
+  },
+  {
+    "raw": "fördern (den Austausch fördern) 5/M1/1b",
+    "reason": "duplicate_head",
+    "head": "fördern"
+  },
+  {
+    "raw": "frei(frei sprechen) 4/M1/4",
+    "reason": "duplicate_head",
+    "head": "frei"
+  },
+  {
+    "raw": "frei(Kreativität freien Raum lassen)4/M4/3a",
+    "reason": "duplicate_head",
+    "head": "frei"
+  },
+  {
+    "raw": "frisch (frisch gedruckt) 10/A",
+    "reason": "duplicate_head",
+    "head": "frisch"
+  },
+  {
+    "raw": "führen (ein Leben im Überfluss führen)1/M4/5a",
+    "reason": "duplicate_head",
+    "head": "führen"
+  },
+  {
+    "raw": "führen (ein Gespräch führen) 2/M2/2",
+    "reason": "duplicate_head",
+    "head": "führen"
+  },
+  {
+    "raw": "führen (ein Tagebuch führen) 5/M3/2a",
+    "reason": "duplicate_head",
+    "head": "führen"
+  },
+  {
+    "raw": "der Gang, \"-e (einen Gang zurückschalten)8/M4/2a",
+    "reason": "duplicate_head",
+    "head": "der Gang"
+  },
+  {
+    "raw": "geben, gibt, gab, hat gegeben (eine Chance geben)2/M1/2a",
+    "reason": "duplicate_head",
+    "head": "geben"
+  },
+  {
+    "raw": "geben, gibt, gab, hat gegeben (Contra geben)2/M2",
+    "reason": "duplicate_head",
+    "head": "geben"
+  },
+  {
+    "raw": "geben, gibt, gab, hat gegeben (jmd. das Gefühl geben, dass …)2/M2/3a",
+    "reason": "duplicate_head",
+    "head": "geben"
+  },
+  {
+    "raw": "geben, gibt, gab, hat gegeben (einen Ratschlag geben)3/M1/1d",
+    "reason": "duplicate_head",
+    "head": "geben"
+  },
+  {
+    "raw": "geben, gibt, gab, hat gegeben (Feedback geben)3/M4/4a",
+    "reason": "duplicate_head",
+    "head": "geben"
+  },
+  {
+    "raw": "geben, gibt, gab, hat gegeben (Tipps geben)5/M2/3",
+    "reason": "duplicate_head",
+    "head": "geben"
+  },
+  {
+    "raw": "geben, gibt, gab, hat gegeben (eine Definition geben)6/M1/3a",
+    "reason": "duplicate_head",
+    "head": "geben"
+  },
+  {
+    "raw": "geben, gibt, gab, hat gegeben (einen Bericht geben)6/M4/1b",
+    "reason": "duplicate_head",
+    "head": "geben"
+  },
+  {
+    "raw": "geben, gibt, gab, hat gegeben (den Hofnarren geben)6/P",
+    "reason": "duplicate_head",
+    "head": "geben"
+  },
+  {
+    "raw": "geben, gibt, gab, hat gegeben (einen Einblick geben)7/M4/2a",
+    "reason": "duplicate_head",
+    "head": "geben"
+  },
+  {
+    "raw": "geben, gibt, gab, hat gegeben (Unterstützung geben)8/M4/4a",
+    "reason": "duplicate_head",
+    "head": "geben"
+  },
+  {
+    "raw": "geben, gibt, gab, hat gegeben (eine Erklärung geben)10/M3/3a",
+    "reason": "duplicate_head",
+    "head": "geben"
+  },
+  {
+    "raw": "der Gedanke, -n (sich Gedanken machen)5/M2/2a",
+    "reason": "duplicate_head",
+    "head": "der Gedanke"
+  },
+  {
+    "raw": "das Gefühl, -e (ein Gefühl bekommen für)8/M4/6",
+    "reason": "duplicate_head",
+    "head": "das Gefühl"
+  },
+  {
+    "raw": "das Gefühl, -e (das Gefühl haben, dass …)9/M4/2a",
+    "reason": "duplicate_head",
+    "head": "das Gefühl"
+  },
+  {
+    "raw": "gehen, geht, ging, ist gegangen (jemandem auf die Nerven gehen)1/M4/4a",
+    "reason": "duplicate_head",
+    "head": "gehen"
+  },
+  {
+    "raw": "gehen, geht, ging, ist gegangen (in Serie gehen)1/P",
+    "reason": "duplicate_head",
+    "head": "gehen"
+  },
+  {
+    "raw": "gehen (über + A.), geht, ging, ist gegangen (Probieren geht über Studieren.)3/M2",
+    "reason": "duplicate_head",
+    "head": "gehen"
+  },
+  {
+    "raw": "gehen, geht, ging, ist gegangen (auf Verbrecherjagd gehen)7/P",
+    "reason": "duplicate_head",
+    "head": "gehen"
+  },
+  {
+    "raw": "gehen, geht, ging, ist gegangen (durch den Kopf gehen)9/M1/2b",
+    "reason": "duplicate_head",
+    "head": "gehen"
+  },
+  {
+    "raw": "geistig (vor dem geistigen Auge entstehen lassen)10/M1/2b",
+    "reason": "duplicate_head",
+    "head": "geistig"
+  },
+  {
+    "raw": "gerade (Die Wissenschaftler haben gerade unsere Smartphone-Nutzung erforscht.)1/M3/2b",
+    "reason": "duplicate_head",
+    "head": "gerade"
+  },
+  {
+    "raw": "gerade (Halten Sie die Beine gerade.)6/A",
+    "reason": "duplicate_head",
+    "head": "gerade"
+  },
+  {
+    "raw": "geregelt (ein geregeltes Leben führen)7/M4/2a",
+    "reason": "duplicate_head",
+    "head": "geregelt"
+  },
+  {
+    "raw": "das Gespräch, -e (ein Gespräch führen)9/M4/2a",
+    "reason": "duplicate_head",
+    "head": "das Gespräch"
+  },
+  {
+    "raw": "der Gewinn, -e (Gewinn erzielen) 7/A/1b",
+    "reason": "duplicate_head",
+    "head": "der Gewinn"
+  },
+  {
+    "raw": "gewinnen, gewinnt, gewann, hat gewonnen (an Wert gewinnen)4/A",
+    "reason": "duplicate_head",
+    "head": "gewinnen"
+  },
+  {
+    "raw": "gewinnen, gewinnt, gewann, hat gewonnen (Unterstützer gewinnen)5/P",
+    "reason": "duplicate_head",
+    "head": "gewinnen"
+  },
+  {
+    "raw": "das Gewissen, - (jmd. ins Gewissen reden)4/M2/1",
+    "reason": "duplicate_head",
+    "head": "das Gewissen"
+  },
+  {
+    "raw": "gleich (Ich rufe gleich zurück.) 2/M1/3",
+    "reason": "duplicate_head",
+    "head": "gleich"
+  },
+  {
+    "raw": "der Grad, -e (Verwandte zweiten oder dritten Grades)5/M1/2a",
+    "reason": "duplicate_head",
+    "head": "der Grad"
+  },
+  {
+    "raw": "der Grad (Sg.) (ein 28 Grad warmes Bad)6/M4/1b",
+    "reason": "duplicate_head",
+    "head": "der Grad"
+  },
+  {
+    "raw": "der Grad (Sg.) (Grad der Sicherheit)8/M3/3",
+    "reason": "duplicate_head",
+    "head": "der Grad"
+  },
+  {
+    "raw": "gut(zu viel des Guten sein) 7/M3/2b",
+    "reason": "duplicate_head",
+    "head": "gut"
+  },
+  {
+    "raw": "halten, hält, hielt, hat gehalten (sich auf dem Laufenden halten)3/M4/4a",
+    "reason": "duplicate_head",
+    "head": "halten"
+  },
+  {
+    "raw": "halten, hält, hielt, hat gehalten (einen Vortrag / ein Referat halten)3/M4/6a",
+    "reason": "duplicate_head",
+    "head": "halten"
+  },
+  {
+    "raw": "halten (für + A.), hält, hielt, hat gehalten (Hältst du mein Handeln für bedenklich?)4/M2/2a",
+    "reason": "duplicate_head",
+    "head": "halten"
+  },
+  {
+    "raw": "halten (von + D.), hält, hielt, hat gehalten (Was halten Sie von Gesundheitstests?)4/M2/3b",
+    "reason": "duplicate_head",
+    "head": "halten"
+  },
+  {
+    "raw": "halten, hält, hielt, hat gehalten (Tiere halten)6/M4/1b",
+    "reason": "duplicate_head",
+    "head": "halten"
+  },
+  {
+    "raw": "halten (mit + D.), hält, hielt, hat gehalten (Wie halte ich es mit Bewegung und Essen?)6/P",
+    "reason": "duplicate_head",
+    "head": "halten"
+  },
+  {
+    "raw": "halten, hält, hielt, hat gehalten (den Mund halten)8/M4/2b",
+    "reason": "duplicate_head",
+    "head": "halten"
+  },
+  {
+    "raw": "halten, hält, hielt, hat gehalten (eine Erinnerung lebendig halten)10/P",
+    "reason": "duplicate_head",
+    "head": "halten"
+  },
+  {
+    "raw": "das Herz, -en (mit Herz und Verstand)4/P",
+    "reason": "duplicate_head",
+    "head": "das Herz"
+  },
+  {
+    "raw": "das Herz, -en (Die Menschen liegen ihr sehr am Herzen.)4/P",
+    "reason": "duplicate_head",
+    "head": "das Herz"
+  },
+  {
+    "raw": "das Herz, -en (Sie schüttet ihrer Freundin ihr Herz aus.)6/M2/2a",
+    "reason": "duplicate_head",
+    "head": "das Herz"
+  },
+  {
+    "raw": "holen (sich blaue Flecken holen) 6/M2/2a",
+    "reason": "duplicate_head",
+    "head": "holen"
+  },
+  {
+    "raw": "die Kasse, -n (die Kasse klingeln lassen)7/M4/2a",
+    "reason": "duplicate_head",
+    "head": "die Kasse"
+  },
+  {
+    "raw": "kommen, kommt, kam, ist gekommen (in Frage kommen)3/M2/2a",
+    "reason": "duplicate_head",
+    "head": "kommen"
+  },
+  {
+    "raw": "kommen, kommt, kam, ist gekommen (auf die Welt kommen)6/M2/2a",
+    "reason": "duplicate_head",
+    "head": "kommen"
+  },
+  {
+    "raw": "kommen, kommt, kam, ist gekommen (auf den Geschmack kommen)6/M4/1b",
+    "reason": "duplicate_head",
+    "head": "kommen"
+  },
+  {
+    "raw": "der Kontakt, -e (soziale Kontakte aufbauen)2/M3/2a",
+    "reason": "duplicate_head",
+    "head": "der Kontakt"
+  },
+  {
+    "raw": "der Kopf, \"-e (auf den Kopf gefallen sein)8/M3/2d",
+    "reason": "duplicate_head",
+    "head": "der Kopf"
+  },
+  {
+    "raw": "der Kopf, \"-e (Ein Gedanke geht mir durch den Kopf.)9/M1/2b",
+    "reason": "duplicate_head",
+    "head": "der Kopf"
+  },
+  {
+    "raw": "der Kopf, \"-e (den Kopf in den Nacken legen)10/M4/3c",
+    "reason": "duplicate_head",
+    "head": "der Kopf"
+  },
+  {
+    "raw": "die Kraft, \"-e (mit halber Kraft) 3/M3/2b",
+    "reason": "duplicate_head",
+    "head": "die Kraft"
+  },
+  {
+    "raw": "die Kraft, \"-e (höhere Kräfte) 4/M2/2c",
+    "reason": "duplicate_head",
+    "head": "die Kraft"
+  },
+  {
+    "raw": "die Lage, -n (eine Wohnung in guter Lage)4/M1/4",
+    "reason": "duplicate_head",
+    "head": "die Lage"
+  },
+  {
+    "raw": "die Lage, -n (in der Lage sein zu) 5/M1/1b",
+    "reason": "duplicate_head",
+    "head": "die Lage"
+  },
+  {
+    "raw": "laufen, läuft, lief, ist gelaufen (nach Plan laufen)5/M2/4",
+    "reason": "duplicate_head",
+    "head": "laufen"
+  },
+  {
+    "raw": "laufen, läuft, lief, ist gelaufen (dumm gelaufen)7/M1",
+    "reason": "duplicate_head",
+    "head": "laufen"
+  },
+  {
+    "raw": "die Leitung, -en (Sie hat die Leitung eines Unternehmens.)4/P",
+    "reason": "duplicate_head",
+    "head": "die Leitung"
+  },
+  {
+    "raw": "die Leitung, -en (Beim Telefonieren höre ich seinen Atem durch die Leitung.)10/M4/4a",
+    "reason": "duplicate_head",
+    "head": "die Leitung"
+  },
+  {
+    "raw": "machen (Erfahrungen machen) 2/M2/2",
+    "reason": "duplicate_head",
+    "head": "machen"
+  },
+  {
+    "raw": "machen (ein Hobby zum Beruf machen)3/P",
+    "reason": "duplicate_head",
+    "head": "machen"
+  },
+  {
+    "raw": "machen (Gewinn machen) 4/A",
+    "reason": "duplicate_head",
+    "head": "machen"
+  },
+  {
+    "raw": "machen (Mut machen) 8/A",
+    "reason": "duplicate_head",
+    "head": "machen"
+  },
+  {
+    "raw": "machen (sich breit machen) 8/M4/2c",
+    "reason": "duplicate_head",
+    "head": "machen"
+  },
+  {
+    "raw": "machen (Karriere machen) 9/M3/2a",
+    "reason": "duplicate_head",
+    "head": "machen"
+  },
+  {
+    "raw": "machen (sich auf den Weg machen)10/A",
+    "reason": "duplicate_head",
+    "head": "machen"
+  },
+  {
+    "raw": "der Mund, \"-er (nicht auf den Mund gefallen sein)2/M2/1a",
+    "reason": "duplicate_head",
+    "head": "der Mund"
+  },
+  {
+    "raw": "der Mund, \"-er (den Mund halten) 8/M4/2b",
+    "reason": "duplicate_head",
+    "head": "der Mund"
+  },
+  {
+    "raw": "näherkommen (sich), kommt näher, kam näher, ist nähergekommen (sich bei einem romantischen Abendessen näherkommen)9/M4/5a",
+    "reason": "duplicate_head",
+    "head": "näherkommen"
+  },
+  {
+    "raw": "nehmen, nimmt, nahm, hat genommen (den Mund ganz schön voll nehmen)2/M2/1a",
+    "reason": "duplicate_head",
+    "head": "nehmen"
+  },
+  {
+    "raw": "nehmen, nimmt, nahm, hat genommen (im Grunde genommen)2/M4/2a",
+    "reason": "duplicate_head",
+    "head": "nehmen"
+  },
+  {
+    "raw": "nehmen, nimmt, nahm, hat genommen (zu Hilfe nehmen)3/M3/2a",
+    "reason": "duplicate_head",
+    "head": "nehmen"
+  },
+  {
+    "raw": "nehmen, nimmt, nahm, hat genommen (eine Entwicklung nehmen)4/M1/3a",
+    "reason": "duplicate_head",
+    "head": "nehmen"
+  },
+  {
+    "raw": "nehmen, nimmt, nahm, hat genommen (Stellung nehmen zu)4/M2/3b",
+    "reason": "duplicate_head",
+    "head": "nehmen"
+  },
+  {
+    "raw": "nehmen, nimmt, nahm, hat genommen (etw. zu sich nehmen)6/M2/2a",
+    "reason": "duplicate_head",
+    "head": "nehmen"
+  },
+  {
+    "raw": "nehmen, nimmt, nahm, hat genommen (in den Mund nehmen)8/M1/1b",
+    "reason": "duplicate_head",
+    "head": "nehmen"
+  },
+  {
+    "raw": "nehmen, nimmt, nahm, hat genommen (sich das Leben nehmen)9/M2/2a",
+    "reason": "duplicate_head",
+    "head": "nehmen"
+  },
+  {
+    "raw": "nehmen, nimmt, nahm, hat genommen (auf etwas Bezug nehmen)10/M2/3b",
+    "reason": "duplicate_head",
+    "head": "nehmen"
+  },
+  {
+    "raw": "offen (keine Wünsche offen lassen)9/P",
+    "reason": "duplicate_head",
+    "head": "offen"
+  },
+  {
+    "raw": "die Organisation (Sg.) (Ein wichtiger Faktor meines Erfolgs ist gute Organisation.)3/M2/2a",
+    "reason": "duplicate_head",
+    "head": "die Organisation"
+  },
+  {
+    "raw": "pflegen (Klischees pflegen) 6/M2/2a",
+    "reason": "duplicate_head",
+    "head": "pflegen"
+  },
+  {
+    "raw": "praktizieren (ein praktizierender Arzt)7/M4/2a",
+    "reason": "duplicate_head",
+    "head": "praktizieren"
+  },
+  {
+    "raw": "die Praxis (Sg.) (In der Praxis sieht die Umsetzung so aus, dass ...)5/M1/2a",
+    "reason": "duplicate_head",
+    "head": "die Praxis"
+  },
+  {
+    "raw": "produzieren (einen Film produzieren)7/P",
+    "reason": "duplicate_head",
+    "head": "produzieren"
+  },
+  {
+    "raw": "der Rahmen, - (den finanziellen Rahmen sprengen)4/M2/2a",
+    "reason": "duplicate_head",
+    "head": "der Rahmen"
+  },
+  {
+    "raw": "der Raum, \"-e (virtueller Raum) 5/M1/2a",
+    "reason": "duplicate_head",
+    "head": "der Raum"
+  },
+  {
+    "raw": "der Raum, \"-e (der deutschsprachige Raum)7/M4/2a",
+    "reason": "duplicate_head",
+    "head": "der Raum"
+  },
+  {
+    "raw": "rechnen (mit + D.) (mit einem bestimmten Betrag rechnen)4/M2/2c",
+    "reason": "duplicate_head",
+    "head": "rechnen"
+  },
+  {
+    "raw": "das Recht, -e (zu Recht) 4/M2/2c",
+    "reason": "duplicate_head",
+    "head": "das Recht"
+  },
+  {
+    "raw": "reden (sich ein Problem von der Seele reden)6/M2/2a",
+    "reason": "duplicate_head",
+    "head": "reden"
+  },
+  {
+    "raw": "reden (wie ein Buch reden) 9/M4/3b",
+    "reason": "duplicate_head",
+    "head": "reden"
+  },
+  {
+    "raw": "die Regel, -n (nach allen Regeln der Kunst)9/M3/1",
+    "reason": "duplicate_head",
+    "head": "die Regel"
+  },
+  {
+    "raw": "reichen (jmd. die Hand reichen) 10/M4/3a",
+    "reason": "duplicate_head",
+    "head": "reichen"
+  },
+  {
+    "raw": "die Reihe, -n (an der Reihe sein) 4/M2/2a",
+    "reason": "duplicate_head",
+    "head": "die Reihe"
+  },
+  {
+    "raw": "rund um (+ A.) 9/M4/3a",
+    "reason": "duplicate_head",
+    "head": "rund um"
+  },
+  {
+    "raw": "schaffen (eine Basis schaffen für) 4/P",
+    "reason": "duplicate_head",
+    "head": "schaffen"
+  },
+  {
+    "raw": "schätzen (grob geschätzt) 10/M1/2b",
+    "reason": "duplicate_head",
+    "head": "schätzen"
+  },
+  {
+    "raw": "schlagen, schlägt, schlug, hat geschlagen (Mein Herz schlägt für Fußball.)3/A",
+    "reason": "duplicate_head",
+    "head": "schlagen"
+  },
+  {
+    "raw": "schließen (aus + D.), schließt, schloss, hat geschlossen (Aus einem Text schließen, dass …)4/M3/1c",
+    "reason": "duplicate_head",
+    "head": "schließen"
+  },
+  {
+    "raw": "schließen, schließt, schloss, hat geschlossen (eine Gesetzeslücke schließen)7/M3/3c",
+    "reason": "duplicate_head",
+    "head": "schließen"
+  },
+  {
+    "raw": "schließen (auf + A.), schließt, schloss, hat geschlossen (Das lässt darauf schließen, dass …)8/M3/2b",
+    "reason": "duplicate_head",
+    "head": "schließen"
+  },
+  {
+    "raw": "schließen, schließt, schloss, hat geschlossen (ein Café schließen)9/M1/4",
+    "reason": "duplicate_head",
+    "head": "schließen"
+  },
+  {
+    "raw": "der Schluss, \"-e (einen Schluss nahelegen)8/M1/1b",
+    "reason": "duplicate_head",
+    "head": "der Schluss"
+  },
+  {
+    "raw": "der Schritt, -e (den nächsten Schritt tun)5/A",
+    "reason": "duplicate_head",
+    "head": "der Schritt"
+  },
+  {
+    "raw": "der Schritt, -e (kleine Schritte gehen)5/M3/2a",
+    "reason": "duplicate_head",
+    "head": "der Schritt"
+  },
+  {
+    "raw": "sehen, sieht, sah, hat gesehen (keinen Ausweg mehr sehen)2/M2/2",
+    "reason": "duplicate_head",
+    "head": "sehen"
+  },
+  {
+    "raw": "sehen, sieht, sah, hat gesehen (Arbeitgeber sehen es gern, wenn man sich für andere einsetzt.)5/M4/2a",
+    "reason": "duplicate_head",
+    "head": "sehen"
+  },
+  {
+    "raw": "die Seite, -n (Jeder hat auch eine dunkle Seite.)7/M4/2a",
+    "reason": "duplicate_head",
+    "head": "die Seite"
+  },
+  {
+    "raw": "die Seite, -n (jmd. in die Seite kneifen)10/M4/3a",
+    "reason": "duplicate_head",
+    "head": "die Seite"
+  },
+  {
+    "raw": "setzen (Kommas und Punkte setzen)5/M4/3e",
+    "reason": "duplicate_head",
+    "head": "setzen"
+  },
+  {
+    "raw": "setzen (auf + A.) (auf den Erfolg eines Projekts setzen)7/M4/2a",
+    "reason": "duplicate_head",
+    "head": "setzen"
+  },
+  {
+    "raw": "die Sicherheit, -en (Sicherheiten bei der Bank hinterlegen)4/M4/5a",
+    "reason": "duplicate_head",
+    "head": "die Sicherheit"
+  },
+  {
+    "raw": "die Sorge, -n (sich Sorgen machen) 10/M2/3b",
+    "reason": "duplicate_head",
+    "head": "die Sorge"
+  },
+  {
+    "raw": "spritzen (Das Wasser spritzte ziemlich hoch.)10/M4/3c",
+    "reason": "duplicate_head",
+    "head": "spritzen"
+  },
+  {
+    "raw": "stehen, steht, stand, hat gestanden (an erster Stelle stehen)3/M4/2d",
+    "reason": "duplicate_head",
+    "head": "stehen"
+  },
+  {
+    "raw": "stehen, steht, stand, hat gestanden (Diese Behauptung kann ich nicht so stehen lassen.)3/M4/4a",
+    "reason": "duplicate_head",
+    "head": "stehen"
+  },
+  {
+    "raw": "stehen, steht, stand, hat gestanden (auf dem Spiel stehen)4/M2/2a",
+    "reason": "duplicate_head",
+    "head": "stehen"
+  },
+  {
+    "raw": "stehen, steht, stand, hat gestanden (im Vordergrund stehen)4/M3/2a",
+    "reason": "duplicate_head",
+    "head": "stehen"
+  },
+  {
+    "raw": "stehen, steht, stand, hat gestanden (im Mittelpunkt stehen)4/P",
+    "reason": "duplicate_head",
+    "head": "stehen"
+  },
+  {
+    "raw": "stehen, steht, stand, hat gestanden (auf dem Plan stehen)5/M2/4",
+    "reason": "duplicate_head",
+    "head": "stehen"
+  },
+  {
+    "raw": "stehen, steht, stand, hat gestanden (jmd. zur Seite stehen)5/M4/2a",
+    "reason": "duplicate_head",
+    "head": "stehen"
+  },
+  {
+    "raw": "stehen, steht, stand, hat gestanden (völlig neben sich stehen)6/M1/1a",
+    "reason": "duplicate_head",
+    "head": "stehen"
+  },
+  {
+    "raw": "stehen, steht, stand, hat gestanden (unter Strafe stehen)7/A/1b",
+    "reason": "duplicate_head",
+    "head": "stehen"
+  },
+  {
+    "raw": "stehen, steht, stand, hat gestanden (zur Auswahl stehen)7/M4/5",
+    "reason": "duplicate_head",
+    "head": "stehen"
+  },
+  {
+    "raw": "stehen, steht, stand, hat gestanden (hoch im Kurs stehen)7/P",
+    "reason": "duplicate_head",
+    "head": "stehen"
+  },
+  {
+    "raw": "stehen, steht, stand, hat gestanden (unter Druck stehen)8/M4/2b",
+    "reason": "duplicate_head",
+    "head": "stehen"
+  },
+  {
+    "raw": "stehen, steht, stand, hat gestanden (unter Beobachtung stehen)8/M4/2b",
+    "reason": "duplicate_head",
+    "head": "stehen"
+  },
+  {
+    "raw": "stehen, steht, stand, hat gestanden (gut/schlecht stehen um)8/P",
+    "reason": "duplicate_head",
+    "head": "stehen"
+  },
+  {
+    "raw": "stehen, steht, stand, hat gestanden (in den Startlöchern stehen)10/A",
+    "reason": "duplicate_head",
+    "head": "stehen"
+  },
+  {
+    "raw": "stehen, steht, stand, hat gestanden (zur Verfügung stehen)10/M1/2b",
+    "reason": "duplicate_head",
+    "head": "stehen"
+  },
+  {
+    "raw": "stehen, steht, stand, hat gestanden (klar vor Augen stehen)10/M1/2b",
+    "reason": "duplicate_head",
+    "head": "stehen"
+  },
+  {
+    "raw": "die Stelle, -n (an erster Stelle stehen)3/M4/2d",
+    "reason": "duplicate_head",
+    "head": "die Stelle"
+  },
+  {
+    "raw": "stellen (ins Netz stellen) 5/M1/2a",
+    "reason": "duplicate_head",
+    "head": "stellen"
+  },
+  {
+    "raw": "stellen (sein Leben in den Dienst einer Idee stellen)5/P",
+    "reason": "duplicate_head",
+    "head": "stellen"
+  },
+  {
+    "raw": "stoßen (auf + A.), stößt, stieß, ist gestoßen (Bei ihren Forschungen stießen sie auf ein neues Phänomen.)5/M3/2a",
+    "reason": "duplicate_head",
+    "head": "stoßen"
+  },
+  {
+    "raw": "die Struktur, -en (Struktur in einen Aufsatz bringen)5/M4/3a",
+    "reason": "duplicate_head",
+    "head": "die Struktur"
+  },
+  {
+    "raw": "die Struktur, -en (die Strukturen des Gesundheitswesens)6/M2/2a",
+    "reason": "duplicate_head",
+    "head": "die Struktur"
+  },
+  {
+    "raw": "die Tat, -en (jmd. mit Rat und Tat zur Seite stehen)5/M4/2a",
+    "reason": "duplicate_head",
+    "head": "die Tat"
+  },
+  {
+    "raw": "die Tat, -en (eine Tat begehen) 7/A/1b",
+    "reason": "duplicate_head",
+    "head": "die Tat"
+  },
+  {
+    "raw": "der Titel, - (In der Buchhandlung stehen viele Titel in den Regalen.)7/M4/2a",
+    "reason": "duplicate_head",
+    "head": "der Titel"
+  },
+  {
+    "raw": "treffen, trifft, traf, hat getroffen (eine Entscheidung treffen)3/M1/1d",
+    "reason": "duplicate_head",
+    "head": "treffen"
+  },
+  {
+    "raw": "treffen, trifft, traf, hat getroffen (etw. im Kern treffen)4/M2/2c",
+    "reason": "duplicate_head",
+    "head": "treffen"
+  },
+  {
+    "raw": "tun, tut, tat, hat getan (Biografien sind selten so ohne Brüche, wie immer getan wird.)8/M4/2b",
+    "reason": "duplicate_head",
+    "head": "tun"
+  },
+  {
+    "raw": "tun, tut, tat, hat getan (Es tut sich nichts.)9/M3/2a",
+    "reason": "duplicate_head",
+    "head": "tun"
+  },
+  {
+    "raw": "tun, tut, tat, hat getan (sich leicht/schwer tun mit)9/M3/2a",
+    "reason": "duplicate_head",
+    "head": "tun"
+  },
+  {
+    "raw": "Überblick (über + A.) (sich einen Überblick verschaffen über)3/M4/4a",
+    "reason": "duplicate_head",
+    "head": "Überblick"
+  },
+  {
+    "raw": "Überblick (über + A.) (den Überblick behalten über)7/M4/2a",
+    "reason": "duplicate_head",
+    "head": "Überblick"
+  },
+  {
+    "raw": "überzeugen (Dieses Argument überzeugt mich nicht.)2/M4/3",
+    "reason": "duplicate_head",
+    "head": "überzeugen"
+  },
+  {
+    "raw": "umgehen (mit + D.), geht um, ging um, ist umgegangen (Wie gehen Sie mit diesem Problem um?)2/M4/4a",
+    "reason": "duplicate_head",
+    "head": "umgehen"
+  },
+  {
+    "raw": "die Verbindung, -en (mit + D.) (Der Unfall steht in Verbindung mit der geleisteten Arbeit.)7/M3/2b",
+    "reason": "duplicate_head",
+    "head": "die Verbindung"
+  },
+  {
+    "raw": "vergeben, vergibt, vergab, hat vergeben (jmd. einen Fehler vergeben)8/A",
+    "reason": "duplicate_head",
+    "head": "vergeben"
+  },
+  {
+    "raw": "vergehen, vergeht, verging, ist vergangen (Die Lust am Essen kann einem vergehen.)6/M3/1b",
+    "reason": "duplicate_head",
+    "head": "vergehen"
+  },
+  {
+    "raw": "verlieren, verliert, verlor, hat verloren (den Überblick verlieren über)2/M1/2a",
+    "reason": "duplicate_head",
+    "head": "verlieren"
+  },
+  {
+    "raw": "verlieren, verliert, verlor, hat verloren (das Ziel nicht aus den Augen verlieren)5/A/2a",
+    "reason": "duplicate_head",
+    "head": "verlieren"
+  },
+  {
+    "raw": "verlieren, verliert, verlor, hat verloren (Gewicht verlieren)5/M3/2a",
+    "reason": "duplicate_head",
+    "head": "verlieren"
+  },
+  {
+    "raw": "verlieren, verliert, verlor, hat verloren (den Kontakt verlieren zu)6/M2/2a",
+    "reason": "duplicate_head",
+    "head": "verlieren"
+  },
+  {
+    "raw": "verlieren, verliert, verlor, hat verloren (das Gleichgewicht verlieren)10/M4/3a",
+    "reason": "duplicate_head",
+    "head": "verlieren"
+  },
+  {
+    "raw": "vermitteln (jmd. eine Perspektive vermitteln)8/M4/2b",
+    "reason": "duplicate_head",
+    "head": "vermitteln"
+  },
+  {
+    "raw": "voll(in vollem Gange sein) 7/M4/4",
+    "reason": "duplicate_head",
+    "head": "voll"
+  },
+  {
+    "raw": "vorkommen, kommt vor, kam vor, ist vorgekommen (Entschuldige, das kommt nicht wieder vor!)2/M2/1b",
+    "reason": "duplicate_head",
+    "head": "vorkommen"
+  },
+  {
+    "raw": "vorkommen, kommt vor, kam vor, ist vorgekommen (Manche Regeln kommen in der Alltagssprache nur selten vor.)2/M3/2a",
+    "reason": "duplicate_head",
+    "head": "vorkommen"
+  },
+  {
+    "raw": "der Weg, -e (neue Wege betreten) 9/M1/2b",
+    "reason": "duplicate_head",
+    "head": "der Weg"
+  },
+  {
+    "raw": "der Weg, -e (sich auf den Weg machen)10/A",
+    "reason": "duplicate_head",
+    "head": "der Weg"
+  },
+  {
+    "raw": "ziehen, zieht, zog, ist gezogen (von Job zu Job ziehen)1/M4/5a",
+    "reason": "duplicate_head",
+    "head": "ziehen"
+  },
+  {
+    "raw": "ziehen, zieht, zog, hat gezogen (Es zieht.)1/M4/6b",
+    "reason": "duplicate_head",
+    "head": "ziehen"
+  },
+  {
+    "raw": "ziehen, zieht, zog, hat gezogen (eine Konsequenz ziehen)3/M3/2d",
+    "reason": "duplicate_head",
+    "head": "ziehen"
+  },
+  {
+    "raw": "das Ziel, -e (sich Ziele setzen) 5/M3/2a",
+    "reason": "duplicate_head",
+    "head": "das Ziel"
+  },
+  {
+    "raw": "das Ziel, -e (ein Ziel vor Augen haben)8/M4/2b",
+    "reason": "duplicate_head",
+    "head": "das Ziel"
+  },
+  {
+    "raw": "der Zug, \"-e (Noch ein paar Züge, dann habe ich gewonnen.)9/M1/2b",
+    "reason": "duplicate_head",
+    "head": "der Zug"
+  },
+  {
+    "raw": "zurückkommen (auf + A.), kommt zurück, kam zurück, ist zurückgekommen (Ich möchte auf Ihre letzte Frage zurückkommen und …)6/M4/4b",
+    "reason": "duplicate_head",
+    "head": "zurückkommen"
+  }
+]

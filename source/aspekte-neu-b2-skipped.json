@@ -1,0 +1,397 @@
+[
+  {
+    "raw": "abgesehen (es auf jmd./etw. abgesehen haben) 2/Gr",
+    "reason": "duplicate_head",
+    "head": "abgesehen"
+  },
+  {
+    "raw": "ablegen (jmd. Rechenschaft ablegen) 7/M4/4a",
+    "reason": "duplicate_head",
+    "head": "ablegen"
+  },
+  {
+    "raw": "ablegen (das Abitur ablegen) 8/P",
+    "reason": "duplicate_head",
+    "head": "ablegen"
+  },
+  {
+    "raw": "annehmen, nahm an, hat angenommen (eine Herausforderung annehmen) 7/M2/2a",
+    "reason": "duplicate_head",
+    "head": "annehmen"
+  },
+  {
+    "raw": "annehmen, nahm an, hat angenommen (Man nimmt an, dass alle zwei Wochen eine Sprache stirbt.) 7/M3/2a",
+    "reason": "duplicate_head",
+    "head": "annehmen"
+  },
+  {
+    "raw": "ausfallen, fiel aus, ist ausgefallen (Seine Entscheidung fällt positiv aus.) 9/M4/4b",
+    "reason": "duplicate_head",
+    "head": "ausfallen"
+  },
+  {
+    "raw": "ausgesprochen 3/P ausgewechselt (sich wie ausgewechselt verhalten) 5/M1/1",
+    "reason": "invalid_head",
+    "head": "ausgesprochen 3/P ausgewechselt"
+  },
+  {
+    "raw": "ausmachen (Ein persönliches Gespräch kann viel ausmachen.) 6/M3/1b",
+    "reason": "duplicate_head",
+    "head": "ausmachen"
+  },
+  {
+    "raw": "ausmachen (den Reiz ausmachen) 8/M1/1c",
+    "reason": "duplicate_head",
+    "head": "ausmachen"
+  },
+  {
+    "raw": "beerdigen 9/P befassen (sich) (mit + D.) 9/P",
+    "reason": "invalid_head",
+    "head": "sich beerdigen 9/P befassen"
+  },
+  {
+    "raw": "beschäftigen (Der Prozess beschäftigt die ganze Nation.) 10/M4/6b",
+    "reason": "duplicate_head",
+    "head": "beschäftigen"
+  },
+  {
+    "raw": "Besprechung, die, -en (die Besprechung eines Buchs) 7/M4/2a",
+    "reason": "duplicate_head",
+    "head": "die Besprechung"
+  },
+  {
+    "raw": "bewusst (der bewusste Umgang mit etw.) 5/M4/5a",
+    "reason": "duplicate_head",
+    "head": "bewusst"
+  },
+  {
+    "raw": "bewusst (sich etw. bewusst machen) 6/M4/3a",
+    "reason": "duplicate_head",
+    "head": "bewusst"
+  },
+  {
+    "raw": "bringen, brachte, hat gebracht (jmd. aus dem Konzept bringen) 7/M4/4a",
+    "reason": "duplicate_head",
+    "head": "bringen"
+  },
+  {
+    "raw": "Charakter, der, -e (Die Charaktere im Buch sind gu t geschildert.) 7/M4/2a",
+    "reason": "duplicate_head",
+    "head": "der Charakter"
+  },
+  {
+    "raw": "Druck, der (Sg.) (Druck ausüben) 3/M2/2a",
+    "reason": "duplicate_head",
+    "head": "der Druck"
+  },
+  {
+    "raw": "Druck, der, \" -e (der Druck eines Buches) 8/M3/1b",
+    "reason": "duplicate_head",
+    "head": "der Druck"
+  },
+  {
+    "raw": "eingehen, ging ein, ist eingegangen (in die Geschichte eingehen) 10/P",
+    "reason": "duplicate_head",
+    "head": "eingehen"
+  },
+  {
+    "raw": "einig (in + D.) (sich in etw. einig sein) 1/M4/7 einlassen (sich) (auf + A.), ließ sich ein, hat sich eingelassen 7/M4/2a",
+    "reason": "invalid_head",
+    "head": "sich einig (in + D.) (sich in etw. einig sein) 1/M4/7 einlassen"
+  },
+  {
+    "raw": "einstellen (sich) (Erfolg stellt sich nicht über Nacht ein.) 5/M1/2a",
+    "reason": "duplicate_head",
+    "head": "sich einstellen"
+  },
+  {
+    "raw": "Entscheidung, die, -en (zu einer Entscheidung kommen) 9/M4/5b",
+    "reason": "duplicate_head",
+    "head": "die Entscheidung"
+  },
+  {
+    "raw": "Erfahrung, die, -en (Erfahrungen sammeln) 3/M4/3a",
+    "reason": "duplicate_head",
+    "head": "die Erfahrung"
+  },
+  {
+    "raw": "Erfahrung, die, -en (Erfahrungen einbringen) 3/M4/3a",
+    "reason": "duplicate_head",
+    "head": "die Erfahrung"
+  },
+  {
+    "raw": "erhalten, erhielt, hat erhalten (einen Ruf an die Universität erhalten) 5/P",
+    "reason": "duplicate_head",
+    "head": "erhalten"
+  },
+  {
+    "raw": "fallen, fiel, ist gefallen (Als die Mauer fiel, war ich noch gar nicht auf der Welt.) 8/M4/4b",
+    "reason": "duplicate_head",
+    "head": "fallen"
+  },
+  {
+    "raw": "Flügel, der, - (die Flügel einer Tür) 7/M4/3a",
+    "reason": "duplicate_head",
+    "head": "der Flügel"
+  },
+  {
+    "raw": "führen (eine Verhandlung führen) 2/M2/2a",
+    "reason": "duplicate_head",
+    "head": "führen"
+  },
+  {
+    "raw": "geben, gab, hat gegeben (eine Erklärung geben) 6/M3/1 b geben, gab, hat gegeben (den Vorzug geben) 6/M3/1b",
+    "reason": "duplicate_head",
+    "head": "geben"
+  },
+  {
+    "raw": "geben, gab, hat gegeben (sich Mühe geben) 6/M4/3a",
+    "reason": "duplicate_head",
+    "head": "geben"
+  },
+  {
+    "raw": "geben, gab, hat gegeben (Auskunft geben) 10/M3/2a",
+    "reason": "duplicate_head",
+    "head": "geben"
+  },
+  {
+    "raw": "gehen, ging, ist gegangen (jmd. aus dem Weg gehen) 6/M4/3a",
+    "reason": "duplicate_head",
+    "head": "gehen"
+  },
+  {
+    "raw": "Grenze, die, -n (jmd. Grenzen setzen) 10/M2/2a",
+    "reason": "duplicate_head",
+    "head": "die Grenze"
+  },
+  {
+    "raw": "hängen, hing, hat gehangen (an den Lippen hängen) 5/M1/1",
+    "reason": "duplicate_head",
+    "head": "hängen"
+  },
+  {
+    "raw": "hervorragend 2/P Herz, das, -en (jmd. ins Herz schließen) 7/M4/2a",
+    "reason": "invalid_head",
+    "head": "hervorragend 2/P Herz"
+  },
+  {
+    "raw": "Himmel, der, - (das Blaue vom Himmel versprechen) 9/M2/2c",
+    "reason": "duplicate_head",
+    "head": "der Himmel"
+  },
+  {
+    "raw": "kommen, kam, ist gekommen (in Betracht kommen) 4/Gr",
+    "reason": "duplicate_head",
+    "head": "kommen"
+  },
+  {
+    "raw": "kommen, kam, ist gekommen (zu einer Lösung kommen) 5/M4/6b",
+    "reason": "duplicate_head",
+    "head": "kommen"
+  },
+  {
+    "raw": "kommen, kam, ist gekommen (zur Welt kommen) 6/P",
+    "reason": "duplicate_head",
+    "head": "kommen"
+  },
+  {
+    "raw": "kommen, kam, ist gekommen (auf eine Idee kommen) 8/M3/1b",
+    "reason": "duplicate_head",
+    "head": "kommen"
+  },
+  {
+    "raw": "kommen, kam, ist gekommen (ums Leben kommen) 10/M4/6b",
+    "reason": "duplicate_head",
+    "head": "kommen"
+  },
+  {
+    "raw": "konstruktiv 2/M4/3b Konsument/in, der/die, -en/-nen 6/M1/1b",
+    "reason": "invalid_head",
+    "head": "konstruktiv 2/M4/3b Konsument"
+  },
+  {
+    "raw": "Konzept, das, -e (jmd. aus dem Konzept bringen) 7/M4/4a",
+    "reason": "duplicate_head",
+    "head": "das Konzept"
+  },
+  {
+    "raw": "Leben, das, - (ums Leben kommen) 10/M4/6b",
+    "reason": "duplicate_head",
+    "head": "das Leben"
+  },
+  {
+    "raw": "machen (sich an die Arbeit machen) 3/M3/3a",
+    "reason": "duplicate_head",
+    "head": "machen"
+  },
+  {
+    "raw": "Markt, der, \" -e (auf den Markt kommen) 10/M1/3c",
+    "reason": "duplicate_head",
+    "head": "der Markt"
+  },
+  {
+    "raw": "nehmen, nahm, hat genommen (Rücksicht nehmen) 2/M4/6a",
+    "reason": "duplicate_head",
+    "head": "nehmen"
+  },
+  {
+    "raw": "nehmen, nahm, hat genommen (sich in Acht nehmen) 4/Gr",
+    "reason": "duplicate_head",
+    "head": "nehmen"
+  },
+  {
+    "raw": "ohnehin 5/M4/2a Ohr, das, -en (viel um die Ohren haben) 6/M4/4b",
+    "reason": "invalid_head",
+    "head": "ohnehin 5/M4/2a Ohr"
+  },
+  {
+    "raw": "Organisation, die, -en („Die Tafeln\" sind eine soziale Organisation.) 4/P",
+    "reason": "duplicate_head",
+    "head": "die Organisation"
+  },
+  {
+    "raw": "philosophisch 7/M4/2 a phrasieren 2/P",
+    "reason": "invalid_head",
+    "head": "philosophisch 7/M4/2 a phrasieren"
+  },
+  {
+    "raw": "Preis, der, -e (jmd. einen Preis verleihen) 5/P",
+    "reason": "duplicate_head",
+    "head": "der Preis"
+  },
+  {
+    "raw": "Sache, die, -n (bei der Sache sein) 5/M1/2a",
+    "reason": "duplicate_head",
+    "head": "die Sache"
+  },
+  {
+    "raw": "sämtlich 1/M2 /2b sanft 5/M1/2a",
+    "reason": "invalid_head",
+    "head": "sämtlich 1/M2 /2b sanft"
+  },
+  {
+    "raw": "schaffen (Arbeitgeber sollten den Angestellten ein angenehmes Arbeitsumfeld schaffen.) 3/M2/2a",
+    "reason": "duplicate_head",
+    "head": "schaffen"
+  },
+  {
+    "raw": "schlagen, schlug, hat geschlagen (Mein Herz schlägt ganz schnell) 7/M2/3d",
+    "reason": "duplicate_head",
+    "head": "schlagen"
+  },
+  {
+    "raw": "schließen, schloss, hat geschlossen (etw./jmd. ins Herz schließen) 7/M4/2a",
+    "reason": "duplicate_head",
+    "head": "schließen"
+  },
+  {
+    "raw": "Seite, die, -n (jmd. zur Seite stehen) 4/M1/1c",
+    "reason": "duplicate_head",
+    "head": "die Seite"
+  },
+  {
+    "raw": "setzen (jmd. Grenzen setzen) 10/M2/2a",
+    "reason": "duplicate_head",
+    "head": "setzen"
+  },
+  {
+    "raw": "sperren (Die gesamte Innenstadt wurde für Autos gesperrt.) 10/M4/4a",
+    "reason": "duplicate_head",
+    "head": "sperren"
+  },
+  {
+    "raw": "stehen, stand, hat gestanden (finanziell auf eigenen Beinen stehen) 4/M4/2a",
+    "reason": "duplicate_head",
+    "head": "stehen"
+  },
+  {
+    "raw": "stehen, stand, hat gestanden (unter Wasser stehen) 5/M3/1b",
+    "reason": "duplicate_head",
+    "head": "stehen"
+  },
+  {
+    "raw": "stellen (vor die Wahl stellen) 4/M1/1b",
+    "reason": "duplicate_head",
+    "head": "stellen"
+  },
+  {
+    "raw": "stellen (etw. in Frage stellen) 4/M4/1a",
+    "reason": "duplicate_head",
+    "head": "stellen"
+  },
+  {
+    "raw": "stellen (die Weichen für etw. stellen) 5/M1/2a",
+    "reason": "duplicate_head",
+    "head": "stellen"
+  },
+  {
+    "raw": "stellen (zur Verfügung stellen) 6/M1/3c",
+    "reason": "duplicate_head",
+    "head": "stellen"
+  },
+  {
+    "raw": "stimmen (jmd. romantisch stimmen) 5/M3/1b",
+    "reason": "duplicate_head",
+    "head": "stimmen"
+  },
+  {
+    "raw": "ungebrochen 4/M4/2a ungefragt 2/P",
+    "reason": "invalid_head",
+    "head": "ungebrochen 4/M4/2a ungefragt"
+  },
+  {
+    "raw": "Verfügung, die (Sg.) (zur Verfügung stellen) 6/M1/3c",
+    "reason": "duplicate_head",
+    "head": "die Verfügung"
+  },
+  {
+    "raw": "verleihen, verlieh, hat verliehen (etw. einen Sinn verleihen) 7/M4/3b",
+    "reason": "duplicate_head",
+    "head": "verleihen"
+  },
+  {
+    "raw": "vernichten 4/M2/2 vernünftig 3/M2/2a",
+    "reason": "invalid_head",
+    "head": "vernichten 4/M2/2 vernünftig"
+  },
+  {
+    "raw": "vorkommen, kam vor, ist vorgekommen (Es kommt mir so vor, als würde ich nicht in dieses Team passen.) 6/M3/2b",
+    "reason": "duplicate_head",
+    "head": "vorkommen"
+  },
+  {
+    "raw": "Weg, der, -e (etw./jmd. aus dem Weg gehen) 5/M2/2b",
+    "reason": "duplicate_head",
+    "head": "der Weg"
+  },
+  {
+    "raw": "weisen, wies, hat gewiesen (in eine Richtung weisen) 7/M4/3a",
+    "reason": "duplicate_head",
+    "head": "weisen"
+  },
+  {
+    "raw": "Wert, der, -e (Das Thermometer zeigt einen hoh en Wert an.) 10/M2/1a",
+    "reason": "duplicate_head",
+    "head": "der Wert"
+  },
+  {
+    "raw": "wohltuend 9/M1/2a wohlwollend 6/M3/1b",
+    "reason": "invalid_head",
+    "head": "wohltuend 9/M1/2a wohlwollend"
+  },
+  {
+    "raw": "ziehen, zog, hat gezogen (Es zieht. Ma ch das Fenster zu.) 2/Gr",
+    "reason": "duplicate_head",
+    "head": "ziehen"
+  },
+  {
+    "raw": "ziehen, zog, ist gezogen (von Ort zu Ort ziehen) 9/M4/1b",
+    "reason": "duplicate_head",
+    "head": "ziehen"
+  },
+  {
+    "raw": "ziehen, zog, hat gezoge n (eine Grenze ziehen) 9/P",
+    "reason": "duplicate_head",
+    "head": "ziehen"
+  }
+]

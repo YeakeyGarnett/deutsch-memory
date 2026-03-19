@@ -1,10 +1,17 @@
 // 歌德 A1+A2 完整词库 - Part 1: 词组分类 + A-B
 const W1 = [
 // === 职业 Berufe ===
-{de:"der Angestellte",zh:"职员",pos:"n"},{de:"der Arzt",zh:"医生",pos:"n"},{de:"die Ärztin",zh:"女医生",pos:"n"},
-{de:"der Auszubildende",zh:"学徒",pos:"n"},{de:"der Autor",zh:"作者",pos:"n"},{de:"der Babysitter",zh:"保姆",pos:"n"},
-{de:"der Bäcker",zh:"面包师",pos:"n"},{de:"der Doktor",zh:"博士/医生",pos:"n"},{de:"der Fahrer",zh:"司机",pos:"n"},
-{de:"der Friseur",zh:"理发师",pos:"n"},{de:"der Handwerker",zh:"手工匠",pos:"n"},{de:"der Hausmann",zh:"家庭主夫",pos:"n"},
+{de:"der Angestellte",zh:"职员",pos:"n",example_de:"Der Angestellte arbeitet heute bis 18 Uhr im Büro.",example_zh:"这位职员今天在办公室工作到18点。"},
+{de:"der Arzt",zh:"医生",pos:"n",example_de:"Der Arzt erklärt mir die Medikamente ganz genau.",example_zh:"医生很仔细地给我说明这些药。"},
+{de:"die Ärztin",zh:"女医生",pos:"n",example_de:"Die Ärztin untersucht das Kind sehr vorsichtig.",example_zh:"女医生非常仔细地检查这个孩子。"},
+{de:"der Auszubildende",zh:"学徒",pos:"n",example_de:"Der Auszubildende lernt heute den neuen Ablauf in der Werkstatt.",example_zh:"这个学徒今天学习车间里的新流程。"},
+{de:"der Autor",zh:"作者",pos:"n",example_de:"Der Autor schreibt gerade an einem neuen Roman.",example_zh:"这位作者正在写一部新小说。"},
+{de:"der Babysitter",zh:"保姆",pos:"n",example_de:"Der Babysitter spielt am Abend noch mit den Kindern.",example_zh:"保姆晚上还会陪孩子们玩。"},
+{de:"der Bäcker",zh:"面包师",pos:"n",example_de:"Der Bäcker macht jeden Morgen frische Brötchen.",example_zh:"面包师每天早上都做新鲜的小面包。"},
+{de:"der Doktor",zh:"博士/医生",pos:"n",example_de:"Der Doktor hat morgen einen wichtigen Vortrag an der Uni.",example_zh:"这位博士明天在大学有一个重要讲座。"},
+{de:"der Fahrer",zh:"司机",pos:"n",example_de:"Der Fahrer wartet schon vor dem Bahnhof auf uns.",example_zh:"司机已经在火车站前等我们了。"},
+{de:"der Friseur",zh:"理发师",pos:"n",example_de:"Der Friseur schneidet meine Haare heute ein bisschen kürzer.",example_zh:"理发师今天把我的头发剪得稍微短一点。"},
+{de:"der Handwerker",zh:"手工匠",pos:"n"},{de:"der Hausmann",zh:"家庭主夫",pos:"n"},
 {de:"die Hausfrau",zh:"家庭主妇",pos:"n"},{de:"der Journalist",zh:"记者",pos:"n"},{de:"der Kaufmann",zh:"商人",pos:"n"},
 {de:"der Kellner",zh:"服务员",pos:"n"},{de:"der Koch",zh:"厨师",pos:"n"},{de:"der Krankenpfleger",zh:"护士(男)",pos:"n"},
 {de:"die Krankenschwester",zh:"护士(女)",pos:"n"},{de:"der Künstler",zh:"艺术家",pos:"n"},{de:"der Lehrer",zh:"老师",pos:"n"},

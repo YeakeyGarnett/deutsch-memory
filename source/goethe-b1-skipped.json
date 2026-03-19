@@ -1,0 +1,6264 @@
+[
+  {
+    "raw": "schrieb ab, ",
+    "reason": "invalid_head",
+    "head": "schrieb ab"
+  },
+  {
+    "raw": "hat abgeschrieben",
+    "reason": "invalid_head",
+    "head": "hat abgeschrieben"
+  },
+  {
+    "raw": "Matura",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "lehnte ab, hat abgelehnt",
+    "reason": "invalid_head",
+    "head": "lehnte ab"
+  },
+  {
+    "raw": "machte ab, hat abgemacht",
+    "reason": "invalid_head",
+    "head": "machte ab"
+  },
+  {
+    "raw": "nahm ab, ",
+    "reason": "invalid_head",
+    "head": "nahm ab"
+  },
+  {
+    "raw": "hat abgenommen",
+    "reason": "invalid_head",
+    "head": "hat abgenommen"
+  },
+  {
+    "raw": "abonnierte, hat abonniert",
+    "reason": "invalid_head",
+    "head": "abonnierte"
+  },
+  {
+    "raw": "ab, hat abgesagt",
+    "reason": "invalid_head",
+    "head": "ab"
+  },
+  {
+    "raw": "stimmte ab, ",
+    "reason": "invalid_head",
+    "head": "stimmte ab"
+  },
+  {
+    "raw": "hat abgestimmt",
+    "reason": "invalid_head",
+    "head": "hat abgestimmt"
+  },
+  {
+    "raw": "wusch ab, ",
+    "reason": "invalid_head",
+    "head": "wusch ab"
+  },
+  {
+    "raw": "hat abgewaschen",
+    "reason": "invalid_head",
+    "head": "hat abgewaschen"
+  },
+  {
+    "raw": "hat geachtet (auf)A",
+    "reason": "invalid_head",
+    "head": "hat geachtet"
+  },
+  {
+    "raw": "bog ab, ist abgebogen",
+    "reason": "invalid_head",
+    "head": "bog ab"
+  },
+  {
+    "raw": "fuhr ab, ist abgefahren",
+    "reason": "invalid_head",
+    "head": "fuhr ab"
+  },
+  {
+    "raw": "hat abgegeben",
+    "reason": "invalid_head",
+    "head": "hat abgegeben"
+  },
+  {
+    "raw": "ab, hat abgehangen (von)",
+    "reason": "invalid_head",
+    "head": "ab"
+  },
+  {
+    "raw": "hat abgehoben",
+    "reason": "invalid_head",
+    "head": "hat abgehoben"
+  },
+  {
+    "raw": "hat abgeholtEr hat die Hausaufgaben von mir",
+    "reason": "invalid_head",
+    "head": "hat abgeholt"
+  },
+  {
+    "raw": "abgeschrieben.",
+    "reason": "invalid_head",
+    "head": "abgeschrieben"
+  },
+  {
+    "raw": "sich, amüsierte sich, ",
+    "reason": "invalid_head",
+    "head": "sich"
+  },
+  {
+    "raw": "hat sich amüsiert",
+    "reason": "invalid_head",
+    "head": "hat sich amüsiert"
+  },
+  {
+    "raw": "analysierte, hat analysiert",
+    "reason": "invalid_head",
+    "head": "analysierte"
+  },
+  {
+    "raw": "bot an, hat angebotenAchtung!",
+    "reason": "invalid_head",
+    "head": "bot an"
+  },
+  {
+    "raw": "akzeptierte, hat akzeptiert",
+    "reason": "invalid_head",
+    "head": "akzeptierte"
+  },
+  {
+    "raw": "langweilig. ",
+    "reason": "invalid_head",
+    "head": "langweilig"
+  },
+  {
+    "raw": "alltägliche Geschichte.",
+    "reason": "invalid_head",
+    "head": "alltägliche Geschichte"
+  },
+  {
+    "raw": "hat angehabt",
+    "reason": "invalid_head",
+    "head": "hat angehabt"
+  },
+  {
+    "raw": "klickte an, hat angeklickt",
+    "reason": "invalid_head",
+    "head": "klickte an"
+  },
+  {
+    "raw": "kam an, ist angekommen",
+    "reason": "invalid_head",
+    "head": "kam an"
+  },
+  {
+    "raw": "kündigte an, ",
+    "reason": "invalid_head",
+    "head": "kündigte an"
+  },
+  {
+    "raw": "hat angekündigt",
+    "reason": "invalid_head",
+    "head": "hat angekündigt"
+  },
+  {
+    "raw": "meldete an, ",
+    "reason": "invalid_head",
+    "head": "meldete an"
+  },
+  {
+    "raw": "hat angemeldet",
+    "reason": "invalid_head",
+    "head": "hat angemeldet"
+  },
+  {
+    "raw": "nahm an, ",
+    "reason": "invalid_head",
+    "head": "nahm an"
+  },
+  {
+    "raw": "hat angenommen",
+    "reason": "invalid_head",
+    "head": "hat angenommen"
+  },
+  {
+    "raw": "hat angerufen",
+    "reason": "invalid_head",
+    "head": "hat angerufen"
+  },
+  {
+    "raw": "hat geändert",
+    "reason": "invalid_head",
+    "head": "hat geändert"
+  },
+  {
+    "raw": "erkannte an, ",
+    "reason": "invalid_head",
+    "head": "erkannte an"
+  },
+  {
+    "raw": "hat anerkannt",
+    "reason": "invalid_head",
+    "head": "hat anerkannt"
+  },
+  {
+    "raw": "fing an, hat angefangen",
+    "reason": "invalid_head",
+    "head": "fing an"
+  },
+  {
+    "raw": "hat angegeben",
+    "reason": "invalid_head",
+    "head": "hat angegeben"
+  },
+  {
+    "raw": "Hund tut dir nichts.",
+    "reason": "invalid_head",
+    "head": "Hund tut dir nichts"
+  },
+  {
+    "raw": "passiert.",
+    "reason": "invalid_head",
+    "head": "passiert"
+  },
+  {
+    "raw": "zeigte an, hat angezeigt",
+    "reason": "invalid_head",
+    "head": "zeigte an"
+  },
+  {
+    "raw": "zog an, hat angezogen",
+    "reason": "invalid_head",
+    "head": "zog an"
+  },
+  {
+    "raw": "A: Marille",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "arbeitete, hat gearbeitet",
+    "reason": "invalid_head",
+    "head": "arbeitete"
+  },
+  {
+    "raw": "schaffte an, ",
+    "reason": "invalid_head",
+    "head": "schaffte an"
+  },
+  {
+    "raw": "hat angeschafft",
+    "reason": "invalid_head",
+    "head": "hat angeschafft"
+  },
+  {
+    "raw": "schloss an, ",
+    "reason": "invalid_head",
+    "head": "schloss an"
+  },
+  {
+    "raw": "hat angeschlossen",
+    "reason": "invalid_head",
+    "head": "hat angeschlossen"
+  },
+  {
+    "raw": "schnallte an, ",
+    "reason": "invalid_head",
+    "head": "schnallte an"
+  },
+  {
+    "raw": "hat angeschnallt",
+    "reason": "invalid_head",
+    "head": "hat angeschnallt"
+  },
+  {
+    "raw": "hat angesehen",
+    "reason": "invalid_head",
+    "head": "hat angesehen"
+  },
+  {
+    "raw": "sprach an, ",
+    "reason": "invalid_head",
+    "head": "sprach an"
+  },
+  {
+    "raw": "hat angesprochen",
+    "reason": "invalid_head",
+    "head": "hat angesprochen"
+  },
+  {
+    "raw": "stellte an, hat angestellt",
+    "reason": "invalid_head",
+    "head": "stellte an"
+  },
+  {
+    "raw": "hat sich angestrengt",
+    "reason": "invalid_head",
+    "head": "hat sich angestrengt"
+  },
+  {
+    "raw": "wandte an, hat ange-",
+    "reason": "invalid_head",
+    "head": "wandte an"
+  },
+  {
+    "raw": "antwortete, hat geant-",
+    "reason": "invalid_head",
+    "head": "antwortete"
+  },
+  {
+    "raw": "möchte zuerst mit meinem Anwalt",
+    "reason": "invalid_head",
+    "head": "möchte zuerst mit meinem Anwalt"
+  },
+  {
+    "raw": "sprechen.",
+    "reason": "invalid_head",
+    "head": "sprechen"
+  },
+  {
+    "raw": "Wenn Sie hier parken, zeige ich Sie an.",
+    "reason": "invalid_head",
+    "head": "Wenn Sie hier parken"
+  },
+  {
+    "raw": "die Wohnungen sind zu teuer.",
+    "reason": "invalid_head",
+    "head": "die Wohnungen sind zu teuer"
+  },
+  {
+    "raw": "bekommen Sie eine Anzeige.",
+    "reason": "invalid_head",
+    "head": "bekommen Sie eine Anzeige"
+  },
+  {
+    "raw": "erkältest du dich.",
+    "reason": "invalid_head",
+    "head": "erkältest du dich"
+  },
+  {
+    "raw": "fiel auf, ist aufgefallen",
+    "reason": "invalid_head",
+    "head": "fiel auf"
+  },
+  {
+    "raw": "forderte auf, ",
+    "reason": "invalid_head",
+    "head": "forderte auf"
+  },
+  {
+    "raw": "hat aufgefordert",
+    "reason": "invalid_head",
+    "head": "hat aufgefordert"
+  },
+  {
+    "raw": "führte auf, hat aufgeführt",
+    "reason": "invalid_head",
+    "head": "führte auf"
+  },
+  {
+    "raw": "auf, hat aufgegeben",
+    "reason": "invalid_head",
+    "head": "auf"
+  },
+  {
+    "raw": "auf, hat aufgehalten",
+    "reason": "invalid_head",
+    "head": "auf"
+  },
+  {
+    "raw": "hob auf, hat aufgehoben",
+    "reason": "invalid_head",
+    "head": "hob auf"
+  },
+  {
+    "raw": "hörte auf, hat aufgehört",
+    "reason": "invalid_head",
+    "head": "hörte auf"
+  },
+  {
+    "raw": "hat aufgeladen",
+    "reason": "invalid_head",
+    "head": "hat aufgeladen"
+  },
+  {
+    "raw": "löste auf, hat aufgelöst",
+    "reason": "invalid_head",
+    "head": "löste auf"
+  },
+  {
+    "raw": "nahm auf, ",
+    "reason": "invalid_head",
+    "head": "nahm auf"
+  },
+  {
+    "raw": "hat aufgenommen",
+    "reason": "invalid_head",
+    "head": "hat aufgenommen"
+  },
+  {
+    "raw": "ärgerte, hat geärgert ",
+    "reason": "invalid_head",
+    "head": "ärgerte"
+  },
+  {
+    "raw": "hat geatmet",
+    "reason": "invalid_head",
+    "head": "hat geatmet"
+  },
+  {
+    "raw": "(A, CH: offen)",
+    "reason": "invalid_head",
+    "head": "(A"
+  },
+  {
+    "raw": "angenehmen Aufenthalt.",
+    "reason": "invalid_head",
+    "head": "angenehmen Aufenthalt"
+  },
+  {
+    "raw": "Mir ist aufgefallen, dass Harriett ganz",
+    "reason": "invalid_head",
+    "head": "Mir ist aufgefallen"
+  },
+  {
+    "raw": "blass ist.",
+    "reason": "invalid_head",
+    "head": "blass ist"
+  },
+  {
+    "raw": "zu sagen. ",
+    "reason": "invalid_head",
+    "head": "zu sagen"
+  },
+  {
+    "raw": "Sie erhalten eine Aufforderung, den",
+    "reason": "invalid_head",
+    "head": "Sie erhalten eine Aufforderung"
+  },
+  {
+    "raw": "Betrag bis Juni zu zahlen. ",
+    "reason": "invalid_head",
+    "head": "Betrag bis Juni zu zahlen"
+  },
+  {
+    "raw": "druckte aus, ",
+    "reason": "invalid_head",
+    "head": "druckte aus"
+  },
+  {
+    "raw": "hat ausgedruckt",
+    "reason": "invalid_head",
+    "head": "hat ausgedruckt"
+  },
+  {
+    "raw": "der Ausdruck, -e",
+    "reason": "duplicate_head",
+    "head": "der Ausdruck"
+  },
+  {
+    "raw": "fiel aus, ist ausgefallen",
+    "reason": "invalid_head",
+    "head": "fiel aus"
+  },
+  {
+    "raw": "füllte aus, hat ausgefüllt",
+    "reason": "invalid_head",
+    "head": "füllte aus"
+  },
+  {
+    "raw": "gab aus, hat ausgegeben",
+    "reason": "invalid_head",
+    "head": "gab aus"
+  },
+  {
+    "raw": "ging aus, ",
+    "reason": "invalid_head",
+    "head": "ging aus"
+  },
+  {
+    "raw": "ist ausgegangen",
+    "reason": "invalid_head",
+    "head": "ist ausgegangen"
+  },
+  {
+    "raw": "passte auf, ",
+    "reason": "invalid_head",
+    "head": "passte auf"
+  },
+  {
+    "raw": "hat aufgepasst",
+    "reason": "invalid_head",
+    "head": "hat aufgepasst"
+  },
+  {
+    "raw": "räumte auf, ",
+    "reason": "invalid_head",
+    "head": "räumte auf"
+  },
+  {
+    "raw": "hat aufgeräumt",
+    "reason": "invalid_head",
+    "head": "hat aufgeräumt"
+  },
+  {
+    "raw": "regte auf, ",
+    "reason": "invalid_head",
+    "head": "regte auf"
+  },
+  {
+    "raw": "hat aufgeregt",
+    "reason": "invalid_head",
+    "head": "hat aufgeregt"
+  },
+  {
+    "raw": "stand auf, ",
+    "reason": "invalid_head",
+    "head": "stand auf"
+  },
+  {
+    "raw": "ist aufgestanden",
+    "reason": "invalid_head",
+    "head": "ist aufgestanden"
+  },
+  {
+    "raw": "trat auf, ist aufgetreten",
+    "reason": "invalid_head",
+    "head": "trat auf"
+  },
+  {
+    "raw": "wachte auf, ",
+    "reason": "invalid_head",
+    "head": "wachte auf"
+  },
+  {
+    "raw": "ist aufgewacht",
+    "reason": "invalid_head",
+    "head": "ist aufgewacht"
+  },
+  {
+    "raw": "Lift",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "abgeschlossen.",
+    "reason": "invalid_head",
+    "head": "abgeschlossen"
+  },
+  {
+    "raw": "sicher eine Arbeit.",
+    "reason": "invalid_head",
+    "head": "sicher eine Arbeit"
+  },
+  {
+    "raw": "Für diesen Beruf müssen Sie gut ",
+    "reason": "invalid_head",
+    "head": "Für diesen Beruf müssen Sie gut"
+  },
+  {
+    "raw": "ausgebildet sein.",
+    "reason": "invalid_head",
+    "head": "ausgebildet sein"
+  },
+  {
+    "raw": "Kann ich das auf deinem Drucker ",
+    "reason": "invalid_head",
+    "head": "Kann ich das auf deinem Drucker"
+  },
+  {
+    "raw": "sprach aus, ",
+    "reason": "invalid_head",
+    "head": "sprach aus"
+  },
+  {
+    "raw": "hat ausgesprochen",
+    "reason": "invalid_head",
+    "head": "hat ausgesprochen"
+  },
+  {
+    "raw": "stellte aus, ",
+    "reason": "invalid_head",
+    "head": "stellte aus"
+  },
+  {
+    "raw": "hat ausgestellt",
+    "reason": "invalid_head",
+    "head": "hat ausgestellt"
+  },
+  {
+    "raw": "sucht aus, suchte aus, ",
+    "reason": "invalid_head",
+    "head": "sucht aus"
+  },
+  {
+    "raw": "hat ausgesucht",
+    "reason": "invalid_head",
+    "head": "hat ausgesucht"
+  },
+  {
+    "raw": "wählte aus, ",
+    "reason": "invalid_head",
+    "head": "wählte aus"
+  },
+  {
+    "raw": "hat ausgewählt",
+    "reason": "invalid_head",
+    "head": "hat ausgewählt"
+  },
+  {
+    "raw": "zog aus, ",
+    "reason": "invalid_head",
+    "head": "zog aus"
+  },
+  {
+    "raw": "hat/ist ausgezogen",
+    "reason": "invalid_head",
+    "head": "hat/ist ausgezogen"
+  },
+  {
+    "raw": "machte aus, ",
+    "reason": "invalid_head",
+    "head": "machte aus"
+  },
+  {
+    "raw": "hat ausgemacht",
+    "reason": "invalid_head",
+    "head": "hat ausgemacht"
+  },
+  {
+    "raw": "ichte aus, ",
+    "reason": "invalid_head",
+    "head": "ichte aus"
+  },
+  {
+    "raw": "hat ausgereicht",
+    "reason": "invalid_head",
+    "head": "hat ausgereicht"
+  },
+  {
+    "raw": "richtete aus, ",
+    "reason": "invalid_head",
+    "head": "richtete aus"
+  },
+  {
+    "raw": "hat ausgerichtet",
+    "reason": "invalid_head",
+    "head": "hat ausgerichtet"
+  },
+  {
+    "raw": "ruhte aus, hat ausgeruht",
+    "reason": "invalid_head",
+    "head": "ruhte aus"
+  },
+  {
+    "raw": "schloss aus, ",
+    "reason": "invalid_head",
+    "head": "schloss aus"
+  },
+  {
+    "raw": "hat ausgeschlossen",
+    "reason": "invalid_head",
+    "head": "hat ausgeschlossen"
+  },
+  {
+    "raw": "sah aus, ",
+    "reason": "invalid_head",
+    "head": "sah aus"
+  },
+  {
+    "raw": "hat ausgesehen",
+    "reason": "invalid_head",
+    "head": "hat ausgesehen"
+  },
+  {
+    "raw": "gute Aussichten im Beruf.",
+    "reason": "invalid_head",
+    "head": "gute Aussichten im Beruf"
+  },
+  {
+    "raw": "bastelte, hat gebastelt",
+    "reason": "invalid_head",
+    "head": "bastelte"
+  },
+  {
+    "raw": "hat gebaut",
+    "reason": "invalid_head",
+    "head": "hat gebaut"
+  },
+  {
+    "raw": "beachtete, hat beachtet",
+    "reason": "invalid_head",
+    "head": "beachtete"
+  },
+  {
+    "raw": "beantragte, hat beantragt",
+    "reason": "invalid_head",
+    "head": "beantragte"
+  },
+  {
+    "raw": "wortet, beantwortete, ",
+    "reason": "invalid_head",
+    "head": "wortet"
+  },
+  {
+    "raw": "hat beantwortet",
+    "reason": "invalid_head",
+    "head": "hat beantwortet"
+  },
+  {
+    "raw": "bedankte, hat bedankt",
+    "reason": "invalid_head",
+    "head": "bedankte"
+  },
+  {
+    "raw": "bedeutete, hat bedeutet",
+    "reason": "invalid_head",
+    "head": "bedeutete"
+  },
+  {
+    "raw": "backte, hat gebacken",
+    "reason": "invalid_head",
+    "head": "backte"
+  },
+  {
+    "raw": "CH: Perron",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "die Bank, -en",
+    "reason": "duplicate_head",
+    "head": "die Bank"
+  },
+  {
+    "raw": "-en (A, CH) ¡D: ",
+    "reason": "invalid_head",
+    "head": ""
+  },
+  {
+    "raw": "Geldautomat",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "(A) ¡ec-Karte/EC-Karte1. Setzen wir uns doch an die Bar!",
+    "reason": "invalid_head",
+    "head": "(A)"
+  },
+  {
+    "raw": "Hotelbar.",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "behauptete, ",
+    "reason": "invalid_head",
+    "head": "behauptete"
+  },
+  {
+    "raw": "hat behauptet",
+    "reason": "invalid_head",
+    "head": "hat behauptet"
+  },
+  {
+    "raw": "behinderte, hat behindert",
+    "reason": "invalid_head",
+    "head": "behinderte"
+  },
+  {
+    "raw": "hat gebissen",
+    "reason": "invalid_head",
+    "head": "hat gebissen"
+  },
+  {
+    "raw": "bekannt geben, gibt ",
+    "reason": "invalid_head",
+    "head": "bekannt geben"
+  },
+  {
+    "raw": "bekannt, gab bekannt, hat",
+    "reason": "invalid_head",
+    "head": "bekannt"
+  },
+  {
+    "raw": "bekannt gegeben",
+    "reason": "invalid_head",
+    "head": "bekannt gegeben"
+  },
+  {
+    "raw": "bekam, hat bekommenbedienen, bedient, ",
+    "reason": "invalid_head",
+    "head": "bekam"
+  },
+  {
+    "raw": "bediente, hat bedient",
+    "reason": "invalid_head",
+    "head": "bediente"
+  },
+  {
+    "raw": "-en",
+    "reason": "invalid_head",
+    "head": ""
+  },
+  {
+    "raw": "beeilte sich, ",
+    "reason": "invalid_head",
+    "head": "beeilte sich"
+  },
+  {
+    "raw": "hat sich beeilt",
+    "reason": "invalid_head",
+    "head": "hat sich beeilt"
+  },
+  {
+    "raw": "beendete, hat beendet",
+    "reason": "invalid_head",
+    "head": "beendete"
+  },
+  {
+    "raw": "sich, befand sich, ",
+    "reason": "invalid_head",
+    "head": "sich"
+  },
+  {
+    "raw": "hat sich befunden",
+    "reason": "invalid_head",
+    "head": "hat sich befunden"
+  },
+  {
+    "raw": "begegnete, ist begegnet",
+    "reason": "invalid_head",
+    "head": "begegnete"
+  },
+  {
+    "raw": "begann, hat begonnen",
+    "reason": "invalid_head",
+    "head": "begann"
+  },
+  {
+    "raw": "begleitete, hat begleitet",
+    "reason": "invalid_head",
+    "head": "begleitete"
+  },
+  {
+    "raw": "begründete, ",
+    "reason": "invalid_head",
+    "head": "begründete"
+  },
+  {
+    "raw": "hat begründet",
+    "reason": "invalid_head",
+    "head": "hat begründet"
+  },
+  {
+    "raw": "begrüßte, hat begrüßt",
+    "reason": "invalid_head",
+    "head": "begrüßte"
+  },
+  {
+    "raw": "hat behalten",
+    "reason": "invalid_head",
+    "head": "hat behalten"
+  },
+  {
+    "raw": "behandelte, ",
+    "reason": "invalid_head",
+    "head": "behandelte"
+  },
+  {
+    "raw": "hat behandelt1. Er behauptet, unsere Meinung sei nicht",
+    "reason": "invalid_head",
+    "head": "hat behandelt"
+  },
+  {
+    "raw": "wichtig.",
+    "reason": "invalid_head",
+    "head": "wichtig"
+  },
+  {
+    "raw": "Kollegen zu behaupten.",
+    "reason": "invalid_head",
+    "head": "Kollegen zu behaupten"
+  },
+  {
+    "raw": "den behindern.",
+    "reason": "invalid_head",
+    "head": "den behindern"
+  },
+  {
+    "raw": "Freunde behindert.",
+    "reason": "invalid_head",
+    "head": "Freunde behindert"
+  },
+  {
+    "raw": "berichtete, hat berichtet",
+    "reason": "invalid_head",
+    "head": "berichtete"
+  },
+  {
+    "raw": "beruhigte, hat beruhigt",
+    "reason": "invalid_head",
+    "head": "beruhigte"
+  },
+  {
+    "raw": "beschädigte, ",
+    "reason": "invalid_head",
+    "head": "beschädigte"
+  },
+  {
+    "raw": "hat beschädigt",
+    "reason": "invalid_head",
+    "head": "hat beschädigt"
+  },
+  {
+    "raw": "beschäftigte, ",
+    "reason": "invalid_head",
+    "head": "beschäftigte"
+  },
+  {
+    "raw": "hat beschäftigt",
+    "reason": "invalid_head",
+    "head": "hat beschäftigt"
+  },
+  {
+    "raw": "Bescheid sagen",
+    "reason": "invalid_head",
+    "head": "Bescheid sagen"
+  },
+  {
+    "raw": "Bescheid geben",
+    "reason": "invalid_head",
+    "head": "Bescheid geben"
+  },
+  {
+    "raw": "beschloss, ",
+    "reason": "invalid_head",
+    "head": "beschloss"
+  },
+  {
+    "raw": "hat beschlossen",
+    "reason": "invalid_head",
+    "head": "hat beschlossen"
+  },
+  {
+    "raw": "beschrieb, ",
+    "reason": "invalid_head",
+    "head": "beschrieb"
+  },
+  {
+    "raw": "hat beschrieben",
+    "reason": "invalid_head",
+    "head": "hat beschrieben"
+  },
+  {
+    "raw": "beschwert sich, ",
+    "reason": "invalid_head",
+    "head": "beschwert sich"
+  },
+  {
+    "raw": "beschwerte sich, ",
+    "reason": "invalid_head",
+    "head": "beschwerte sich"
+  },
+  {
+    "raw": "hat sich beschwertder Beleg, -e",
+    "reason": "invalid_head",
+    "head": "hat sich beschwertder Beleg"
+  },
+  {
+    "raw": "beleidigte, hat beleidigt",
+    "reason": "invalid_head",
+    "head": "beleidigte"
+  },
+  {
+    "raw": "bemerkte, hat bemerkt",
+    "reason": "invalid_head",
+    "head": "bemerkte"
+  },
+  {
+    "raw": "bemühte, hat bemüht",
+    "reason": "invalid_head",
+    "head": "bemühte"
+  },
+  {
+    "raw": "benötigte, hat benötigt",
+    "reason": "invalid_head",
+    "head": "benötigte"
+  },
+  {
+    "raw": "benutzte, hat benutzt",
+    "reason": "invalid_head",
+    "head": "benutzte"
+  },
+  {
+    "raw": "beobachtete, ",
+    "reason": "invalid_head",
+    "head": "beobachtete"
+  },
+  {
+    "raw": "hat beobachtet",
+    "reason": "invalid_head",
+    "head": "hat beobachtet"
+  },
+  {
+    "raw": "hat beraten",
+    "reason": "invalid_head",
+    "head": "hat beraten"
+  },
+  {
+    "raw": "berechnete, hat berechnet",
+    "reason": "invalid_head",
+    "head": "berechnete"
+  },
+  {
+    "raw": "gemacht.",
+    "reason": "invalid_head",
+    "head": "gemacht"
+  },
+  {
+    "raw": "Alle Zeitungen haben über den Unfall",
+    "reason": "invalid_head",
+    "head": "Alle Zeitungen haben über den Unfall"
+  },
+  {
+    "raw": "berichtet.",
+    "reason": "invalid_head",
+    "head": "berichtet"
+  },
+  {
+    "raw": "sich, beteiligte sich, ",
+    "reason": "invalid_head",
+    "head": "sich"
+  },
+  {
+    "raw": "hat sich beteiligt",
+    "reason": "invalid_head",
+    "head": "hat sich beteiligt"
+  },
+  {
+    "raw": "betreute, hat betreut",
+    "reason": "invalid_head",
+    "head": "betreute"
+  },
+  {
+    "raw": "hat betrogen",
+    "reason": "invalid_head",
+    "head": "hat betrogen"
+  },
+  {
+    "raw": "bewegte, hat bewegt",
+    "reason": "invalid_head",
+    "head": "bewegte"
+  },
+  {
+    "raw": "bewies, hat bewiesen",
+    "reason": "invalid_head",
+    "head": "bewies"
+  },
+  {
+    "raw": "sich, bewarb sich, ",
+    "reason": "invalid_head",
+    "head": "sich"
+  },
+  {
+    "raw": "hat sich beworben",
+    "reason": "invalid_head",
+    "head": "hat sich beworben"
+  },
+  {
+    "raw": "besetzte, hat besetzt ",
+    "reason": "invalid_head",
+    "head": "besetzte"
+  },
+  {
+    "raw": "besichtigte, hat besichtigt",
+    "reason": "invalid_head",
+    "head": "besichtigte"
+  },
+  {
+    "raw": "hat besessen",
+    "reason": "invalid_head",
+    "head": "hat besessen"
+  },
+  {
+    "raw": "besorgte, hat besorgt",
+    "reason": "invalid_head",
+    "head": "besorgte"
+  },
+  {
+    "raw": "besprach, ",
+    "reason": "invalid_head",
+    "head": "besprach"
+  },
+  {
+    "raw": "hat besprochen",
+    "reason": "invalid_head",
+    "head": "hat besprochen"
+  },
+  {
+    "raw": "bestätigte, ",
+    "reason": "invalid_head",
+    "head": "bestätigte"
+  },
+  {
+    "raw": "hat bestätigt",
+    "reason": "invalid_head",
+    "head": "hat bestätigt"
+  },
+  {
+    "raw": "bestand, hat bestanden",
+    "reason": "invalid_head",
+    "head": "bestand"
+  },
+  {
+    "raw": "bestellte, hat bestellt",
+    "reason": "invalid_head",
+    "head": "bestellte"
+  },
+  {
+    "raw": "bestrafte, hat bestraft",
+    "reason": "invalid_head",
+    "head": "bestrafte"
+  },
+  {
+    "raw": "besuchte, hat besucht",
+    "reason": "invalid_head",
+    "head": "besuchte"
+  },
+  {
+    "raw": "Geschenk kaufen. Wer möchte sich",
+    "reason": "invalid_head",
+    "head": "Geschenk kaufen. Wer möchte sich"
+  },
+  {
+    "raw": "ist geblieben",
+    "reason": "invalid_head",
+    "head": "ist geblieben"
+  },
+  {
+    "raw": "hat geblitzt",
+    "reason": "invalid_head",
+    "head": "hat geblitzt"
+  },
+  {
+    "raw": "hat geblüht",
+    "reason": "invalid_head",
+    "head": "hat geblüht"
+  },
+  {
+    "raw": "hat geblutet",
+    "reason": "invalid_head",
+    "head": "hat geblutet"
+  },
+  {
+    "raw": "bezahlte, hat bezahlt",
+    "reason": "invalid_head",
+    "head": "bezahlte"
+  },
+  {
+    "raw": "hat geboten",
+    "reason": "invalid_head",
+    "head": "hat geboten"
+  },
+  {
+    "raw": "Fahrkarte ",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "ein bisschen",
+    "reason": "invalid_head",
+    "head": "ein bisschen"
+  },
+  {
+    "raw": "hat gebetenIch habe eine Bitte. Kann ich mal Ihr",
+    "reason": "invalid_head",
+    "head": "hat gebeten"
+  },
+  {
+    "raw": "A: Kuvert; CH: Couvert",
+    "reason": "invalid_head",
+    "head": ""
+  },
+  {
+    "raw": "CH: Portemonnaie/Port-",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "monee; A: Geldbörse",
+    "reason": "invalid_head",
+    "head": "monee; A: Geldbörse"
+  },
+  {
+    "raw": "hat gebracht",
+    "reason": "invalid_head",
+    "head": "hat gebracht"
+  },
+  {
+    "raw": "Semmel; CH: Brötli",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "Brötchen; A: Semmel",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "Junge",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "hat gebuchtder Boden, ¨-",
+    "reason": "invalid_head",
+    "head": "hat gebuchtder Boden"
+  },
+  {
+    "raw": "hat gebraten",
+    "reason": "invalid_head",
+    "head": "hat gebraten"
+  },
+  {
+    "raw": "brauchte, hat gebraucht",
+    "reason": "invalid_head",
+    "head": "brauchte"
+  },
+  {
+    "raw": "hat gebrochen",
+    "reason": "invalid_head",
+    "head": "hat gebrochen"
+  },
+  {
+    "raw": "bremste, hat gebremst",
+    "reason": "invalid_head",
+    "head": "bremste"
+  },
+  {
+    "raw": "hat gebranntIch schreibe nicht gern Briefe. ",
+    "reason": "invalid_head",
+    "head": "hat gebrannt"
+  },
+  {
+    "raw": "Briefmarken bekommen Sie am ",
+    "reason": "invalid_head",
+    "head": "Briefmarken bekommen Sie am"
+  },
+  {
+    "raw": "Briefumschlag; A: Kuvert",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "D",
+    "reason": "invalid_head",
+    "head": ""
+  },
+  {
+    "raw": "biert, buchstabierte, ",
+    "reason": "invalid_head",
+    "head": "biert"
+  },
+  {
+    "raw": "hat buchstabiert",
+    "reason": "invalid_head",
+    "head": "hat buchstabiert"
+  },
+  {
+    "raw": "A: Dose",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "C",
+    "reason": "invalid_head",
+    "head": ""
+  },
+  {
+    "raw": "Sessel gekauft.",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "Schokolade genommen.",
+    "reason": "invalid_head",
+    "head": "Schokolade genommen"
+  },
+  {
+    "raw": "hat gedauert",
+    "reason": "invalid_head",
+    "head": "hat gedauert"
+  },
+  {
+    "raw": "dekorierte, hat dekoriert",
+    "reason": "invalid_head",
+    "head": "dekorierte"
+  },
+  {
+    "raw": "hat gedacht",
+    "reason": "invalid_head",
+    "head": "hat gedacht"
+  },
+  {
+    "raw": "derselbe, dieselbe, ",
+    "reason": "invalid_head",
+    "head": "derselbe"
+  },
+  {
+    "raw": "Nachspeise",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "hat gedankt",
+    "reason": "invalid_head",
+    "head": "hat gedankt"
+  },
+  {
+    "raw": "stellte dar, hat dargestellt",
+    "reason": "invalid_head",
+    "head": "stellte dar"
+  },
+  {
+    "raw": "halbe Stunde. ",
+    "reason": "invalid_head",
+    "head": "halbe Stunde"
+  },
+  {
+    "raw": "einer Woche ausleihen. ",
+    "reason": "invalid_head",
+    "head": "einer Woche ausleihen"
+  },
+  {
+    "raw": "interessant.",
+    "reason": "invalid_head",
+    "head": "interessant"
+  },
+  {
+    "raw": "stört mich. ",
+    "reason": "invalid_head",
+    "head": "stört mich"
+  },
+  {
+    "raw": "Lampe an der Decke.",
+    "reason": "invalid_head",
+    "head": "Lampe an der Decke"
+  },
+  {
+    "raw": "Mir ist kalt.",
+    "reason": "invalid_head",
+    "head": "Mir ist kalt"
+  },
+  {
+    "raw": "Hilfst du mir, den Tisch für die Party",
+    "reason": "invalid_head",
+    "head": "Hilfst du mir"
+  },
+  {
+    "raw": "diskutierte, hat diskutiert",
+    "reason": "invalid_head",
+    "head": "diskutierte"
+  },
+  {
+    "raw": "donnerte, hat gedonnert",
+    "reason": "invalid_head",
+    "head": "donnerte"
+  },
+  {
+    "raw": "Büchse",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "hat gedient",
+    "reason": "invalid_head",
+    "head": "hat gedient"
+  },
+  {
+    "raw": "-sWir haben lange diskutiert, wie wir das",
+    "reason": "invalid_head",
+    "head": ""
+  },
+  {
+    "raw": "Büro einrichten sollen.",
+    "reason": "invalid_head",
+    "head": "Büro einrichten sollen"
+  },
+  {
+    "raw": "Im Fernsehen gab es eine Diskussion",
+    "reason": "invalid_head",
+    "head": "Im Fernsehen gab es eine Diskussion"
+  },
+  {
+    "raw": "zum Thema „Kinderbetreuung“. ",
+    "reason": "invalid_head",
+    "head": "zum Thema „Kinderbetreuung\""
+  },
+  {
+    "raw": "Diese Firma transportiert Waren auch",
+    "reason": "invalid_head",
+    "head": "Diese Firma transportiert Waren auch"
+  },
+  {
+    "raw": "über große Distanzen.",
+    "reason": "invalid_head",
+    "head": "über große Distanzen"
+  },
+  {
+    "raw": "schon.",
+    "reason": "invalid_head",
+    "head": "schon"
+  },
+  {
+    "raw": "komme doch mit in die Stadt.",
+    "reason": "invalid_head",
+    "head": "komme doch mit in die Stadt"
+  },
+  {
+    "raw": "zum Doktor.",
+    "reason": "invalid_head",
+    "head": "zum Doktor"
+  },
+  {
+    "raw": "dürfen, darf, durfte, ",
+    "reason": "invalid_head",
+    "head": "dürfen"
+  },
+  {
+    "raw": "hat gedurft (hat dürfen ",
+    "reason": "invalid_head",
+    "head": "hat gedurft"
+  },
+  {
+    "raw": "als Modalverb)",
+    "reason": "invalid_head",
+    "head": "als Modalverb)"
+  },
+  {
+    "raw": "duschte, hat geduscht",
+    "reason": "invalid_head",
+    "head": "duschte"
+  },
+  {
+    "raw": "E",
+    "reason": "invalid_head",
+    "head": ""
+  },
+  {
+    "raw": "hat gedreht",
+    "reason": "invalid_head",
+    "head": "hat gedreht"
+  },
+  {
+    "raw": "drin, drinnen",
+    "reason": "invalid_head",
+    "head": "drin"
+  },
+  {
+    "raw": "hat gedruckt",
+    "reason": "invalid_head",
+    "head": "hat gedruckt"
+  },
+  {
+    "raw": "hat gedrückt",
+    "reason": "invalid_head",
+    "head": "hat gedrückt"
+  },
+  {
+    "raw": "geheizt.",
+    "reason": "invalid_head",
+    "head": "geheizt"
+  },
+  {
+    "raw": "einen Freund bekommen.",
+    "reason": "invalid_head",
+    "head": "einen Freund bekommen"
+  },
+  {
+    "raw": "hat/ist geeilt ",
+    "reason": "invalid_head",
+    "head": "hat/ist geeilt"
+  },
+  {
+    "raw": "brach ein, ",
+    "reason": "invalid_head",
+    "head": "brach ein"
+  },
+  {
+    "raw": "ist eingebrochen",
+    "reason": "invalid_head",
+    "head": "ist eingebrochen"
+  },
+  {
+    "raw": "ist eingefallen",
+    "reason": "invalid_head",
+    "head": "ist eingefallen"
+  },
+  {
+    "raw": "echt",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "die ec-Karte/EC-Karte ¡",
+    "reason": "invalid_head",
+    "head": "die ec-Karte"
+  },
+  {
+    "raw": "A: Bankomat-Karte ",
+    "reason": "invalid_head",
+    "head": ""
+  },
+  {
+    "raw": "Eck",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "Ecke",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "eignete sich, ",
+    "reason": "invalid_head",
+    "head": "eignete sich"
+  },
+  {
+    "raw": "hat sich geeignetEs eilt sehr. Bitte machen Sie schnell.",
+    "reason": "invalid_head",
+    "head": "hat sich geeignet"
+  },
+  {
+    "raw": "packte ein, hat eingepackt",
+    "reason": "invalid_head",
+    "head": "packte ein"
+  },
+  {
+    "raw": "richtete ein, ",
+    "reason": "invalid_head",
+    "head": "richtete ein"
+  },
+  {
+    "raw": "hat eingerichtet",
+    "reason": "invalid_head",
+    "head": "hat eingerichtet"
+  },
+  {
+    "raw": "schaltete ein, ",
+    "reason": "invalid_head",
+    "head": "schaltete ein"
+  },
+  {
+    "raw": "hat eingeschaltet",
+    "reason": "invalid_head",
+    "head": "hat eingeschaltet"
+  },
+  {
+    "raw": "setzte ein, hat eingesetzt",
+    "reason": "invalid_head",
+    "head": "setzte ein"
+  },
+  {
+    "raw": "ein, ist eingestiegen",
+    "reason": "invalid_head",
+    "head": "ein"
+  },
+  {
+    "raw": "stellte ein, hat eingestellt",
+    "reason": "invalid_head",
+    "head": "stellte ein"
+  },
+  {
+    "raw": "trug ein, hat eingetragen",
+    "reason": "invalid_head",
+    "head": "trug ein"
+  },
+  {
+    "raw": "ein, ist eingetreten",
+    "reason": "invalid_head",
+    "head": "ein"
+  },
+  {
+    "raw": "beeinflusste, ",
+    "reason": "invalid_head",
+    "head": "beeinflusste"
+  },
+  {
+    "raw": "hat beeinflusst",
+    "reason": "invalid_head",
+    "head": "hat beeinflusst"
+  },
+  {
+    "raw": "fügte ein, hat eingefügt",
+    "reason": "invalid_head",
+    "head": "fügte ein"
+  },
+  {
+    "raw": "führte ein, hat eingeführt",
+    "reason": "invalid_head",
+    "head": "führte ein"
+  },
+  {
+    "raw": "einigte sich, ",
+    "reason": "invalid_head",
+    "head": "einigte sich"
+  },
+  {
+    "raw": "hat sich geeinigt",
+    "reason": "invalid_head",
+    "head": "hat sich geeinigt"
+  },
+  {
+    "raw": "kaufte ein, hat eingekauft",
+    "reason": "invalid_head",
+    "head": "kaufte ein"
+  },
+  {
+    "raw": "hat eingeladen",
+    "reason": "invalid_head",
+    "head": "hat eingeladen"
+  },
+  {
+    "raw": "nahm ein, ",
+    "reason": "invalid_head",
+    "head": "nahm ein"
+  },
+  {
+    "raw": "hat eingenommenUnser Geschäft läuft gut. Unsere ",
+    "reason": "invalid_head",
+    "head": "hat eingenommen"
+  },
+  {
+    "raw": "Einnahmen waren in diesem Monat",
+    "reason": "invalid_head",
+    "head": "Einnahmen waren in diesem Monat"
+  },
+  {
+    "raw": "höher als im letzten.",
+    "reason": "invalid_head",
+    "head": "höher als im letzten"
+  },
+  {
+    "raw": "hat geendet",
+    "reason": "invalid_head",
+    "head": "hat geendet"
+  },
+  {
+    "raw": "entdeckte, hat entdeckt",
+    "reason": "invalid_head",
+    "head": "entdeckte"
+  },
+  {
+    "raw": "entfernte, hat entfernt",
+    "reason": "invalid_head",
+    "head": "entfernte"
+  },
+  {
+    "raw": "thielt, hat enthalten",
+    "reason": "invalid_head",
+    "head": "thielt"
+  },
+  {
+    "raw": "entließ, hat entlassen",
+    "reason": "invalid_head",
+    "head": "entließ"
+  },
+  {
+    "raw": "zahlte ein, hat eingezahlt",
+    "reason": "invalid_head",
+    "head": "zahlte ein"
+  },
+  {
+    "raw": "zog ein, ist eingezogen",
+    "reason": "invalid_head",
+    "head": "zog ein"
+  },
+  {
+    "raw": "das Eis (D, A) ¡CH:",
+    "reason": "invalid_head",
+    "head": "das Eis (D"
+  },
+  {
+    "raw": "Glace/Glacé ",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "empfing, hat empfangen",
+    "reason": "invalid_head",
+    "head": "empfing"
+  },
+  {
+    "raw": "empfahl, hat empfohlen",
+    "reason": "invalid_head",
+    "head": "empfahl"
+  },
+  {
+    "raw": "August statt.",
+    "reason": "invalid_head",
+    "head": "August statt"
+  },
+  {
+    "raw": "fest.",
+    "reason": "invalid_head",
+    "head": "fest"
+  },
+  {
+    "raw": "Wohnung gefunden.",
+    "reason": "invalid_head",
+    "head": "Wohnung gefunden"
+  },
+  {
+    "raw": "Kartoffel",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "ereignet sich, ",
+    "reason": "invalid_head",
+    "head": "ereignet sich"
+  },
+  {
+    "raw": "ereignete sich, ",
+    "reason": "invalid_head",
+    "head": "ereignete sich"
+  },
+  {
+    "raw": "hat sich ereignet",
+    "reason": "invalid_head",
+    "head": "hat sich ereignet"
+  },
+  {
+    "raw": "hat erfahren",
+    "reason": "invalid_head",
+    "head": "hat erfahren"
+  },
+  {
+    "raw": "hat erfunden",
+    "reason": "invalid_head",
+    "head": "hat erfunden"
+  },
+  {
+    "raw": "erforderte, hat erfordert",
+    "reason": "invalid_head",
+    "head": "erforderte"
+  },
+  {
+    "raw": "hat erfüllt",
+    "reason": "invalid_head",
+    "head": "hat erfüllt"
+  },
+  {
+    "raw": "ergänzte, hat ergänzt ",
+    "reason": "invalid_head",
+    "head": "ergänzte"
+  },
+  {
+    "raw": "hat erhalten",
+    "reason": "invalid_head",
+    "head": "hat erhalten"
+  },
+  {
+    "raw": "hat erhöhtentscheiden, entscheidet,",
+    "reason": "invalid_head",
+    "head": "hat erhöhtentscheiden"
+  },
+  {
+    "raw": "entschied, ",
+    "reason": "invalid_head",
+    "head": "entschied"
+  },
+  {
+    "raw": "hat entschieden",
+    "reason": "invalid_head",
+    "head": "hat entschieden"
+  },
+  {
+    "raw": "entschließt sich, ",
+    "reason": "invalid_head",
+    "head": "entschließt sich"
+  },
+  {
+    "raw": "entschloss sich, ",
+    "reason": "invalid_head",
+    "head": "entschloss sich"
+  },
+  {
+    "raw": "hat sich entschlossen",
+    "reason": "invalid_head",
+    "head": "hat sich entschlossen"
+  },
+  {
+    "raw": "entschuldigt, ",
+    "reason": "invalid_head",
+    "head": "entschuldigt"
+  },
+  {
+    "raw": "entschuldigte, ",
+    "reason": "invalid_head",
+    "head": "entschuldigte"
+  },
+  {
+    "raw": "hat entschuldigt",
+    "reason": "invalid_head",
+    "head": "hat entschuldigt"
+  },
+  {
+    "raw": "entsorgte, hat entsorgt",
+    "reason": "invalid_head",
+    "head": "entsorgte"
+  },
+  {
+    "raw": "entstand, ist entstanden",
+    "reason": "invalid_head",
+    "head": "entstand"
+  },
+  {
+    "raw": "enttäuschte, hat ent-",
+    "reason": "invalid_head",
+    "head": "enttäuschte"
+  },
+  {
+    "raw": "entweder ... oder",
+    "reason": "invalid_head",
+    "head": "entweder ... oder"
+  },
+  {
+    "raw": "entwickelte, ",
+    "reason": "invalid_head",
+    "head": "entwickelte"
+  },
+  {
+    "raw": "hat entwickelt",
+    "reason": "invalid_head",
+    "head": "hat entwickelt"
+  },
+  {
+    "raw": "aus fast allen Ländern der Erde teil.",
+    "reason": "invalid_head",
+    "head": "aus fast allen Ländern der Erde teil"
+  },
+  {
+    "raw": "Kann ich bitte noch Erdäpfel ",
+    "reason": "invalid_head",
+    "head": "Kann ich bitte noch Erdäpfel"
+  },
+  {
+    "raw": "erledigte, hat erledigt",
+    "reason": "invalid_head",
+    "head": "erledigte"
+  },
+  {
+    "raw": "erleichterte, ",
+    "reason": "invalid_head",
+    "head": "erleichterte"
+  },
+  {
+    "raw": "hat erleichtert",
+    "reason": "invalid_head",
+    "head": "hat erleichtert"
+  },
+  {
+    "raw": "ernährte, hat ernährt",
+    "reason": "invalid_head",
+    "head": "ernährte"
+  },
+  {
+    "raw": "eröffnete, hat eröffnet",
+    "reason": "invalid_head",
+    "head": "eröffnete"
+  },
+  {
+    "raw": "erreichte, hat erreicht",
+    "reason": "invalid_head",
+    "head": "erreichte"
+  },
+  {
+    "raw": "erschrak, ist erschrocken/",
+    "reason": "invalid_head",
+    "head": "erschrak"
+  },
+  {
+    "raw": "jdn. erschrecken, ",
+    "reason": "invalid_head",
+    "head": "jdn. erschrecken"
+  },
+  {
+    "raw": "erschreckt, erschreckte,",
+    "reason": "invalid_head",
+    "head": "erschreckt"
+  },
+  {
+    "raw": "hat erschreckt",
+    "reason": "invalid_head",
+    "head": "hat erschreckt"
+  },
+  {
+    "raw": "hat ersetzt",
+    "reason": "invalid_head",
+    "head": "hat ersetzt"
+  },
+  {
+    "raw": "erstdie Erhöhung, -en",
+    "reason": "invalid_head",
+    "head": "erstdie Erhöhung"
+  },
+  {
+    "raw": "erholt sich, ",
+    "reason": "invalid_head",
+    "head": "erholt sich"
+  },
+  {
+    "raw": "erholte sich, ",
+    "reason": "invalid_head",
+    "head": "erholte sich"
+  },
+  {
+    "raw": "hat sich erholt",
+    "reason": "invalid_head",
+    "head": "hat sich erholt"
+  },
+  {
+    "raw": "erinnerte, hat erinnert",
+    "reason": "invalid_head",
+    "head": "erinnerte"
+  },
+  {
+    "raw": "erkältete sich, ",
+    "reason": "invalid_head",
+    "head": "erkältete sich"
+  },
+  {
+    "raw": "hat sich erkältet",
+    "reason": "invalid_head",
+    "head": "hat sich erkältet"
+  },
+  {
+    "raw": "erkannte, hat erkannt",
+    "reason": "invalid_head",
+    "head": "erkannte"
+  },
+  {
+    "raw": "hat erklärt",
+    "reason": "invalid_head",
+    "head": "hat erklärt"
+  },
+  {
+    "raw": "erkundigt sich, erkundigte",
+    "reason": "invalid_head",
+    "head": "erkundigt sich"
+  },
+  {
+    "raw": "sich, hat sich erkundigt",
+    "reason": "invalid_head",
+    "head": "sich"
+  },
+  {
+    "raw": "erlaubte, hat erlaubt",
+    "reason": "invalid_head",
+    "head": "erlaubte"
+  },
+  {
+    "raw": "hat erlebt",
+    "reason": "invalid_head",
+    "head": "hat erlebt"
+  },
+  {
+    "raw": "F",
+    "reason": "invalid_head",
+    "head": ""
+  },
+  {
+    "raw": "erstellte, hat erstellt",
+    "reason": "invalid_head",
+    "head": "erstellte"
+  },
+  {
+    "raw": "erwartete, hat erwartet",
+    "reason": "invalid_head",
+    "head": "erwartete"
+  },
+  {
+    "raw": "erzählte, hat erzählt",
+    "reason": "invalid_head",
+    "head": "erzählte"
+  },
+  {
+    "raw": "hat erzogen",
+    "reason": "invalid_head",
+    "head": "hat erzogen"
+  },
+  {
+    "raw": "hat gegessen",
+    "reason": "invalid_head",
+    "head": "hat gegessen"
+  },
+  {
+    "raw": "Stock",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "10 Minuten bis zur Arbeit.",
+    "reason": "invalid_head",
+    "head": "Minuten bis zur Arbeit"
+  },
+  {
+    "raw": "ich Ihnen leider nicht anbieten.",
+    "reason": "invalid_head",
+    "head": "ich Ihnen leider nicht anbieten"
+  },
+  {
+    "raw": "CH: Hackfleisch",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "Karneval; CH: Fasnacht ",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "Fasching; D: Karneval",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "hat gefasst",
+    "reason": "invalid_head",
+    "head": "hat gefasst"
+  },
+  {
+    "raw": "faulenzte, hat gefaulenzt",
+    "reason": "invalid_head",
+    "head": "faulenzte"
+  },
+  {
+    "raw": "D, CH: Sessel",
+    "reason": "duplicate_head",
+    "head": "D"
+  },
+  {
+    "raw": "hat gefehlt",
+    "reason": "invalid_head",
+    "head": "hat gefehlt"
+  },
+  {
+    "raw": "hat gefeiert",
+    "reason": "invalid_head",
+    "head": "hat gefeiert"
+  },
+  {
+    "raw": "Rad; CH: Velo",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "ist gefallen",
+    "reason": "invalid_head",
+    "head": "ist gefallen"
+  },
+  {
+    "raw": "der Familienstand (D, A) ¡",
+    "reason": "invalid_head",
+    "head": "der Familienstand (D"
+  },
+  {
+    "raw": "Personenstand; ",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "CH: Zivilstand",
+    "reason": "invalid_head",
+    "head": ""
+  },
+  {
+    "raw": "hat gefangen",
+    "reason": "invalid_head",
+    "head": "hat gefangen"
+  },
+  {
+    "raw": "Ich brauche kein weißes, sondern ",
+    "reason": "invalid_head",
+    "head": "Ich brauche kein weißes"
+  },
+  {
+    "raw": "farbiges Papier.",
+    "reason": "invalid_head",
+    "head": "farbiges Papier"
+  },
+  {
+    "raw": "Geben Sie mir bitte 500 g Faschiertes.",
+    "reason": "invalid_head",
+    "head": "Geben Sie mir bitte 500 g Faschiertes"
+  },
+  {
+    "raw": "Dort hängt mein Kostüm für den",
+    "reason": "invalid_head",
+    "head": "Dort hängt mein Kostüm für den"
+  },
+  {
+    "raw": "Dort hängt mein Kostüm für den ",
+    "reason": "invalid_head",
+    "head": "Dort hängt mein Kostüm für den"
+  },
+  {
+    "raw": "Wien zu ziehen.",
+    "reason": "invalid_head",
+    "head": "Wien zu ziehen"
+  },
+  {
+    "raw": "Schule sehr faul. Heute lernt er sehr",
+    "reason": "invalid_head",
+    "head": "Schule sehr faul. Heute lernt er sehr"
+  },
+  {
+    "raw": "fleißig.",
+    "reason": "invalid_head",
+    "head": "fleißig"
+  },
+  {
+    "raw": "finanzierte, hat finanziert",
+    "reason": "invalid_head",
+    "head": "finanzierte"
+  },
+  {
+    "raw": "(A) ¡Metzger",
+    "reason": "invalid_head",
+    "head": "(A)"
+  },
+  {
+    "raw": "fleißigdie Ferien (Pl.) (CH) ¡D,",
+    "reason": "invalid_head",
+    "head": "fleißigdie Ferien"
+  },
+  {
+    "raw": "A: Urlaub ",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "sah fern, hat ferngesehen",
+    "reason": "invalid_head",
+    "head": "sah fern"
+  },
+  {
+    "raw": "hielt fest, hat festgehalten",
+    "reason": "invalid_head",
+    "head": "hielt fest"
+  },
+  {
+    "raw": "legte fest, hat festgelegt",
+    "reason": "invalid_head",
+    "head": "legte fest"
+  },
+  {
+    "raw": "nahm fest, ",
+    "reason": "invalid_head",
+    "head": "nahm fest"
+  },
+  {
+    "raw": "hat festgenommen.",
+    "reason": "invalid_head",
+    "head": "hat festgenommen"
+  },
+  {
+    "raw": "zte fest, hat festgesetzt",
+    "reason": "invalid_head",
+    "head": "zte fest"
+  },
+  {
+    "raw": "stand fest, ",
+    "reason": "invalid_head",
+    "head": "stand fest"
+  },
+  {
+    "raw": "ist festgestanden ",
+    "reason": "invalid_head",
+    "head": "ist festgestanden"
+  },
+  {
+    "raw": "stellte fest, ",
+    "reason": "invalid_head",
+    "head": "stellte fest"
+  },
+  {
+    "raw": "hat festgestellt",
+    "reason": "invalid_head",
+    "head": "hat festgestellt"
+  },
+  {
+    "raw": "fettMan soll nicht so viel Fett essen.",
+    "reason": "invalid_head",
+    "head": "fettMan soll nicht so viel Fett essen"
+  },
+  {
+    "raw": "groß.",
+    "reason": "invalid_head",
+    "head": "groß"
+  },
+  {
+    "raw": "zte fort, hat fortgesetzt",
+    "reason": "invalid_head",
+    "head": "zte fort"
+  },
+  {
+    "raw": "fotografierte, ",
+    "reason": "invalid_head",
+    "head": "fotografierte"
+  },
+  {
+    "raw": "hat fotografiert",
+    "reason": "invalid_head",
+    "head": "hat fotografiert"
+  },
+  {
+    "raw": "hat gefragt",
+    "reason": "invalid_head",
+    "head": "hat gefragt"
+  },
+  {
+    "raw": "im Freien",
+    "reason": "invalid_head",
+    "head": "im Freien"
+  },
+  {
+    "raw": "ist geflogen",
+    "reason": "invalid_head",
+    "head": "ist geflogen"
+  },
+  {
+    "raw": "ist geflohen",
+    "reason": "invalid_head",
+    "head": "ist geflohen"
+  },
+  {
+    "raw": "Korridor",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "ist gefolgt",
+    "reason": "invalid_head",
+    "head": "ist gefolgt"
+  },
+  {
+    "raw": "hat gefordert",
+    "reason": "invalid_head",
+    "head": "hat gefordert"
+  },
+  {
+    "raw": "hat gefördert",
+    "reason": "invalid_head",
+    "head": "hat gefördert"
+  },
+  {
+    "raw": "frühstückte, ",
+    "reason": "invalid_head",
+    "head": "frühstückte"
+  },
+  {
+    "raw": "hat gefrühstückt",
+    "reason": "invalid_head",
+    "head": "hat gefrühstückt"
+  },
+  {
+    "raw": "hat gefühlt",
+    "reason": "invalid_head",
+    "head": "hat gefühlt"
+  },
+  {
+    "raw": "hat geführt",
+    "reason": "invalid_head",
+    "head": "hat geführt"
+  },
+  {
+    "raw": "iert, funktionierte, ",
+    "reason": "invalid_head",
+    "head": "iert"
+  },
+  {
+    "raw": "hat funktioniert",
+    "reason": "invalid_head",
+    "head": "hat funktioniert"
+  },
+  {
+    "raw": "hat gefressen",
+    "reason": "invalid_head",
+    "head": "hat gefressen"
+  },
+  {
+    "raw": "freute sich, ",
+    "reason": "invalid_head",
+    "head": "freute sich"
+  },
+  {
+    "raw": "hat sich gefreut",
+    "reason": "invalid_head",
+    "head": "hat sich gefreut"
+  },
+  {
+    "raw": "hat gefroren",
+    "reason": "invalid_head",
+    "head": "hat gefroren"
+  },
+  {
+    "raw": "früh4. Wir sind eine halbe Stunde zu früh",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "gekommen.",
+    "reason": "invalid_head",
+    "head": "gekommen"
+  },
+  {
+    "raw": "hat gegeben",
+    "reason": "invalid_head",
+    "head": "hat gegeben"
+  },
+  {
+    "raw": "ist geboren worden",
+    "reason": "invalid_head",
+    "head": "ist geboren worden"
+  },
+  {
+    "raw": "gebrauchte, hat gebraucht",
+    "reason": "invalid_head",
+    "head": "gebrauchte"
+  },
+  {
+    "raw": "-en",
+    "reason": "invalid_head",
+    "head": ""
+  },
+  {
+    "raw": "fürchtete, hat gefürchtet",
+    "reason": "invalid_head",
+    "head": "fürchtete"
+  },
+  {
+    "raw": "hat gefüttert",
+    "reason": "invalid_head",
+    "head": "hat gefüttert"
+  },
+  {
+    "raw": "G",
+    "reason": "invalid_head",
+    "head": ""
+  },
+  {
+    "raw": "garantierte, hat garantiert",
+    "reason": "invalid_head",
+    "head": "garantierte"
+  },
+  {
+    "raw": "ist gegangen",
+    "reason": "invalid_head",
+    "head": "ist gegangen"
+  },
+  {
+    "raw": "hat gehört",
+    "reason": "invalid_head",
+    "head": "hat gehört"
+  },
+  {
+    "raw": "der Gehsteig (D, A) ¡CH:",
+    "reason": "invalid_head",
+    "head": "der Gehsteig (D"
+  },
+  {
+    "raw": "Trottoir",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "Bancomat/Bankomat",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "ist gelungen geehrt",
+    "reason": "invalid_head",
+    "head": "ist gelungen geehrt"
+  },
+  {
+    "raw": "hat gefallen",
+    "reason": "invalid_head",
+    "head": "hat gefallen"
+  },
+  {
+    "raw": "lässt sich etwas gefallen,",
+    "reason": "invalid_head",
+    "head": "lässt sich etwas gefallen"
+  },
+  {
+    "raw": "ließ sich etwas gefallen,",
+    "reason": "invalid_head",
+    "head": "ließ sich etwas gefallen"
+  },
+  {
+    "raw": "hat sich etwas gefallen",
+    "reason": "invalid_head",
+    "head": "hat sich etwas gefallen"
+  },
+  {
+    "raw": "nicht höflich.",
+    "reason": "invalid_head",
+    "head": "nicht höflich"
+  },
+  {
+    "raw": "gesamt-/Gesamt-",
+    "reason": "invalid_head",
+    "head": "gesamt-"
+  },
+  {
+    "raw": "geschah, ist geschehen",
+    "reason": "invalid_head",
+    "head": "geschah"
+  },
+  {
+    "raw": "beschränkung, -en",
+    "reason": "invalid_head",
+    "head": "beschränkung"
+  },
+  {
+    "raw": "hat gegolten",
+    "reason": "invalid_head",
+    "head": "hat gegolten"
+  },
+  {
+    "raw": "genehmigte, ",
+    "reason": "invalid_head",
+    "head": "genehmigte"
+  },
+  {
+    "raw": "hat genehmigt ",
+    "reason": "invalid_head",
+    "head": "hat genehmigt"
+  },
+  {
+    "raw": "hat genossen",
+    "reason": "invalid_head",
+    "head": "hat genossen"
+  },
+  {
+    "raw": "hat genügt",
+    "reason": "invalid_head",
+    "head": "hat genügt"
+  },
+  {
+    "raw": "beim Gericht. ",
+    "reason": "invalid_head",
+    "head": "beim Gericht"
+  },
+  {
+    "raw": "geringe Chance.",
+    "reason": "invalid_head",
+    "head": "geringe Chance"
+  },
+  {
+    "raw": "haben, zahlen Sie nur wenig Steuern.",
+    "reason": "invalid_head",
+    "head": "haben"
+  },
+  {
+    "raw": "einen Tee.",
+    "reason": "invalid_head",
+    "head": "einen Tee"
+  },
+  {
+    "raw": "verschenkt.",
+    "reason": "invalid_head",
+    "head": "verschenkt"
+  },
+  {
+    "raw": "(CH) ¡D, A: Eis",
+    "reason": "invalid_head",
+    "head": "(CH)"
+  },
+  {
+    "raw": "hat geglaubt",
+    "reason": "invalid_head",
+    "head": "hat geglaubt"
+  },
+  {
+    "raw": "gewann, hat gewonnen",
+    "reason": "invalid_head",
+    "head": "gewann"
+  },
+  {
+    "raw": "gewöhnte, hat",
+    "reason": "invalid_head",
+    "head": "gewöhnte"
+  },
+  {
+    "raw": "gewöhnt/ist gewöhnt",
+    "reason": "invalid_head",
+    "head": "gewöhnt/ist gewöhnt"
+  },
+  {
+    "raw": "gewöhnlichVon den scharfen Gewürzen bekommt",
+    "reason": "invalid_head",
+    "head": "gewöhnlichVon den scharfen Gewürzen bekommt"
+  },
+  {
+    "raw": "man Durst.",
+    "reason": "invalid_head",
+    "head": "man Durst"
+  },
+  {
+    "raw": "hat gegrüßt",
+    "reason": "invalid_head",
+    "head": "hat gegrüßt"
+  },
+  {
+    "raw": "hat geguckt ",
+    "reason": "invalid_head",
+    "head": "hat geguckt"
+  },
+  {
+    "raw": "H",
+    "reason": "invalid_head",
+    "head": ""
+  },
+  {
+    "raw": "haben, hat, hatte, ",
+    "reason": "invalid_head",
+    "head": "haben"
+  },
+  {
+    "raw": "hat gehabtder Gott, ¨-er ",
+    "reason": "invalid_head",
+    "head": "hat gehabtder Gott"
+  },
+  {
+    "raw": "gratulierte, hat gratuliert",
+    "reason": "invalid_head",
+    "head": "gratulierte"
+  },
+  {
+    "raw": "hat gegriffen",
+    "reason": "invalid_head",
+    "head": "hat gegriffen"
+  },
+  {
+    "raw": "hat gegrillt (D, A)",
+    "reason": "invalid_head",
+    "head": "hat gegrillt (D"
+  },
+  {
+    "raw": "grillierte, hat grilliert (CH)",
+    "reason": "invalid_head",
+    "head": "grillierte"
+  },
+  {
+    "raw": "der Grill",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "Groß-",
+    "reason": "duplicate_head",
+    "head": "Groß"
+  },
+  {
+    "raw": "gründete, hat gegründet",
+    "reason": "invalid_head",
+    "head": "gründete"
+  },
+  {
+    "raw": "handelte, hat gehandelt",
+    "reason": "invalid_head",
+    "head": "handelte"
+  },
+  {
+    "raw": "hing/hängte, ",
+    "reason": "invalid_head",
+    "head": "hing"
+  },
+  {
+    "raw": "hat gehangen/gehängt ",
+    "reason": "invalid_head",
+    "head": "hat gehangen/gehängt"
+  },
+  {
+    "raw": "hat gehasst",
+    "reason": "invalid_head",
+    "head": "hat gehasst"
+  },
+  {
+    "raw": "A: Faschierte",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "hat gehagelt",
+    "reason": "invalid_head",
+    "head": "hat gehagelt"
+  },
+  {
+    "raw": "- (D) ¡A: Hend(e)l; ",
+    "reason": "invalid_head",
+    "head": ""
+  },
+  {
+    "raw": "halb",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "hat gehalten6. Halt, Polizei! Fahren Sie bitte an den",
+    "reason": "invalid_head",
+    "head": "hat gehalten"
+  },
+  {
+    "raw": "Nächster Halt ist am Südbahnhof. ",
+    "reason": "invalid_head",
+    "head": "Nächster Halt ist am Südbahnhof"
+  },
+  {
+    "raw": "An der nächsten Haltestelle müssen",
+    "reason": "invalid_head",
+    "head": "An der nächsten Haltestelle müssen"
+  },
+  {
+    "raw": "wir aussteigen.",
+    "reason": "invalid_head",
+    "head": "wir aussteigen"
+  },
+  {
+    "raw": "hat geholfen",
+    "reason": "invalid_head",
+    "head": "hat geholfen"
+  },
+  {
+    "raw": "Hähnchen/Hühnchen; CH:",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "Poulet",
+    "reason": "duplicate_head",
+    "head": "Poulet"
+  },
+  {
+    "raw": "heraus-, raus-",
+    "reason": "invalid_head",
+    "head": "heraus"
+  },
+  {
+    "raw": "(heraus-) finden, findet",
+    "reason": "invalid_head",
+    "head": "(heraus-) finden"
+  },
+  {
+    "raw": "heraus, fand heraus, ",
+    "reason": "invalid_head",
+    "head": "heraus"
+  },
+  {
+    "raw": "hat herausgefunden",
+    "reason": "invalid_head",
+    "head": "hat herausgefunden"
+  },
+  {
+    "raw": "herein-, rein-",
+    "reason": "invalid_head",
+    "head": "herein"
+  },
+  {
+    "raw": "stellte her, hat hergestellt",
+    "reason": "invalid_head",
+    "head": "stellte her"
+  },
+  {
+    "raw": "herunter-, runter-",
+    "reason": "invalid_head",
+    "head": "herunter"
+  },
+  {
+    "raw": "herunter, lud herunter, ",
+    "reason": "invalid_head",
+    "head": "herunter"
+  },
+  {
+    "raw": "hat heruntergeladender Hauptbahnhof, ¨-e",
+    "reason": "invalid_head",
+    "head": "hat heruntergeladender Hauptbahnhof"
+  },
+  {
+    "raw": "(D, A) ¡CH: Abwart",
+    "reason": "invalid_head",
+    "head": "(D"
+  },
+  {
+    "raw": "die Haut",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "hat gehoben",
+    "reason": "invalid_head",
+    "head": "hat gehoben"
+  },
+  {
+    "raw": "heiratete, hat geheiratet",
+    "reason": "invalid_head",
+    "head": "heiratete"
+  },
+  {
+    "raw": "hat geheißen",
+    "reason": "invalid_head",
+    "head": "hat geheißen"
+  },
+  {
+    "raw": "hat geheiztEs ist kalt. Ist die Heizung kaputt?",
+    "reason": "invalid_head",
+    "head": "hat geheizt"
+  },
+  {
+    "raw": "nächsten Monat umziehen.",
+    "reason": "invalid_head",
+    "head": "nächsten Monat umziehen"
+  },
+  {
+    "raw": "gemacht? Das müssen Sie, wenn Sie",
+    "reason": "invalid_head",
+    "head": "gemacht? Das müssen Sie"
+  },
+  {
+    "raw": "den Führerschein machen wollen.",
+    "reason": "invalid_head",
+    "head": "den Führerschein machen wollen"
+  },
+  {
+    "raw": "lud hoch, hat hochgeladen",
+    "reason": "invalid_head",
+    "head": "lud hoch"
+  },
+  {
+    "raw": "hat gehofft",
+    "reason": "invalid_head",
+    "head": "hat gehofft"
+  },
+  {
+    "raw": "hat geholt",
+    "reason": "invalid_head",
+    "head": "hat geholt"
+  },
+  {
+    "raw": "hat gehört(herunter-)fahren, fährt",
+    "reason": "invalid_head",
+    "head": "hat gehört(herunter-)fahren"
+  },
+  {
+    "raw": "herunter, fuhr herunter,",
+    "reason": "invalid_head",
+    "head": "herunter"
+  },
+  {
+    "raw": "hat heruntergefahren",
+    "reason": "invalid_head",
+    "head": "hat heruntergefahren"
+  },
+  {
+    "raw": "(hinunter) runterwerfen,",
+    "reason": "invalid_head",
+    "head": "(hinunter) runterwerfen"
+  },
+  {
+    "raw": "wirft runter, warf runter,",
+    "reason": "invalid_head",
+    "head": "wirft runter"
+  },
+  {
+    "raw": "hat runtergeworfen",
+    "reason": "invalid_head",
+    "head": "hat runtergeworfen"
+  },
+  {
+    "raw": "hinterließ, ",
+    "reason": "invalid_head",
+    "head": "hinterließ"
+  },
+  {
+    "raw": "hat hinterlassen",
+    "reason": "invalid_head",
+    "head": "hat hinterlassen"
+  },
+  {
+    "raw": "wies hin, hat hingewiesenDie Polizei hat viele Hinweise zum ",
+    "reason": "invalid_head",
+    "head": "wies hin"
+  },
+  {
+    "raw": "Unfall bekommen.",
+    "reason": "invalid_head",
+    "head": "Unfall bekommen"
+  },
+  {
+    "raw": "informierte, ",
+    "reason": "invalid_head",
+    "head": "informierte"
+  },
+  {
+    "raw": "hat informiert",
+    "reason": "invalid_head",
+    "head": "hat informiert"
+  },
+  {
+    "raw": "innerhalbder Hörer, -; ",
+    "reason": "invalid_head",
+    "head": "innerhalbder Hörer"
+  },
+  {
+    "raw": "hat gehupt",
+    "reason": "invalid_head",
+    "head": "hat gehupt"
+  },
+  {
+    "raw": "hat gehustet",
+    "reason": "invalid_head",
+    "head": "hat gehustet"
+  },
+  {
+    "raw": "I",
+    "reason": "invalid_head",
+    "head": ""
+  },
+  {
+    "raw": "schlimmer.",
+    "reason": "invalid_head",
+    "head": "schlimmer"
+  },
+  {
+    "raw": "& Co, Import und Export.",
+    "reason": "invalid_head",
+    "head": "& Co"
+  },
+  {
+    "raw": "zu einer bestimmten Menge erlaubt.",
+    "reason": "invalid_head",
+    "head": "zu einer bestimmten Menge erlaubt"
+  },
+  {
+    "raw": "irrte sich, hat sich geirrt",
+    "reason": "invalid_head",
+    "head": "irrte sich"
+  },
+  {
+    "raw": "J",
+    "reason": "invalid_head",
+    "head": ""
+  },
+  {
+    "raw": "biss; CH: Znüni/Zvieri",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "je … desto …",
+    "reason": "invalid_head",
+    "head": "je … desto …"
+  },
+  {
+    "raw": "jeder, jedes, jededie Insel, -n",
+    "reason": "invalid_head",
+    "head": "jeder"
+  },
+  {
+    "raw": "installierte, hat installiert",
+    "reason": "invalid_head",
+    "head": "installierte"
+  },
+  {
+    "raw": "tegrierte, hat integriert",
+    "reason": "invalid_head",
+    "head": "tegrierte"
+  },
+  {
+    "raw": "interessierte, ",
+    "reason": "invalid_head",
+    "head": "interessierte"
+  },
+  {
+    "raw": "hat interessiert",
+    "reason": "invalid_head",
+    "head": "hat interessiert"
+  },
+  {
+    "raw": "international Ich habe im Fernsehen ein interes-",
+    "reason": "invalid_head",
+    "head": "international Ich habe im Fernsehen ein interes"
+  },
+  {
+    "raw": "santes Interview mit zwei Schauspiel-",
+    "reason": "invalid_head",
+    "head": "santes Interview mit zwei Schauspiel"
+  },
+  {
+    "raw": "ern gesehen. ",
+    "reason": "invalid_head",
+    "head": "ern gesehen"
+  },
+  {
+    "raw": "Herr Müller kommt gleich zurück. Sie",
+    "reason": "invalid_head",
+    "head": "Herr Müller kommt gleich zurück. Sie"
+  },
+  {
+    "raw": "können inzwischen in seinem Büro",
+    "reason": "invalid_head",
+    "head": "können inzwischen in seinem Büro"
+  },
+  {
+    "raw": "warten.",
+    "reason": "invalid_head",
+    "head": "warten"
+  },
+  {
+    "raw": "53 WORTLISTEVS_03K",
+    "reason": "invalid_head",
+    "head": ""
+  },
+  {
+    "raw": "kämpfte, hat gekämpft",
+    "reason": "invalid_head",
+    "head": "kämpfte"
+  },
+  {
+    "raw": "jedes Mal",
+    "reason": "invalid_head",
+    "head": "jedes Mal"
+  },
+  {
+    "raw": "Bub 1. Wo ist das Kabel für das Aufnahme-",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "CH: Serviceangestellter ",
+    "reason": "invalid_head",
+    "head": ""
+  },
+  {
+    "raw": "hat gekannt",
+    "reason": "invalid_head",
+    "head": "hat gekannt"
+  },
+  {
+    "raw": "kennen, lernte kennen, ",
+    "reason": "duplicate_head",
+    "head": "kennen"
+  },
+  {
+    "raw": "hat kennengelernt",
+    "reason": "invalid_head",
+    "head": "hat kennengelernt"
+  },
+  {
+    "raw": "D, A: Fasching; CH: Fas-",
+    "reason": "duplicate_head",
+    "head": "D"
+  },
+  {
+    "raw": "Möhre; CH: Rüebli ",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "die Fahrkarte, -n ¡CH:",
+    "reason": "duplicate_head",
+    "head": "die Fahrkarte"
+  },
+  {
+    "raw": "Billett",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "dapfel ",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "(A, D)",
+    "reason": "invalid_head",
+    "head": "(A"
+  },
+  {
+    "raw": "der Kasten, ¨- (A, CH) ¡D,",
+    "reason": "duplicate_head",
+    "head": "der Kasten"
+  },
+  {
+    "raw": "CH: Schrank ",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "kaufte, hat gekauft",
+    "reason": "invalid_head",
+    "head": "kaufte"
+  },
+  {
+    "raw": "alten Tisch.",
+    "reason": "invalid_head",
+    "head": "alten Tisch"
+  },
+  {
+    "raw": "sprechen Sie lauter.",
+    "reason": "invalid_head",
+    "head": "sprechen Sie lauter"
+  },
+  {
+    "raw": "Kaum 20 Minuten.",
+    "reason": "invalid_head",
+    "head": "Kaum 20 Minuten"
+  },
+  {
+    "raw": "keins.",
+    "reason": "invalid_head",
+    "head": "keins"
+  },
+  {
+    "raw": "klingelte, hat geklingelt",
+    "reason": "invalid_head",
+    "head": "klingelte"
+  },
+  {
+    "raw": "hat geklungen",
+    "reason": "invalid_head",
+    "head": "hat geklungen"
+  },
+  {
+    "raw": "hat geklopft",
+    "reason": "invalid_head",
+    "head": "hat geklopft"
+  },
+  {
+    "raw": "Knödel",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "Kloß",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "hat gekocht",
+    "reason": "invalid_head",
+    "head": "hat gekocht"
+  },
+  {
+    "raw": "Kasten ",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "hat geklagt",
+    "reason": "invalid_head",
+    "head": "hat geklagt"
+  },
+  {
+    "raw": "hat geklappt",
+    "reason": "invalid_head",
+    "head": "hat geklappt"
+  },
+  {
+    "raw": "hat geklärt",
+    "reason": "invalid_head",
+    "head": "hat geklärt"
+  },
+  {
+    "raw": "hat geklebt",
+    "reason": "invalid_head",
+    "head": "hat geklebt"
+  },
+  {
+    "raw": "kletterte, ist geklettert",
+    "reason": "invalid_head",
+    "head": "kletterte"
+  },
+  {
+    "raw": "hat geklickt",
+    "reason": "invalid_head",
+    "head": "hat geklickt"
+  },
+  {
+    "raw": "konsumierte, ",
+    "reason": "invalid_head",
+    "head": "konsumierte"
+  },
+  {
+    "raw": "hat konsumiert",
+    "reason": "invalid_head",
+    "head": "hat konsumiert"
+  },
+  {
+    "raw": "kontrollierte, ",
+    "reason": "invalid_head",
+    "head": "kontrollierte"
+  },
+  {
+    "raw": "hat kontrolliert",
+    "reason": "invalid_head",
+    "head": "hat kontrolliert"
+  },
+  {
+    "raw": "konzentriert sich, ",
+    "reason": "invalid_head",
+    "head": "konzentriert sich"
+  },
+  {
+    "raw": "konzentrierte sich, ",
+    "reason": "invalid_head",
+    "head": "konzentrierte sich"
+  },
+  {
+    "raw": "hat sich konzentriert",
+    "reason": "invalid_head",
+    "head": "hat sich konzentriert"
+  },
+  {
+    "raw": "Gang; D: Flur",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "rrigierte, hat korrigiertkomisch",
+    "reason": "invalid_head",
+    "head": "rrigierte"
+  },
+  {
+    "raw": "ist gekommen",
+    "reason": "invalid_head",
+    "head": "ist gekommen"
+  },
+  {
+    "raw": "können, kann, konnte, ",
+    "reason": "invalid_head",
+    "head": "können"
+  },
+  {
+    "raw": "hat gekonnt (hat können",
+    "reason": "invalid_head",
+    "head": "hat gekonnt"
+  },
+  {
+    "raw": "als Modalverb)Ein Visum bekommst du auch im ",
+    "reason": "invalid_head",
+    "head": "als Modalverb)"
+  },
+  {
+    "raw": "hat gekriegt ",
+    "reason": "invalid_head",
+    "head": "hat gekriegt"
+  },
+  {
+    "raw": "kritisierte, hat kritisiert",
+    "reason": "invalid_head",
+    "head": "kritisierte"
+  },
+  {
+    "raw": "hat gekostet",
+    "reason": "invalid_head",
+    "head": "hat gekostet"
+  },
+  {
+    "raw": "hat gekostet (A) ¡D, CH:",
+    "reason": "invalid_head",
+    "head": "hat gekostet"
+  },
+  {
+    "raw": "probieren ",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "gekauft.",
+    "reason": "invalid_head",
+    "head": "gekauft"
+  },
+  {
+    "raw": "bekommen.",
+    "reason": "invalid_head",
+    "head": "bekommen"
+  },
+  {
+    "raw": "hat geküsst",
+    "reason": "invalid_head",
+    "head": "hat geküsst"
+  },
+  {
+    "raw": "Briefumschlag; CH: Cou-",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "L",
+    "reason": "invalid_head",
+    "head": ""
+  },
+  {
+    "raw": "hat gelächelt",
+    "reason": "invalid_head",
+    "head": "hat gelächelt"
+  },
+  {
+    "raw": "gelandetdie Kultur, -en",
+    "reason": "invalid_head",
+    "head": "gelandetdie Kultur"
+  },
+  {
+    "raw": "sich, kümmerte sich, ",
+    "reason": "invalid_head",
+    "head": "sich"
+  },
+  {
+    "raw": "hat sich gekümmert",
+    "reason": "invalid_head",
+    "head": "hat sich gekümmert"
+  },
+  {
+    "raw": "kündigte, hat gekündigt",
+    "reason": "invalid_head",
+    "head": "kündigte"
+  },
+  {
+    "raw": "sie.",
+    "reason": "invalid_head",
+    "head": "sie"
+  },
+  {
+    "raw": "alle geküsst.",
+    "reason": "invalid_head",
+    "head": "alle geküsst"
+  },
+  {
+    "raw": "ist gelaufen",
+    "reason": "invalid_head",
+    "head": "ist gelaufen"
+  },
+  {
+    "raw": "lange, lang",
+    "reason": "invalid_head",
+    "head": "lange"
+  },
+  {
+    "raw": "langweilte, ",
+    "reason": "invalid_head",
+    "head": "langweilte"
+  },
+  {
+    "raw": "hat gelangweilt",
+    "reason": "invalid_head",
+    "head": "hat gelangweilt"
+  },
+  {
+    "raw": "lassen, lässt, ließ, ",
+    "reason": "duplicate_head",
+    "head": "lassen"
+  },
+  {
+    "raw": "hat gelassen",
+    "reason": "invalid_head",
+    "head": "hat gelassen"
+  },
+  {
+    "raw": "gelaufen.",
+    "reason": "invalid_head",
+    "head": "gelaufen"
+  },
+  {
+    "raw": "bin gelaufen.",
+    "reason": "invalid_head",
+    "head": "bin gelaufen"
+  },
+  {
+    "raw": "Stunde laufen.",
+    "reason": "invalid_head",
+    "head": "Stunde laufen"
+  },
+  {
+    "raw": "Geschäft läuft gut.",
+    "reason": "invalid_head",
+    "head": "Geschäft läuft gut"
+  },
+  {
+    "raw": "Für meinen Computer habe ich mir ein",
+    "reason": "invalid_head",
+    "head": "Für meinen Computer habe ich mir ein"
+  },
+  {
+    "raw": "neues Laufwerk gekauft.",
+    "reason": "invalid_head",
+    "head": "neues Laufwerk gekauft"
+  },
+  {
+    "raw": "Heute geht es mir besser, aber gestern",
+    "reason": "invalid_head",
+    "head": "Heute geht es mir besser"
+  },
+  {
+    "raw": "hatte ich richtig schlechte Laune.",
+    "reason": "invalid_head",
+    "head": "hatte ich richtig schlechte Laune"
+  },
+  {
+    "raw": "hat gelesen",
+    "reason": "invalid_head",
+    "head": "hat gelesen"
+  },
+  {
+    "raw": "hat geliebt",
+    "reason": "invalid_head",
+    "head": "hat geliebt"
+  },
+  {
+    "raw": "hat/ist gelegender Lehrer, -",
+    "reason": "invalid_head",
+    "head": "hat/ist gelegender Lehrer"
+  },
+  {
+    "raw": "leid tun, tut leid, tat leid,",
+    "reason": "invalid_head",
+    "head": "leid tun"
+  },
+  {
+    "raw": "hat leidgetan",
+    "reason": "invalid_head",
+    "head": "hat leidgetan"
+  },
+  {
+    "raw": "hat gelitten",
+    "reason": "invalid_head",
+    "head": "hat gelitten"
+  },
+  {
+    "raw": "hat geliehen",
+    "reason": "invalid_head",
+    "head": "hat geliehen"
+  },
+  {
+    "raw": "hat geleistet",
+    "reason": "invalid_head",
+    "head": "hat geleistet"
+  },
+  {
+    "raw": "hat geleitet",
+    "reason": "invalid_head",
+    "head": "hat geleitet"
+  },
+  {
+    "raw": "Sonderangebote gibt.",
+    "reason": "invalid_head",
+    "head": "Sonderangebote gibt"
+  },
+  {
+    "raw": "Zeitung zufrieden.",
+    "reason": "invalid_head",
+    "head": "Zeitung zufrieden"
+  },
+  {
+    "raw": "rechten Seite.",
+    "reason": "invalid_head",
+    "head": "rechten Seite"
+  },
+  {
+    "raw": "hat gelogen",
+    "reason": "invalid_head",
+    "head": "hat gelogen"
+  },
+  {
+    "raw": "M",
+    "reason": "invalid_head",
+    "head": ""
+  },
+  {
+    "raw": "hat gemacht",
+    "reason": "invalid_head",
+    "head": "hat gemacht"
+  },
+  {
+    "raw": "hat gelobt",
+    "reason": "invalid_head",
+    "head": "hat gelobt"
+  },
+  {
+    "raw": "lohnte sich, ",
+    "reason": "invalid_head",
+    "head": "lohnte sich"
+  },
+  {
+    "raw": "hat sich gelohnt",
+    "reason": "invalid_head",
+    "head": "hat sich gelohnt"
+  },
+  {
+    "raw": "fuhr los, ist losgefahren",
+    "reason": "invalid_head",
+    "head": "fuhr los"
+  },
+  {
+    "raw": "hat gelöscht",
+    "reason": "invalid_head",
+    "head": "hat gelöscht"
+  },
+  {
+    "raw": "hat gelöst1. Wir fahren alle zusammen mit dem",
+    "reason": "invalid_head",
+    "head": "hat gelöst"
+  },
+  {
+    "raw": "Zug. Das ist die beste Lösung.",
+    "reason": "invalid_head",
+    "head": "Zug. Das ist die beste Lösung"
+  },
+  {
+    "raw": "Lösung ist ganz einfach.",
+    "reason": "invalid_head",
+    "head": "Lösung ist ganz einfach"
+  },
+  {
+    "raw": "brauche frische Luft.",
+    "reason": "invalid_head",
+    "head": "brauche frische Luft"
+  },
+  {
+    "raw": "ist oft gelogen.",
+    "reason": "invalid_head",
+    "head": "ist oft gelogen"
+  },
+  {
+    "raw": "die Matura (A, CH) ¡D:",
+    "reason": "invalid_head",
+    "head": "die Matura (A"
+  },
+  {
+    "raw": "Abitur",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "hat gemeintmal ",
+    "reason": "invalid_head",
+    "head": "hat gemeintmal"
+  },
+  {
+    "raw": "hat gemalt",
+    "reason": "invalid_head",
+    "head": "hat gemalt"
+  },
+  {
+    "raw": "Aprikose",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "markierte, hat markiert",
+    "reason": "invalid_head",
+    "head": "markierte"
+  },
+  {
+    "raw": "mit.",
+    "reason": "invalid_head",
+    "head": "mit"
+  },
+  {
+    "raw": "starten.",
+    "reason": "invalid_head",
+    "head": "starten"
+  },
+  {
+    "raw": "hat gemessen",
+    "reason": "invalid_head",
+    "head": "hat gemessen"
+  },
+  {
+    "raw": "chhauer ",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "hat gemietet",
+    "reason": "invalid_head",
+    "head": "hat gemietet"
+  },
+  {
+    "raw": "hat gemischt",
+    "reason": "invalid_head",
+    "head": "hat gemischt"
+  },
+  {
+    "raw": "meist-, die meisten",
+    "reason": "invalid_head",
+    "head": "meist"
+  },
+  {
+    "raw": "hat gemeldet",
+    "reason": "invalid_head",
+    "head": "hat gemeldet"
+  },
+  {
+    "raw": "hat gemerkt",
+    "reason": "invalid_head",
+    "head": "hat gemerkt"
+  },
+  {
+    "raw": "sind genau 20 m².",
+    "reason": "invalid_head",
+    "head": "sind genau 20 m²"
+  },
+  {
+    "raw": "hat gemocht",
+    "reason": "invalid_head",
+    "head": "hat gemocht"
+  },
+  {
+    "raw": "Karotte; CH: Rüebli",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "teilte mit, hat mitgeteilt",
+    "reason": "invalid_head",
+    "head": "teilte mit"
+  },
+  {
+    "raw": "hat gemocht",
+    "reason": "invalid_head",
+    "head": "hat gemocht"
+  },
+  {
+    "raw": "dachte nach, ",
+    "reason": "invalid_head",
+    "head": "dachte nach"
+  },
+  {
+    "raw": "hat nachgedacht",
+    "reason": "invalid_head",
+    "head": "hat nachgedacht"
+  },
+  {
+    "raw": "nach, schlug nach, ",
+    "reason": "invalid_head",
+    "head": "nach"
+  },
+  {
+    "raw": "hat nachgeschlagen",
+    "reason": "invalid_head",
+    "head": "hat nachgeschlagen"
+  },
+  {
+    "raw": "(D, A) ¡ Dessert",
+    "reason": "invalid_head",
+    "head": "(D"
+  },
+  {
+    "raw": "nächst-",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "näherte sich, ",
+    "reason": "invalid_head",
+    "head": "näherte sich"
+  },
+  {
+    "raw": "hat sich genähertdie Mülltonne, -n",
+    "reason": "invalid_head",
+    "head": "hat sich genähertdie Mülltonne"
+  },
+  {
+    "raw": "müssen, muss, musste, ",
+    "reason": "invalid_head",
+    "head": "müssen"
+  },
+  {
+    "raw": "hat gemusst (hat müssen",
+    "reason": "invalid_head",
+    "head": "hat gemusst"
+  },
+  {
+    "raw": "als Modalverb)",
+    "reason": "invalid_head",
+    "head": "als Modalverb)"
+  },
+  {
+    "raw": "N",
+    "reason": "invalid_head",
+    "head": ""
+  },
+  {
+    "raw": "spazieren gegangen.",
+    "reason": "invalid_head",
+    "head": "spazieren gegangen"
+  },
+  {
+    "raw": "Ich weiß nicht, was ich machen soll. Ich",
+    "reason": "invalid_head",
+    "head": "Ich weiß nicht"
+  },
+  {
+    "raw": "muss nachdenken.",
+    "reason": "invalid_head",
+    "head": "muss nachdenken"
+  },
+  {
+    "raw": "hat genannt",
+    "reason": "invalid_head",
+    "head": "hat genannt"
+  },
+  {
+    "raw": "hat genommen4. Sollen wir ein Taxi nehmen?",
+    "reason": "invalid_head",
+    "head": "hat genommen"
+  },
+  {
+    "raw": "erst im Oktober nehmen.",
+    "reason": "invalid_head",
+    "head": "erst im Oktober nehmen"
+  },
+  {
+    "raw": "Nein, ich habe keine Zeit.",
+    "reason": "invalid_head",
+    "head": "Nein"
+  },
+  {
+    "raw": "nennen ihn Alex.",
+    "reason": "invalid_head",
+    "head": "nennen ihn Alex"
+  },
+  {
+    "raw": "geht mir auf die Nerven.",
+    "reason": "invalid_head",
+    "head": "geht mir auf die Nerven"
+  },
+  {
+    "raw": "nervös.",
+    "reason": "invalid_head",
+    "head": "nervös"
+  },
+  {
+    "raw": "hat genutzt",
+    "reason": "invalid_head",
+    "head": "hat genutzt"
+  },
+  {
+    "raw": "hat genützt",
+    "reason": "invalid_head",
+    "head": "hat genützt"
+  },
+  {
+    "raw": "noch mal",
+    "reason": "invalid_head",
+    "head": "noch mal"
+  },
+  {
+    "raw": "Musikunterricht gerade Noten lesen.",
+    "reason": "invalid_head",
+    "head": "Musikunterricht gerade Noten lesen"
+  },
+  {
+    "raw": "hat geöffnet",
+    "reason": "invalid_head",
+    "head": "hat geöffnet"
+  },
+  {
+    "raw": "operierte, hat operiert",
+    "reason": "invalid_head",
+    "head": "operierte"
+  },
+  {
+    "raw": "Kellner; ",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "CH: Serviceangestellter  ",
+    "reason": "invalid_head",
+    "head": ""
+  },
+  {
+    "raw": "(Schlag-)Rahm",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "das Obst (D, A) ¡CH:",
+    "reason": "invalid_head",
+    "head": "das Obst (D"
+  },
+  {
+    "raw": "Früchte ",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "der (Back-)Ofen, ¨- (D, CH)",
+    "reason": "invalid_head",
+    "head": "der (Back-)Ofen"
+  },
+  {
+    "raw": "offen",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "fentlicht, veröffentlichte,",
+    "reason": "invalid_head",
+    "head": "fentlicht"
+  },
+  {
+    "raw": "hat veröffentlicht",
+    "reason": "invalid_head",
+    "head": "hat veröffentlicht"
+  },
+  {
+    "raw": "Dose nicht öffnen.",
+    "reason": "invalid_head",
+    "head": "Dose nicht öffnen"
+  },
+  {
+    "raw": "geöffnet.",
+    "reason": "invalid_head",
+    "head": "geöffnet"
+  },
+  {
+    "raw": "Überstunden machen.",
+    "reason": "invalid_head",
+    "head": "Überstunden machen"
+  },
+  {
+    "raw": "kommen.",
+    "reason": "invalid_head",
+    "head": "kommen"
+  },
+  {
+    "raw": "machen, ohne dass die Nachbarn ",
+    "reason": "duplicate_head",
+    "head": "machen"
+  },
+  {
+    "raw": "darüber reden.",
+    "reason": "invalid_head",
+    "head": "darüber reden"
+  },
+  {
+    "raw": "z.B. Ökoladen, Ökostrom, ökologischer",
+    "reason": "invalid_head",
+    "head": "z.B. Ökoladen"
+  },
+  {
+    "raw": "hat gepackt",
+    "reason": "invalid_head",
+    "head": "hat gepackt"
+  },
+  {
+    "raw": "mate",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "geparkt (D, A) ¡CH:",
+    "reason": "invalid_head",
+    "head": "geparkt (D"
+  },
+  {
+    "raw": "parkieren",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "parkierte, hat parkiert",
+    "reason": "invalid_head",
+    "head": "parkierte"
+  },
+  {
+    "raw": "(CH) ¡D, A: parken",
+    "reason": "invalid_head",
+    "head": "(CH)"
+  },
+  {
+    "raw": "hat gepasst",
+    "reason": "invalid_head",
+    "head": "hat gepasst"
+  },
+  {
+    "raw": "passierte, ist passiert",
+    "reason": "invalid_head",
+    "head": "passierte"
+  },
+  {
+    "raw": "Praxis",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "die Ordination, -en (A) ¡",
+    "reason": "duplicate_head",
+    "head": "die Ordination"
+  },
+  {
+    "raw": "Sprechstunde",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "hat geordnet",
+    "reason": "invalid_head",
+    "head": "hat geordnet"
+  },
+  {
+    "raw": "organisierte, ",
+    "reason": "invalid_head",
+    "head": "organisierte"
+  },
+  {
+    "raw": "hat organisiert",
+    "reason": "invalid_head",
+    "head": "hat organisiert"
+  },
+  {
+    "raw": "P",
+    "reason": "invalid_head",
+    "head": ""
+  },
+  {
+    "raw": "(ein) paar",
+    "reason": "invalid_head",
+    "head": "(ein) paar"
+  },
+  {
+    "raw": "pflanzte, hat gepflanzt",
+    "reason": "invalid_head",
+    "head": "pflanzte"
+  },
+  {
+    "raw": "hat gepflegt",
+    "reason": "invalid_head",
+    "head": "hat gepflegt"
+  },
+  {
+    "raw": "A: Schwammerl",
+    "reason": "invalid_head",
+    "head": ""
+  },
+  {
+    "raw": "hat geplant",
+    "reason": "invalid_head",
+    "head": "hat geplant"
+  },
+  {
+    "raw": "plötzlichder Patient, -en",
+    "reason": "invalid_head",
+    "head": "plötzlichder Patient"
+  },
+  {
+    "raw": "die Pension, -en (A, CH) ¡",
+    "reason": "duplicate_head",
+    "head": "die Pension"
+  },
+  {
+    "raw": "D, CH: Rente",
+    "reason": "duplicate_head",
+    "head": "D"
+  },
+  {
+    "raw": "in Pension gehen/sein (D,",
+    "reason": "invalid_head",
+    "head": "in Pension gehen/sein (D"
+  },
+  {
+    "raw": "A) ¡D: in Rente",
+    "reason": "invalid_head",
+    "head": "A)"
+  },
+  {
+    "raw": "gehen/sein; D, CH: pen-",
+    "reason": "invalid_head",
+    "head": "gehen/sein; D"
+  },
+  {
+    "raw": "sioniert werden/sein",
+    "reason": "invalid_head",
+    "head": "sioniert werden/sein"
+  },
+  {
+    "raw": "pensioniert werden/sein",
+    "reason": "invalid_head",
+    "head": "pensioniert werden/sein"
+  },
+  {
+    "raw": "(D, CH) ¡D, A: in Pension",
+    "reason": "invalid_head",
+    "head": "(D"
+  },
+  {
+    "raw": "gehen/sein; D: in Rente",
+    "reason": "invalid_head",
+    "head": "gehen/sein; D: in Rente"
+  },
+  {
+    "raw": "gehen/sein ",
+    "reason": "duplicate_head",
+    "head": "gehen"
+  },
+  {
+    "raw": "CH: Rentner  ",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "Bahnsteig",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "Familienstand; ",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "CH: Zivilstand ",
+    "reason": "invalid_head",
+    "head": ""
+  },
+  {
+    "raw": "TopfBringen Sie uns bitte Pfeffer und Salz.",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "die Praxis, Praxen ¡A:",
+    "reason": "duplicate_head",
+    "head": "die Praxis"
+  },
+  {
+    "raw": "Ordination",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "probierte, hat probiert ",
+    "reason": "invalid_head",
+    "head": "probierte"
+  },
+  {
+    "raw": "probieren, probiert, ",
+    "reason": "duplicate_head",
+    "head": "probieren"
+  },
+  {
+    "raw": "probierte, hat probiert (D,",
+    "reason": "invalid_head",
+    "head": "probierte"
+  },
+  {
+    "raw": "CH) ¡A: kosten",
+    "reason": "invalid_head",
+    "head": "CH)"
+  },
+  {
+    "raw": "produzierte, ",
+    "reason": "invalid_head",
+    "head": "produzierte"
+  },
+  {
+    "raw": "hat produziert",
+    "reason": "invalid_head",
+    "head": "hat produziert"
+  },
+  {
+    "raw": "die Pommes frites (Pl.)",
+    "reason": "invalid_head",
+    "head": "die Pommes frites"
+  },
+  {
+    "raw": "monee, -s (D, CH) ¡Brief-",
+    "reason": "invalid_head",
+    "head": "monee"
+  },
+  {
+    "raw": "tasche; A: Geldbörse",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "lerin, -nen (CH) ¡",
+    "reason": "invalid_head",
+    "head": "lerin"
+  },
+  {
+    "raw": "Briefträger ",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "Hähnchen/Hühnchen; A:",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "eine gute Note bekommen.",
+    "reason": "invalid_head",
+    "head": "eine gute Note bekommen"
+  },
+  {
+    "raw": "A: Viertel ",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "R",
+    "reason": "invalid_head",
+    "head": ""
+  },
+  {
+    "raw": "das Rad, ¨-er (D, A) ¡",
+    "reason": "duplicate_head",
+    "head": "das Rad"
+  },
+  {
+    "raw": "Fahrrad; CH: Velo",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "der (Schlag-)Rahm (CH) ¡",
+    "reason": "invalid_head",
+    "head": "der"
+  },
+  {
+    "raw": "D: (Schlag-)Sahne, ",
+    "reason": "invalid_head",
+    "head": ""
+  },
+  {
+    "raw": "A: (Schlag-)Obers ",
+    "reason": "invalid_head",
+    "head": ""
+  },
+  {
+    "raw": "rasierte, hat rasiert",
+    "reason": "invalid_head",
+    "head": "rasierte"
+  },
+  {
+    "raw": "hat geraten",
+    "reason": "invalid_head",
+    "head": "hat geraten"
+  },
+  {
+    "raw": "hat gerauchtder Profisportler, -",
+    "reason": "invalid_head",
+    "head": "hat gerauchtder Profisportler"
+  },
+  {
+    "raw": "protestierte, ",
+    "reason": "invalid_head",
+    "head": "protestierte"
+  },
+  {
+    "raw": "hat protestiert",
+    "reason": "invalid_head",
+    "head": "hat protestiert"
+  },
+  {
+    "raw": "hat geputzt",
+    "reason": "invalid_head",
+    "head": "hat geputzt"
+  },
+  {
+    "raw": "Q",
+    "reason": "invalid_head",
+    "head": ""
+  },
+  {
+    "raw": "hat geredet",
+    "reason": "invalid_head",
+    "head": "hat geredet"
+  },
+  {
+    "raw": "reduzierte, hat reduziert",
+    "reason": "invalid_head",
+    "head": "reduzierte"
+  },
+  {
+    "raw": "hat geregelt",
+    "reason": "invalid_head",
+    "head": "hat geregelt"
+  },
+  {
+    "raw": "es regnete, ",
+    "reason": "invalid_head",
+    "head": "es regnete"
+  },
+  {
+    "raw": "es hat geregnet",
+    "reason": "invalid_head",
+    "head": "es hat geregnet"
+  },
+  {
+    "raw": "hat gereicht",
+    "reason": "invalid_head",
+    "head": "hat gereicht"
+  },
+  {
+    "raw": "reagierte, hat reagiert",
+    "reason": "invalid_head",
+    "head": "reagierte"
+  },
+  {
+    "raw": "realisierte, hat realisiert",
+    "reason": "invalid_head",
+    "head": "realisierte"
+  },
+  {
+    "raw": "rechnete, hat gerechnet",
+    "reason": "invalid_head",
+    "head": "rechnete"
+  },
+  {
+    "raw": "recht-Bitte weck mich rechtzeitig. Ich muss",
+    "reason": "invalid_head",
+    "head": "recht-Bitte weck mich rechtzeitig. Ich muss"
+  },
+  {
+    "raw": "pünktlich sein.",
+    "reason": "invalid_head",
+    "head": "pünktlich sein"
+  },
+  {
+    "raw": "reservierte, hat reserviert",
+    "reason": "invalid_head",
+    "head": "reservierte"
+  },
+  {
+    "raw": "hat gerettet",
+    "reason": "invalid_head",
+    "head": "hat gerettet"
+  },
+  {
+    "raw": "hat gerochen",
+    "reason": "invalid_head",
+    "head": "hat gerochen"
+  },
+  {
+    "raw": "reinigen, reinigt, reinigte,",
+    "reason": "duplicate_head",
+    "head": "reinigen"
+  },
+  {
+    "raw": "hat gereinigt",
+    "reason": "invalid_head",
+    "head": "hat gereinigt"
+  },
+  {
+    "raw": "ist gereist",
+    "reason": "invalid_head",
+    "head": "ist gereist"
+  },
+  {
+    "raw": "ist geritten",
+    "reason": "invalid_head",
+    "head": "ist geritten"
+  },
+  {
+    "raw": "ist gerannt",
+    "reason": "invalid_head",
+    "head": "ist gerannt"
+  },
+  {
+    "raw": "CH: Pension",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "in Rente gehen/sein (D) ¡",
+    "reason": "invalid_head",
+    "head": "in Rente gehen/sein"
+  },
+  {
+    "raw": "D, A: in Pension",
+    "reason": "duplicate_head",
+    "head": "D"
+  },
+  {
+    "raw": "gehen/sein; CH, D: pen-",
+    "reason": "invalid_head",
+    "head": "gehen/sein; CH"
+  },
+  {
+    "raw": "sioniert werden/sein",
+    "reason": "invalid_head",
+    "head": "sioniert werden/sein"
+  },
+  {
+    "raw": "(D, CH) ¡A: Pensionist ",
+    "reason": "invalid_head",
+    "head": "(D"
+  },
+  {
+    "raw": "reparierte, hat repariertEine Reparatur wäre zu teuer.",
+    "reason": "invalid_head",
+    "head": "reparierte"
+  },
+  {
+    "raw": "S",
+    "reason": "invalid_head",
+    "head": ""
+  },
+  {
+    "raw": "hat gesagt",
+    "reason": "invalid_head",
+    "head": "hat gesagt"
+  },
+  {
+    "raw": "die (Schlag-)Sahne (D) ¡",
+    "reason": "invalid_head",
+    "head": "die"
+  },
+  {
+    "raw": "A: (Schlag-)Obers; CH:",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "sammelte, hat gesammelt",
+    "reason": "invalid_head",
+    "head": "sammelte"
+  },
+  {
+    "raw": "das (Back-)Rohr, -e (A) ¡",
+    "reason": "invalid_head",
+    "head": "das (Back-)Rohr"
+  },
+  {
+    "raw": "D, CH: (Back-)Ofen ",
+    "reason": "duplicate_head",
+    "head": "D"
+  },
+  {
+    "raw": "Karotte; D: Möhre",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "hat gerufen",
+    "reason": "invalid_head",
+    "head": "hat gerufen"
+  },
+  {
+    "raw": "sprechen. Am besten mit allen in einer",
+    "reason": "invalid_head",
+    "head": "sprechen. Am besten mit allen in einer"
+  },
+  {
+    "raw": "Am zweiten Tag haben wir eine ",
+    "reason": "invalid_head",
+    "head": "Am zweiten Tag haben wir eine"
+  },
+  {
+    "raw": "Rundfahrt durch den Hafen gemacht.",
+    "reason": "invalid_head",
+    "head": "Rundfahrt durch den Hafen gemacht"
+  },
+  {
+    "raw": "Für unsere Familienfeier haben wir",
+    "reason": "invalid_head",
+    "head": "Für unsere Familienfeier haben wir"
+  },
+  {
+    "raw": "einen kleinen Saal gemietet.",
+    "reason": "invalid_head",
+    "head": "einen kleinen Saal gemietet"
+  },
+  {
+    "raw": "gelassen.",
+    "reason": "invalid_head",
+    "head": "gelassen"
+  },
+  {
+    "raw": "bekommen.",
+    "reason": "invalid_head",
+    "head": "bekommen"
+  },
+  {
+    "raw": "hat geschaut",
+    "reason": "invalid_head",
+    "head": "hat geschaut"
+  },
+  {
+    "raw": "hat sich scheiden lassen",
+    "reason": "invalid_head",
+    "head": "hat sich scheiden lassen"
+  },
+  {
+    "raw": "geschieden ",
+    "reason": "duplicate_head",
+    "head": "geschieden"
+  },
+  {
+    "raw": "hat geschienen",
+    "reason": "invalid_head",
+    "head": "hat geschienen"
+  },
+  {
+    "raw": "schenkte, hat geschenkt",
+    "reason": "invalid_head",
+    "head": "schenkte"
+  },
+  {
+    "raw": "hat geschickt",
+    "reason": "invalid_head",
+    "head": "hat geschickt"
+  },
+  {
+    "raw": "hat geschoben",
+    "reason": "invalid_head",
+    "head": "hat geschoben"
+  },
+  {
+    "raw": "hat geschossen",
+    "reason": "invalid_head",
+    "head": "hat geschossen"
+  },
+  {
+    "raw": "schadete, hat geschadet",
+    "reason": "invalid_head",
+    "head": "schadete"
+  },
+  {
+    "raw": "hat geschafft",
+    "reason": "invalid_head",
+    "head": "hat geschafft"
+  },
+  {
+    "raw": "schaltete, hat geschaltet",
+    "reason": "invalid_head",
+    "head": "schaltete"
+  },
+  {
+    "raw": "schätzte, hat geschätztSchau mal! Da vorne ist noch ein Platz",
+    "reason": "invalid_head",
+    "head": "schätzte"
+  },
+  {
+    "raw": "frei.",
+    "reason": "invalid_head",
+    "head": "frei"
+  },
+  {
+    "raw": "Möchtest du beim Fußballspiel ",
+    "reason": "invalid_head",
+    "head": "Möchtest du beim Fußballspiel"
+  },
+  {
+    "raw": "schmeckte, ",
+    "reason": "invalid_head",
+    "head": "schmeckte"
+  },
+  {
+    "raw": "hat geschmeckt",
+    "reason": "invalid_head",
+    "head": "hat geschmeckt"
+  },
+  {
+    "raw": "schminkte, hat geschminkt",
+    "reason": "invalid_head",
+    "head": "schminkte"
+  },
+  {
+    "raw": "verschmutzt, ",
+    "reason": "invalid_head",
+    "head": "verschmutzt"
+  },
+  {
+    "raw": "verschmutzte, ",
+    "reason": "invalid_head",
+    "head": "verschmutzte"
+  },
+  {
+    "raw": "hat verschmutzt",
+    "reason": "invalid_head",
+    "head": "hat verschmutzt"
+  },
+  {
+    "raw": "schneite, es hat geschneit",
+    "reason": "invalid_head",
+    "head": "schneite"
+  },
+  {
+    "raw": "schneidet, schnitt, ",
+    "reason": "invalid_head",
+    "head": "schneidet"
+  },
+  {
+    "raw": "hat geschnittendas Schild, -er",
+    "reason": "invalid_head",
+    "head": "hat geschnittendas Schild"
+  },
+  {
+    "raw": "schimpfte, hat geschimpft",
+    "reason": "invalid_head",
+    "head": "schimpfte"
+  },
+  {
+    "raw": "hat geschlafen",
+    "reason": "invalid_head",
+    "head": "hat geschlafen"
+  },
+  {
+    "raw": "hat geschlagen",
+    "reason": "invalid_head",
+    "head": "hat geschlagen"
+  },
+  {
+    "raw": "(Schlag-)Rahm ",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "schloss, hat geschlossen7. Du kannst die Datei schließen. Ich bin",
+    "reason": "invalid_head",
+    "head": "schloss"
+  },
+  {
+    "raw": "fertig.",
+    "reason": "invalid_head",
+    "head": "fertig"
+  },
+  {
+    "raw": "schließlich habe ich den Job doch noch",
+    "reason": "invalid_head",
+    "head": "schließlich habe ich den Job doch noch"
+  },
+  {
+    "raw": "bekommen.",
+    "reason": "invalid_head",
+    "head": "bekommen"
+  },
+  {
+    "raw": "schließlich mein Freund.",
+    "reason": "invalid_head",
+    "head": "schließlich mein Freund"
+  },
+  {
+    "raw": "Schloss kaputt. ",
+    "reason": "invalid_head",
+    "head": "Schloss kaputt"
+  },
+  {
+    "raw": "besichtigt.",
+    "reason": "invalid_head",
+    "head": "besichtigt"
+  },
+  {
+    "raw": "klingelt an der Tür.",
+    "reason": "invalid_head",
+    "head": "klingelt an der Tür"
+  },
+  {
+    "raw": "hat geschrien",
+    "reason": "invalid_head",
+    "head": "hat geschrien"
+  },
+  {
+    "raw": "D: Klassenarbeit",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "schüttelte, hat geschüttelt",
+    "reason": "invalid_head",
+    "head": "schüttelte"
+  },
+  {
+    "raw": "schützte, hat geschütztschnell",
+    "reason": "invalid_head",
+    "head": "schützte"
+  },
+  {
+    "raw": "schrieb, hat geschrieben",
+    "reason": "invalid_head",
+    "head": "schrieb"
+  },
+  {
+    "raw": "sein, ist, war, ist gewesen",
+    "reason": "invalid_head",
+    "head": "sein"
+  },
+  {
+    "raw": "selbstverständlichder Schutz",
+    "reason": "invalid_head",
+    "head": "selbstverständlichder Schutz"
+  },
+  {
+    "raw": "Pilz",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "schwieg, hat geschwiegen",
+    "reason": "invalid_head",
+    "head": "schwieg"
+  },
+  {
+    "raw": "schwamm, ",
+    "reason": "invalid_head",
+    "head": "schwamm"
+  },
+  {
+    "raw": "ist geschwommen",
+    "reason": "invalid_head",
+    "head": "ist geschwommen"
+  },
+  {
+    "raw": "schwitzte, hat geschwitzt",
+    "reason": "invalid_head",
+    "head": "schwitzte"
+  },
+  {
+    "raw": "die Nord-/Ostsee ",
+    "reason": "invalid_head",
+    "head": "die Nord-"
+  },
+  {
+    "raw": "hat gesehen5. Sieh mal! Es schneit.",
+    "reason": "invalid_head",
+    "head": "hat gesehen"
+  },
+  {
+    "raw": "schnell nach dem Essen sehen.",
+    "reason": "invalid_head",
+    "head": "schnell nach dem Essen sehen"
+  },
+  {
+    "raw": "noch nicht. Mal sehen.",
+    "reason": "invalid_head",
+    "head": "noch nicht. Mal sehen"
+  },
+  {
+    "raw": "Welche Sehenswürdigkeiten gibt es",
+    "reason": "invalid_head",
+    "head": "Welche Sehenswürdigkeiten gibt es"
+  },
+  {
+    "raw": "hat gesiegt",
+    "reason": "invalid_head",
+    "head": "hat gesiegt"
+  },
+  {
+    "raw": "siezte, hat gesiezt",
+    "reason": "invalid_head",
+    "head": "siezte"
+  },
+  {
+    "raw": "ist gesunken",
+    "reason": "invalid_head",
+    "head": "ist gesunken"
+  },
+  {
+    "raw": "Brötchen; CH: Brötli",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "sendete/sandte, hat",
+    "reason": "invalid_head",
+    "head": "sendete"
+  },
+  {
+    "raw": "/ die Serviceangestellte, -",
+    "reason": "invalid_head",
+    "head": "/ die Serviceangestellte"
+  },
+  {
+    "raw": "n (CH) ¡Kellner; D, A:",
+    "reason": "invalid_head",
+    "head": "n"
+  },
+  {
+    "raw": "Ober",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "CH: Fauteuil",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "der Sessel, - (A) ¡D, CH:",
+    "reason": "duplicate_head",
+    "head": "der Sessel"
+  },
+  {
+    "raw": "Stuhl",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "hat gesetzt",
+    "reason": "invalid_head",
+    "head": "hat gesetzt"
+  },
+  {
+    "raw": "hat gesichertEs gibt keine sichtbaren Verletzungen.",
+    "reason": "invalid_head",
+    "head": "hat gesichert"
+  },
+  {
+    "raw": "Aber wir müssen das Bein trotzdem",
+    "reason": "invalid_head",
+    "head": "Aber wir müssen das Bein trotzdem"
+  },
+  {
+    "raw": "untersuchen.",
+    "reason": "invalid_head",
+    "head": "untersuchen"
+  },
+  {
+    "raw": "so viel/so viel wie",
+    "reason": "invalid_head",
+    "head": "so viel/so viel wie"
+  },
+  {
+    "raw": "sowohl … als auch",
+    "reason": "invalid_head",
+    "head": "sowohl … als auch"
+  },
+  {
+    "raw": "ist spazieren gegangen",
+    "reason": "invalid_head",
+    "head": "ist spazieren gegangen"
+  },
+  {
+    "raw": "speicherte, ",
+    "reason": "invalid_head",
+    "head": "speicherte"
+  },
+  {
+    "raw": "hat gespeichertdie Socke, -n",
+    "reason": "invalid_head",
+    "head": "hat gespeichertdie Socke"
+  },
+  {
+    "raw": "sollen, soll, sollte, hat",
+    "reason": "invalid_head",
+    "head": "sollen"
+  },
+  {
+    "raw": "hat gesorgt",
+    "reason": "invalid_head",
+    "head": "hat gesorgt"
+  },
+  {
+    "raw": "Urlaub mitgebracht.",
+    "reason": "invalid_head",
+    "head": "Urlaub mitgebracht"
+  },
+  {
+    "raw": "Soviel ich weiß, hat dieses Restaurant",
+    "reason": "invalid_head",
+    "head": "Soviel ich weiß"
+  },
+  {
+    "raw": "heute Ruhetag.",
+    "reason": "invalid_head",
+    "head": "heute Ruhetag"
+  },
+  {
+    "raw": "schlecht.",
+    "reason": "invalid_head",
+    "head": "schlecht"
+  },
+  {
+    "raw": "Willst du mir den Brief mitgeben? Ich",
+    "reason": "invalid_head",
+    "head": "Willst du mir den Brief mitgeben? Ich"
+  },
+  {
+    "raw": "gehe sowieso zur Post.",
+    "reason": "invalid_head",
+    "head": "gehe sowieso zur Post"
+  },
+  {
+    "raw": "Sowohl Sie als auch Ihre Frau müssen",
+    "reason": "invalid_head",
+    "head": "Sowohl Sie als auch Ihre Frau müssen"
+  },
+  {
+    "raw": "unterschreiben.",
+    "reason": "invalid_head",
+    "head": "unterschreiben"
+  },
+  {
+    "raw": "Ordination ",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "ist gesprungen",
+    "reason": "invalid_head",
+    "head": "ist gesprungen"
+  },
+  {
+    "raw": "hat gespült",
+    "reason": "invalid_head",
+    "head": "hat gespült"
+  },
+  {
+    "raw": "hat gespürt",
+    "reason": "invalid_head",
+    "head": "hat gespürt"
+  },
+  {
+    "raw": "stammte, hat gestammt",
+    "reason": "invalid_head",
+    "head": "stammte"
+  },
+  {
+    "raw": "ist gestartetSpeise-/-speise, -n",
+    "reason": "invalid_head",
+    "head": "ist gestartetSpeise-/-speise"
+  },
+  {
+    "raw": "hat gespielt",
+    "reason": "invalid_head",
+    "head": "hat gespielt"
+  },
+  {
+    "raw": "hat gesprochen3. Ich möchte nicht darüber sprechen.",
+    "reason": "invalid_head",
+    "head": "hat gesprochen"
+  },
+  {
+    "raw": "Abend im Fernsehen.",
+    "reason": "invalid_head",
+    "head": "Abend im Fernsehen"
+  },
+  {
+    "raw": "Frau Dr. Berger hat von 8 bis 12 Uhr",
+    "reason": "invalid_head",
+    "head": "Frau Dr. Berger hat von 8 bis 12 Uhr"
+  },
+  {
+    "raw": "ist immer wieder ins Wasser ",
+    "reason": "invalid_head",
+    "head": "ist immer wieder ins Wasser"
+  },
+  {
+    "raw": "gesprungen.",
+    "reason": "invalid_head",
+    "head": "gesprungen"
+  },
+  {
+    "raw": "3,40 m.",
+    "reason": "invalid_head",
+    "head": ""
+  },
+  {
+    "raw": "hat gestellt",
+    "reason": "invalid_head",
+    "head": "hat gestellt"
+  },
+  {
+    "raw": "Treppe",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "fand statt, ",
+    "reason": "invalid_head",
+    "head": "fand statt"
+  },
+  {
+    "raw": "hat stattgefunden",
+    "reason": "invalid_head",
+    "head": "hat stattgefunden"
+  },
+  {
+    "raw": "staubsaugte, ",
+    "reason": "invalid_head",
+    "head": "staubsaugte"
+  },
+  {
+    "raw": "hat gestaubsaugt",
+    "reason": "invalid_head",
+    "head": "hat gestaubsaugt"
+  },
+  {
+    "raw": "hat gestochen",
+    "reason": "invalid_head",
+    "head": "hat gestochen"
+  },
+  {
+    "raw": "hat gesteckt",
+    "reason": "invalid_head",
+    "head": "hat gesteckt"
+  },
+  {
+    "raw": "hat/ist gestanden",
+    "reason": "invalid_head",
+    "head": "hat/ist gestanden"
+  },
+  {
+    "raw": "hat gestohlen",
+    "reason": "invalid_head",
+    "head": "hat gestohlen"
+  },
+  {
+    "raw": "ist gestiegenDie Straße zu unserem Haus ist sehr",
+    "reason": "invalid_head",
+    "head": "ist gestiegen"
+  },
+  {
+    "raw": "steil.",
+    "reason": "invalid_head",
+    "head": "steil"
+  },
+  {
+    "raw": "hat gestreikt",
+    "reason": "invalid_head",
+    "head": "hat gestreikt"
+  },
+  {
+    "raw": "stritt, hat gestritten",
+    "reason": "invalid_head",
+    "head": "stritt"
+  },
+  {
+    "raw": "studierte, hat studiert",
+    "reason": "invalid_head",
+    "head": "studierte"
+  },
+  {
+    "raw": "stummdie Stimme, -n",
+    "reason": "invalid_head",
+    "head": "stummdie Stimme"
+  },
+  {
+    "raw": "hat gestimmt",
+    "reason": "invalid_head",
+    "head": "hat gestimmt"
+  },
+  {
+    "raw": "hat gestunken",
+    "reason": "invalid_head",
+    "head": "hat gestunken"
+  },
+  {
+    "raw": "hat gestoppt",
+    "reason": "invalid_head",
+    "head": "hat gestoppt"
+  },
+  {
+    "raw": "hat gestört",
+    "reason": "invalid_head",
+    "head": "hat gestört"
+  },
+  {
+    "raw": "hat gestoßen ",
+    "reason": "invalid_head",
+    "head": "hat gestoßen"
+  },
+  {
+    "raw": "die Straßenbahn, -en (D,",
+    "reason": "duplicate_head",
+    "head": "die Straßenbahn"
+  },
+  {
+    "raw": "A) ¡CH: Tram",
+    "reason": "invalid_head",
+    "head": "A)"
+  },
+  {
+    "raw": "85 WORTLISTEVS_03T",
+    "reason": "invalid_head",
+    "head": ""
+  },
+  {
+    "raw": "hat getankt",
+    "reason": "invalid_head",
+    "head": "hat getankt"
+  },
+  {
+    "raw": "hat getanzt",
+    "reason": "invalid_head",
+    "head": "hat getanzt"
+  },
+  {
+    "raw": "ist gestürzt",
+    "reason": "invalid_head",
+    "head": "ist gestürzt"
+  },
+  {
+    "raw": "hat gesucht",
+    "reason": "invalid_head",
+    "head": "hat gesucht"
+  },
+  {
+    "raw": "die Tabelle ein.",
+    "reason": "invalid_head",
+    "head": "die Tabelle ein"
+  },
+  {
+    "raw": "hat getestet",
+    "reason": "invalid_head",
+    "head": "hat getestet"
+  },
+  {
+    "raw": "ist/hat getaucht",
+    "reason": "invalid_head",
+    "head": "ist/hat getaucht"
+  },
+  {
+    "raw": "tauschte, hat getauscht",
+    "reason": "invalid_head",
+    "head": "tauschte"
+  },
+  {
+    "raw": "Tee ziehen lassen",
+    "reason": "invalid_head",
+    "head": "Tee ziehen lassen"
+  },
+  {
+    "raw": "hat geteilt",
+    "reason": "invalid_head",
+    "head": "hat geteilt"
+  },
+  {
+    "raw": "nahm teil, ",
+    "reason": "invalid_head",
+    "head": "nahm teil"
+  },
+  {
+    "raw": "hat teilgenommen",
+    "reason": "invalid_head",
+    "head": "hat teilgenommen"
+  },
+  {
+    "raw": "telefonierte, ",
+    "reason": "invalid_head",
+    "head": "telefonierte"
+  },
+  {
+    "raw": "hat telefoniert1. Darf ich bitte Ihr Telefon benutzen?",
+    "reason": "invalid_head",
+    "head": "hat telefoniert"
+  },
+  {
+    "raw": "hat getragen",
+    "reason": "invalid_head",
+    "head": "hat getragen"
+  },
+  {
+    "raw": "trainierte, hat trainiert",
+    "reason": "invalid_head",
+    "head": "trainierte"
+  },
+  {
+    "raw": "A: Straßenbahn",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "portiert, transportierte, ",
+    "reason": "invalid_head",
+    "head": "portiert"
+  },
+  {
+    "raw": "hat transportiert",
+    "reason": "invalid_head",
+    "head": "hat transportiert"
+  },
+  {
+    "raw": "hat geträumt",
+    "reason": "invalid_head",
+    "head": "hat geträumt"
+  },
+  {
+    "raw": "hat getroffen",
+    "reason": "invalid_head",
+    "head": "hat getroffen"
+  },
+  {
+    "raw": "trennte, hat getrennt",
+    "reason": "invalid_head",
+    "head": "trennte"
+  },
+  {
+    "raw": "getrennt lebendas Haustier, -e",
+    "reason": "invalid_head",
+    "head": "getrennt lebendas Haustier"
+  },
+  {
+    "raw": "radeiser ",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "Pfanne",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "ist bei uns Tradition.",
+    "reason": "invalid_head",
+    "head": "ist bei uns Tradition"
+  },
+  {
+    "raw": "U",
+    "reason": "invalid_head",
+    "head": ""
+  },
+  {
+    "raw": "die U-Bahn, -en",
+    "reason": "duplicate_head",
+    "head": "die U-Bahn"
+  },
+  {
+    "raw": "überfuhr, hat überfahren",
+    "reason": "invalid_head",
+    "head": "überfuhr"
+  },
+  {
+    "raw": "überholte, hat überholt",
+    "reason": "invalid_head",
+    "head": "überholte"
+  },
+  {
+    "raw": "überlegte, hat überlegtdie Treppe, -n (D, CH) ¡A:",
+    "reason": "invalid_head",
+    "head": "überlegte"
+  },
+  {
+    "raw": "Stiege",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "CH) ¡A: Stiegenhaus ",
+    "reason": "invalid_head",
+    "head": "CH)"
+  },
+  {
+    "raw": "hat/ist getreten",
+    "reason": "invalid_head",
+    "head": "hat/ist getreten"
+  },
+  {
+    "raw": "hat getrunken",
+    "reason": "invalid_head",
+    "head": "hat getrunken"
+  },
+  {
+    "raw": "trocknete, ",
+    "reason": "invalid_head",
+    "head": "trocknete"
+  },
+  {
+    "raw": "hat/ist getrocknet",
+    "reason": "invalid_head",
+    "head": "hat/ist getrocknet"
+  },
+  {
+    "raw": "Gehsteig (D, A) ",
+    "reason": "invalid_head",
+    "head": "Gehsteig (D"
+  },
+  {
+    "raw": "trotz",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "tun, tut, tat, hat getan",
+    "reason": "invalid_head",
+    "head": "tun"
+  },
+  {
+    "raw": "überzeugt, überzeugte, ",
+    "reason": "invalid_head",
+    "head": "überzeugt"
+  },
+  {
+    "raw": "hat überzeugt",
+    "reason": "invalid_head",
+    "head": "hat überzeugt"
+  },
+  {
+    "raw": "umarmte, hat umarmt",
+    "reason": "invalid_head",
+    "head": "umarmte"
+  },
+  {
+    "raw": "um … zu",
+    "reason": "invalid_head",
+    "head": "um … zu"
+  },
+  {
+    "raw": "um, drehte um, ",
+    "reason": "invalid_head",
+    "head": "um"
+  },
+  {
+    "raw": "hat umgedreht",
+    "reason": "invalid_head",
+    "head": "hat umgedreht"
+  },
+  {
+    "raw": "ging um, ist umgegangen",
+    "reason": "invalid_head",
+    "head": "ging um"
+  },
+  {
+    "raw": "übernachtete, ",
+    "reason": "invalid_head",
+    "head": "übernachtete"
+  },
+  {
+    "raw": "hat übernachtet",
+    "reason": "invalid_head",
+    "head": "hat übernachtet"
+  },
+  {
+    "raw": "übernahm, ",
+    "reason": "invalid_head",
+    "head": "übernahm"
+  },
+  {
+    "raw": "hat übernommen.",
+    "reason": "invalid_head",
+    "head": "hat übernommen"
+  },
+  {
+    "raw": "überprüfte, hat überprüft",
+    "reason": "invalid_head",
+    "head": "überprüfte"
+  },
+  {
+    "raw": "überquerte, hat überquert",
+    "reason": "invalid_head",
+    "head": "überquerte"
+  },
+  {
+    "raw": "überraschte, ",
+    "reason": "invalid_head",
+    "head": "überraschte"
+  },
+  {
+    "raw": "hat überrascht",
+    "reason": "invalid_head",
+    "head": "hat überrascht"
+  },
+  {
+    "raw": "überredete, hat überredet",
+    "reason": "invalid_head",
+    "head": "überredete"
+  },
+  {
+    "raw": "übersetzte, hat übersetzt",
+    "reason": "invalid_head",
+    "head": "übersetzte"
+  },
+  {
+    "raw": "über-",
+    "reason": "duplicate_head",
+    "head": "über"
+  },
+  {
+    "raw": "übertrieb, hat übertrieben",
+    "reason": "invalid_head",
+    "head": "übertrieb"
+  },
+  {
+    "raw": "überwies, hat überwiesen",
+    "reason": "invalid_head",
+    "head": "überwies"
+  },
+  {
+    "raw": "meine Entscheidung richtig ist.",
+    "reason": "invalid_head",
+    "head": "meine Entscheidung richtig ist"
+  },
+  {
+    "raw": "unter-",
+    "reason": "duplicate_head",
+    "head": "unter"
+  },
+  {
+    "raw": "unterbrach, ",
+    "reason": "invalid_head",
+    "head": "unterbrach"
+  },
+  {
+    "raw": "hat unterbrochen",
+    "reason": "invalid_head",
+    "head": "hat unterbrochen"
+  },
+  {
+    "raw": "hält, unterhielt, ",
+    "reason": "invalid_head",
+    "head": "hält"
+  },
+  {
+    "raw": "hat unterhalten",
+    "reason": "invalid_head",
+    "head": "hat unterhalten"
+  },
+  {
+    "raw": "unterließ, hat unterlassen",
+    "reason": "invalid_head",
+    "head": "unterließ"
+  },
+  {
+    "raw": "immt, unternahm, ",
+    "reason": "invalid_head",
+    "head": "immt"
+  },
+  {
+    "raw": "hat unternommen",
+    "reason": "invalid_head",
+    "head": "hat unternommen"
+  },
+  {
+    "raw": "unterrichtete, ",
+    "reason": "invalid_head",
+    "head": "unterrichtete"
+  },
+  {
+    "raw": "hat unterrichtet",
+    "reason": "invalid_head",
+    "head": "hat unterrichtet"
+  },
+  {
+    "raw": "scheidet, unterschied, ",
+    "reason": "invalid_head",
+    "head": "scheidet"
+  },
+  {
+    "raw": "hat unterschieden",
+    "reason": "invalid_head",
+    "head": "hat unterschieden"
+  },
+  {
+    "raw": "stieg um, ist umgestiegen",
+    "reason": "invalid_head",
+    "head": "stieg um"
+  },
+  {
+    "raw": "tauschte um, ",
+    "reason": "invalid_head",
+    "head": "tauschte um"
+  },
+  {
+    "raw": "hat umgetauscht",
+    "reason": "invalid_head",
+    "head": "hat umgetauscht"
+  },
+  {
+    "raw": "schmutzung, -en",
+    "reason": "invalid_head",
+    "head": "schmutzung"
+  },
+  {
+    "raw": "um, ist umgezogen",
+    "reason": "invalid_head",
+    "head": "um"
+  },
+  {
+    "raw": "um, zog sich um, hat sich",
+    "reason": "invalid_head",
+    "head": "um"
+  },
+  {
+    "raw": "unheimlichIn der Schule, die sie besucht, trägt",
+    "reason": "invalid_head",
+    "head": "unheimlichIn der Schule"
+  },
+  {
+    "raw": "man Uniformen.",
+    "reason": "invalid_head",
+    "head": "man Uniformen"
+  },
+  {
+    "raw": "91 WORTLISTEVS_03V",
+    "reason": "invalid_head",
+    "head": ""
+  },
+  {
+    "raw": "verabredet, verabredete, ",
+    "reason": "invalid_head",
+    "head": "verabredet"
+  },
+  {
+    "raw": "hat verabredet",
+    "reason": "invalid_head",
+    "head": "hat verabredet"
+  },
+  {
+    "raw": "verabschiedet, ",
+    "reason": "invalid_head",
+    "head": "verabschiedet"
+  },
+  {
+    "raw": "verabschiedete, ",
+    "reason": "invalid_head",
+    "head": "verabschiedete"
+  },
+  {
+    "raw": "hat verabschiedet",
+    "reason": "invalid_head",
+    "head": "hat verabschiedet"
+  },
+  {
+    "raw": "verändert, veränderte, ",
+    "reason": "invalid_head",
+    "head": "verändert"
+  },
+  {
+    "raw": "hat verändert",
+    "reason": "invalid_head",
+    "head": "hat verändert"
+  },
+  {
+    "raw": "verbessert, verbesserte,",
+    "reason": "invalid_head",
+    "head": "verbessert"
+  },
+  {
+    "raw": "hat verbessert",
+    "reason": "invalid_head",
+    "head": "hat verbessert"
+  },
+  {
+    "raw": "verbot, hat verboten",
+    "reason": "invalid_head",
+    "head": "verbot"
+  },
+  {
+    "raw": "verband, hat verbundenunterschiedlich",
+    "reason": "invalid_head",
+    "head": "verband"
+  },
+  {
+    "raw": "schreibt, unterschrieb, ",
+    "reason": "invalid_head",
+    "head": "schreibt"
+  },
+  {
+    "raw": "hat unterschrieben",
+    "reason": "invalid_head",
+    "head": "hat unterschrieben"
+  },
+  {
+    "raw": "icht, unterstrich, ",
+    "reason": "invalid_head",
+    "head": "icht"
+  },
+  {
+    "raw": "hat unterstrichen",
+    "reason": "invalid_head",
+    "head": "hat unterstrichen"
+  },
+  {
+    "raw": "unterstützte, ",
+    "reason": "invalid_head",
+    "head": "unterstützte"
+  },
+  {
+    "raw": "hat unterstützt",
+    "reason": "invalid_head",
+    "head": "hat unterstützt"
+  },
+  {
+    "raw": "untersuchte, ",
+    "reason": "invalid_head",
+    "head": "untersuchte"
+  },
+  {
+    "raw": "hat untersucht",
+    "reason": "invalid_head",
+    "head": "hat untersucht"
+  },
+  {
+    "raw": "Ferien",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "verursachte, ",
+    "reason": "invalid_head",
+    "head": "verursachte"
+  },
+  {
+    "raw": "hat verursacht",
+    "reason": "invalid_head",
+    "head": "hat verursacht"
+  },
+  {
+    "raw": "liebsten vegetarisch.",
+    "reason": "invalid_head",
+    "head": "liebsten vegetarisch"
+  },
+  {
+    "raw": "zur Arbeit.",
+    "reason": "invalid_head",
+    "head": "zur Arbeit"
+  },
+  {
+    "raw": "vergrößerte, ",
+    "reason": "invalid_head",
+    "head": "vergrößerte"
+  },
+  {
+    "raw": "hat vergrößert",
+    "reason": "invalid_head",
+    "head": "hat vergrößert"
+  },
+  {
+    "raw": "verhaftete, hat verhaftet",
+    "reason": "invalid_head",
+    "head": "verhaftete"
+  },
+  {
+    "raw": "sich, verhielt sich, ",
+    "reason": "invalid_head",
+    "head": "sich"
+  },
+  {
+    "raw": "hat sich verhalten",
+    "reason": "invalid_head",
+    "head": "hat sich verhalten"
+  },
+  {
+    "raw": "verhinderte, ",
+    "reason": "invalid_head",
+    "head": "verhinderte"
+  },
+  {
+    "raw": "hat verhindert",
+    "reason": "invalid_head",
+    "head": "hat verhindert"
+  },
+  {
+    "raw": "verkaufte, hat verkauft",
+    "reason": "invalid_head",
+    "head": "verkaufte"
+  },
+  {
+    "raw": "verlangte, hat verlangt",
+    "reason": "invalid_head",
+    "head": "verlangte"
+  },
+  {
+    "raw": "verlängerte, ",
+    "reason": "invalid_head",
+    "head": "verlängerte"
+  },
+  {
+    "raw": "hat verlängert",
+    "reason": "invalid_head",
+    "head": "hat verlängert"
+  },
+  {
+    "raw": "verließ, hat verlassendie Verbindung, -en",
+    "reason": "invalid_head",
+    "head": "verließ"
+  },
+  {
+    "raw": "verbrauchte, ",
+    "reason": "invalid_head",
+    "head": "verbrauchte"
+  },
+  {
+    "raw": "hat verbraucht",
+    "reason": "invalid_head",
+    "head": "hat verbraucht"
+  },
+  {
+    "raw": "verbrennt, verbrannte,",
+    "reason": "invalid_head",
+    "head": "verbrennt"
+  },
+  {
+    "raw": "hat verbrannt",
+    "reason": "invalid_head",
+    "head": "hat verbrannt"
+  },
+  {
+    "raw": "verbrachte, hat verbracht",
+    "reason": "invalid_head",
+    "head": "verbrachte"
+  },
+  {
+    "raw": "verdiente, hat verdient",
+    "reason": "invalid_head",
+    "head": "verdiente"
+  },
+  {
+    "raw": "vereinbarte, ",
+    "reason": "invalid_head",
+    "head": "vereinbarte"
+  },
+  {
+    "raw": "hat vereinbart",
+    "reason": "invalid_head",
+    "head": "hat vereinbart"
+  },
+  {
+    "raw": "vergaß, hat vergessen",
+    "reason": "invalid_head",
+    "head": "vergaß"
+  },
+  {
+    "raw": "verglich, hat verglichen",
+    "reason": "invalid_head",
+    "head": "verglich"
+  },
+  {
+    "raw": "sich, ",
+    "reason": "invalid_head",
+    "head": "sich"
+  },
+  {
+    "raw": "vergnügte sich, ",
+    "reason": "invalid_head",
+    "head": "vergnügte sich"
+  },
+  {
+    "raw": "hat sich vergnügt1. Es ist ein Vergnügen, den Kindern",
+    "reason": "invalid_head",
+    "head": "hat sich vergnügt"
+  },
+  {
+    "raw": "beim Spielen zuzusehen.",
+    "reason": "invalid_head",
+    "head": "beim Spielen zuzusehen"
+  },
+  {
+    "raw": "verpflegte, hat verpflegt",
+    "reason": "invalid_head",
+    "head": "verpflegte"
+  },
+  {
+    "raw": "hat verraten",
+    "reason": "invalid_head",
+    "head": "hat verraten"
+  },
+  {
+    "raw": "verreiste, ist verreist",
+    "reason": "invalid_head",
+    "head": "verreiste"
+  },
+  {
+    "raw": "versäumte, hat versäumt",
+    "reason": "invalid_head",
+    "head": "versäumte"
+  },
+  {
+    "raw": "verschob, hat verschoben",
+    "reason": "invalid_head",
+    "head": "verschob"
+  },
+  {
+    "raw": "verschrieb, ",
+    "reason": "invalid_head",
+    "head": "verschrieb"
+  },
+  {
+    "raw": "hat verschrieben",
+    "reason": "invalid_head",
+    "head": "hat verschrieben"
+  },
+  {
+    "raw": "verschwindet, ",
+    "reason": "invalid_head",
+    "head": "verschwindet"
+  },
+  {
+    "raw": "verschwand, ",
+    "reason": "invalid_head",
+    "head": "verschwand"
+  },
+  {
+    "raw": "ist verschwunden",
+    "reason": "invalid_head",
+    "head": "ist verschwunden"
+  },
+  {
+    "raw": "versicherte, ",
+    "reason": "invalid_head",
+    "head": "versicherte"
+  },
+  {
+    "raw": "hat versichert",
+    "reason": "invalid_head",
+    "head": "hat versichert"
+  },
+  {
+    "raw": "(D) ¡A: e-card ",
+    "reason": "invalid_head",
+    "head": "(D)"
+  },
+  {
+    "raw": "versprach, ",
+    "reason": "invalid_head",
+    "head": "versprach"
+  },
+  {
+    "raw": "hat versprochen",
+    "reason": "invalid_head",
+    "head": "hat versprochen"
+  },
+  {
+    "raw": "verständlichsich verlaufen, ",
+    "reason": "invalid_head",
+    "head": "verständlichsich verlaufen"
+  },
+  {
+    "raw": "verläuft sich, verlief sich, ",
+    "reason": "invalid_head",
+    "head": "verläuft sich"
+  },
+  {
+    "raw": "hat sich verlaufen",
+    "reason": "invalid_head",
+    "head": "hat sich verlaufen"
+  },
+  {
+    "raw": "verletzte, hat verletzt",
+    "reason": "invalid_head",
+    "head": "verletzte"
+  },
+  {
+    "raw": "sich, verliebte sich, ",
+    "reason": "invalid_head",
+    "head": "sich"
+  },
+  {
+    "raw": "hat sich verliebt",
+    "reason": "invalid_head",
+    "head": "hat sich verliebt"
+  },
+  {
+    "raw": "hat verloren",
+    "reason": "invalid_head",
+    "head": "hat verloren"
+  },
+  {
+    "raw": "vermied, hat vermieden",
+    "reason": "invalid_head",
+    "head": "vermied"
+  },
+  {
+    "raw": "mietete, hat vermietet",
+    "reason": "invalid_head",
+    "head": "mietete"
+  },
+  {
+    "raw": "vermisste, hat vermisst",
+    "reason": "invalid_head",
+    "head": "vermisste"
+  },
+  {
+    "raw": "vermutete, hat vermutet",
+    "reason": "invalid_head",
+    "head": "vermutete"
+  },
+  {
+    "raw": "verpackte, hat verpackt",
+    "reason": "invalid_head",
+    "head": "verpackte"
+  },
+  {
+    "raw": "verpasste, hat verpasstWir werden hier sehr gut mit Essen",
+    "reason": "invalid_head",
+    "head": "verpasste"
+  },
+  {
+    "raw": "verpflegt.",
+    "reason": "invalid_head",
+    "head": "verpflegt"
+  },
+  {
+    "raw": "Sie sind verpflichtet, den Unfall zu",
+    "reason": "invalid_head",
+    "head": "Sie sind verpflichtet"
+  },
+  {
+    "raw": "melden.",
+    "reason": "invalid_head",
+    "head": "melden"
+  },
+  {
+    "raw": "ist.",
+    "reason": "invalid_head",
+    "head": "ist"
+  },
+  {
+    "raw": "Frau Dr. Müller ist zurzeit verreist.",
+    "reason": "invalid_head",
+    "head": "Frau Dr. Müller ist zurzeit verreist"
+  },
+  {
+    "raw": "verwendete, hat verwen-",
+    "reason": "invalid_head",
+    "head": "verwendete"
+  },
+  {
+    "raw": "verzieh, hat verziehen",
+    "reason": "invalid_head",
+    "head": "verzieh"
+  },
+  {
+    "raw": "verzichtete, hat verzichtet",
+    "reason": "invalid_head",
+    "head": "verzichtete"
+  },
+  {
+    "raw": "Quartier ",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "vondas Verständnis",
+    "reason": "invalid_head",
+    "head": "vondas Verständnis"
+  },
+  {
+    "raw": "versteckt, versteckte, ",
+    "reason": "invalid_head",
+    "head": "versteckt"
+  },
+  {
+    "raw": "hat versteckt",
+    "reason": "invalid_head",
+    "head": "hat versteckt"
+  },
+  {
+    "raw": "verstand, hat verstanden",
+    "reason": "invalid_head",
+    "head": "verstand"
+  },
+  {
+    "raw": "versuchte, hat versucht",
+    "reason": "invalid_head",
+    "head": "versuchte"
+  },
+  {
+    "raw": "verteilte, hat verteilt",
+    "reason": "invalid_head",
+    "head": "verteilte"
+  },
+  {
+    "raw": "vertraute, hat vertraut",
+    "reason": "invalid_head",
+    "head": "vertraute"
+  },
+  {
+    "raw": "hat vertreten",
+    "reason": "invalid_head",
+    "head": "hat vertreten"
+  },
+  {
+    "raw": "verurteilte, hat verurteilt",
+    "reason": "invalid_head",
+    "head": "verurteilte"
+  },
+  {
+    "raw": "verwechselte, ",
+    "reason": "invalid_head",
+    "head": "verwechselte"
+  },
+  {
+    "raw": "hat verwechseltDieses Wort wird oft verwendet.",
+    "reason": "invalid_head",
+    "head": "hat verwechseltDieses Wort wird oft verwendet"
+  },
+  {
+    "raw": "las vor, hat vorgelesen",
+    "reason": "invalid_head",
+    "head": "las vor"
+  },
+  {
+    "raw": "vorn, vorne",
+    "reason": "invalid_head",
+    "head": "vorn"
+  },
+  {
+    "raw": "der Vorort, -e",
+    "reason": "duplicate_head",
+    "head": "der Vorort"
+  },
+  {
+    "raw": "schlug vor, ",
+    "reason": "invalid_head",
+    "head": "schlug vor"
+  },
+  {
+    "raw": "hat vorgeschlagen",
+    "reason": "invalid_head",
+    "head": "hat vorgeschlagen"
+  },
+  {
+    "raw": "stellte vor, ",
+    "reason": "invalid_head",
+    "head": "stellte vor"
+  },
+  {
+    "raw": "hat vorgestellt",
+    "reason": "invalid_head",
+    "head": "hat vorgestellt"
+  },
+  {
+    "raw": "-e",
+    "reason": "invalid_head",
+    "head": ""
+  },
+  {
+    "raw": "bereitet vor, bereitete vor,",
+    "reason": "invalid_head",
+    "head": "bereitet vor"
+  },
+  {
+    "raw": "hat vorbereitet",
+    "reason": "invalid_head",
+    "head": "hat vorbereitet"
+  },
+  {
+    "raw": "hatte vor, hat vorgehabt",
+    "reason": "invalid_head",
+    "head": "hatte vor"
+  },
+  {
+    "raw": "kam vor, ",
+    "reason": "invalid_head",
+    "head": "kam vor"
+  },
+  {
+    "raw": "ist vorgekommen1. Ich habe noch keine Wohnung. Ich",
+    "reason": "invalid_head",
+    "head": "ist vorgekommen"
+  },
+  {
+    "raw": "wohne vorläufig bei einem Freund.",
+    "reason": "invalid_head",
+    "head": "wohne vorläufig bei einem Freund"
+  },
+  {
+    "raw": "hat gewarnt",
+    "reason": "invalid_head",
+    "head": "hat gewarnt"
+  },
+  {
+    "raw": "hat gewartet",
+    "reason": "invalid_head",
+    "head": "hat gewartet"
+  },
+  {
+    "raw": "was für ein-",
+    "reason": "invalid_head",
+    "head": "was für ein"
+  },
+  {
+    "raw": "wusch, hat gewaschen",
+    "reason": "invalid_head",
+    "head": "wusch"
+  },
+  {
+    "raw": "wechselte, hat gewechselt",
+    "reason": "invalid_head",
+    "head": "wechselte"
+  },
+  {
+    "raw": "hat geweckt",
+    "reason": "invalid_head",
+    "head": "hat geweckt"
+  },
+  {
+    "raw": "ist gewachsen",
+    "reason": "invalid_head",
+    "head": "ist gewachsen"
+  },
+  {
+    "raw": "hat gewählt",
+    "reason": "invalid_head",
+    "head": "hat gewählt"
+  },
+  {
+    "raw": "wanderte, ist gewandert",
+    "reason": "invalid_head",
+    "head": "wanderte"
+  },
+  {
+    "raw": "wendete, hat gewendet ",
+    "reason": "invalid_head",
+    "head": "wendete"
+  },
+  {
+    "raw": "ist geworden",
+    "reason": "invalid_head",
+    "head": "ist geworden"
+  },
+  {
+    "raw": "hat geworfen",
+    "reason": "invalid_head",
+    "head": "hat geworfen"
+  },
+  {
+    "raw": "weshalbweder … noch",
+    "reason": "invalid_head",
+    "head": "weshalbweder … noch"
+  },
+  {
+    "raw": "wehtun, tut weh, tat weh,",
+    "reason": "invalid_head",
+    "head": "wehtun"
+  },
+  {
+    "raw": "hat wehgetan",
+    "reason": "invalid_head",
+    "head": "hat wehgetan"
+  },
+  {
+    "raw": "weigerte sich, ",
+    "reason": "invalid_head",
+    "head": "weigerte sich"
+  },
+  {
+    "raw": "hat sich geweigert",
+    "reason": "invalid_head",
+    "head": "hat sich geweigert"
+  },
+  {
+    "raw": "hat geweint",
+    "reason": "invalid_head",
+    "head": "hat geweint"
+  },
+  {
+    "raw": "-weise",
+    "reason": "invalid_head",
+    "head": ""
+  },
+  {
+    "raw": "welcher, welche, welches",
+    "reason": "invalid_head",
+    "head": "welcher"
+  },
+  {
+    "raw": "weltweiten Markt.",
+    "reason": "invalid_head",
+    "head": "weltweiten Markt"
+  },
+  {
+    "raw": "angeboten.",
+    "reason": "invalid_head",
+    "head": "angeboten"
+  },
+  {
+    "raw": "Sie müssen zurückfahren, aber hier",
+    "reason": "invalid_head",
+    "head": "Sie müssen zurückfahren"
+  },
+  {
+    "raw": "dürfen Sie nicht wenden.",
+    "reason": "invalid_head",
+    "head": "dürfen Sie nicht wenden"
+  },
+  {
+    "raw": "Ich habe keinen Hunger. – Ach, essen",
+    "reason": "invalid_head",
+    "head": "Ich habe keinen Hunger. – Ach"
+  },
+  {
+    "raw": "98 WORTLISTEVS_03wie viel(e)",
+    "reason": "invalid_head",
+    "head": "wie viel(e)"
+  },
+  {
+    "raw": "hat gewinkt",
+    "reason": "invalid_head",
+    "head": "hat gewinkt"
+  },
+  {
+    "raw": "hat gewirkt",
+    "reason": "invalid_head",
+    "head": "hat gewirkt"
+  },
+  {
+    "raw": "hat gewusst",
+    "reason": "invalid_head",
+    "head": "hat gewusst"
+  },
+  {
+    "raw": "wohinder Wettbewerb, -e",
+    "reason": "invalid_head",
+    "head": "wohinder Wettbewerb"
+  },
+  {
+    "raw": "hat gewettet",
+    "reason": "invalid_head",
+    "head": "hat gewettet"
+  },
+  {
+    "raw": "widerspricht, ",
+    "reason": "invalid_head",
+    "head": "widerspricht"
+  },
+  {
+    "raw": "widersprach, ",
+    "reason": "invalid_head",
+    "head": "widersprach"
+  },
+  {
+    "raw": "hat widersprochen",
+    "reason": "invalid_head",
+    "head": "hat widersprochen"
+  },
+  {
+    "raw": "wiederholte, ",
+    "reason": "invalid_head",
+    "head": "wiederholte"
+  },
+  {
+    "raw": "hat wiederholt",
+    "reason": "invalid_head",
+    "head": "hat wiederholt"
+  },
+  {
+    "raw": "hat gewogen",
+    "reason": "invalid_head",
+    "head": "hat gewogen"
+  },
+  {
+    "raw": "Herzlich willkommen in Köln.",
+    "reason": "invalid_head",
+    "head": "Herzlich willkommen in Köln"
+  },
+  {
+    "raw": "wundert sich, ",
+    "reason": "invalid_head",
+    "head": "wundert sich"
+  },
+  {
+    "raw": "wunderte sich, ",
+    "reason": "invalid_head",
+    "head": "wunderte sich"
+  },
+  {
+    "raw": "hat sich gewundert",
+    "reason": "invalid_head",
+    "head": "hat sich gewundert"
+  },
+  {
+    "raw": "wünschte, hat gewünscht",
+    "reason": "invalid_head",
+    "head": "wünschte"
+  },
+  {
+    "raw": "Z",
+    "reason": "invalid_head",
+    "head": ""
+  },
+  {
+    "raw": "hat gezahlt",
+    "reason": "invalid_head",
+    "head": "hat gezahlt"
+  },
+  {
+    "raw": "hat gezählt",
+    "reason": "invalid_head",
+    "head": "hat gezählt"
+  },
+  {
+    "raw": "hat gewohnt",
+    "reason": "invalid_head",
+    "head": "hat gewohnt"
+  },
+  {
+    "raw": "der Wohnort, -e",
+    "reason": "duplicate_head",
+    "head": "der Wohnort"
+  },
+  {
+    "raw": "wollen, will, wollte, ",
+    "reason": "invalid_head",
+    "head": "wollen"
+  },
+  {
+    "raw": "hat gewollt ",
+    "reason": "invalid_head",
+    "head": "hat gewollt"
+  },
+  {
+    "raw": "(hat wollen als",
+    "reason": "invalid_head",
+    "head": "(hat wollen als"
+  },
+  {
+    "raw": "Modalverb)",
+    "reason": "duplicate_head",
+    "head": "Modalverb)"
+  },
+  {
+    "raw": "das Wort, -e",
+    "reason": "duplicate_head",
+    "head": "das Wort"
+  },
+  {
+    "raw": "war wunderschön.",
+    "reason": "invalid_head",
+    "head": "war wunderschön"
+  },
+  {
+    "raw": "gekauft.",
+    "reason": "invalid_head",
+    "head": "gekauft"
+  },
+  {
+    "raw": "hier so günstig ist.",
+    "reason": "invalid_head",
+    "head": "hier so günstig ist"
+  },
+  {
+    "raw": "früh aus der Schule kommst. Was ist",
+    "reason": "invalid_head",
+    "head": "früh aus der Schule kommst. Was ist"
+  },
+  {
+    "raw": "hat/ist gezogen",
+    "reason": "invalid_head",
+    "head": "hat/ist gezogen"
+  },
+  {
+    "raw": "sonenstand; D, A: Fami-",
+    "reason": "invalid_head",
+    "head": "sonenstand; D"
+  },
+  {
+    "raw": "bereitete zu, ",
+    "reason": "invalid_head",
+    "head": "bereitete zu"
+  },
+  {
+    "raw": "hat zubereitet",
+    "reason": "invalid_head",
+    "head": "hat zubereitet"
+  },
+  {
+    "raw": "zeichnete, hat gezeichnet",
+    "reason": "invalid_head",
+    "head": "zeichnete"
+  },
+  {
+    "raw": "hat gezeigt",
+    "reason": "invalid_head",
+    "head": "hat gezeigt"
+  },
+  {
+    "raw": "hat gezeltet",
+    "reason": "invalid_head",
+    "head": "hat gezeltet"
+  },
+  {
+    "raw": "zerstörte, hat zerstört",
+    "reason": "invalid_head",
+    "head": "zerstörte"
+  },
+  {
+    "raw": "bekommen Sie ein Zeugnis.",
+    "reason": "invalid_head",
+    "head": "bekommen Sie ein Zeugnis"
+  },
+  {
+    "raw": "Hamburg gezogen.",
+    "reason": "invalid_head",
+    "head": "Hamburg gezogen"
+  },
+  {
+    "raw": "ichholz; A: Zünder",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "nahm zu, ",
+    "reason": "invalid_head",
+    "head": "nahm zu"
+  },
+  {
+    "raw": "hat zugenommen",
+    "reason": "invalid_head",
+    "head": "hat zugenommen"
+  },
+  {
+    "raw": "kommt zurecht, ",
+    "reason": "invalid_head",
+    "head": "kommt zurecht"
+  },
+  {
+    "raw": "kam zurecht, ",
+    "reason": "invalid_head",
+    "head": "kam zurecht"
+  },
+  {
+    "raw": "ist zurechtgekommen",
+    "reason": "invalid_head",
+    "head": "ist zurechtgekommen"
+  },
+  {
+    "raw": "zurzeit",
+    "reason": "duplicate_head",
+    "head": "zurzeit"
+  },
+  {
+    "raw": "hat zugesagt",
+    "reason": "invalid_head",
+    "head": "hat zugesagt"
+  },
+  {
+    "raw": "fasst zusammen, ",
+    "reason": "invalid_head",
+    "head": "fasst zusammen"
+  },
+  {
+    "raw": "fasste zusammen, ",
+    "reason": "invalid_head",
+    "head": "fasste zusammen"
+  },
+  {
+    "raw": "hat zusammengefasst",
+    "reason": "invalid_head",
+    "head": "hat zusammengefasst"
+  },
+  {
+    "raw": "zuschauen, schaut zu,",
+    "reason": "duplicate_head",
+    "head": "zuschauen"
+  },
+  {
+    "raw": "schaute zu, ",
+    "reason": "invalid_head",
+    "head": "schaute zu"
+  },
+  {
+    "raw": "hat zugeschaut",
+    "reason": "invalid_head",
+    "head": "hat zugeschaut"
+  },
+  {
+    "raw": "ist zugegangen",
+    "reason": "invalid_head",
+    "head": "ist zugegangen"
+  },
+  {
+    "raw": "hörte zu, hat zugehört",
+    "reason": "invalid_head",
+    "head": "hörte zu"
+  },
+  {
+    "raw": "der Zuhörer, -",
+    "reason": "duplicate_head",
+    "head": "der Zuhörer"
+  },
+  {
+    "raw": "machte zu, hat zugemacht",
+    "reason": "invalid_head",
+    "head": "machte zu"
+  },
+  {
+    "raw": "zweifelte, hat gezweifelt",
+    "reason": "invalid_head",
+    "head": "zweifelte"
+  },
+  {
+    "raw": "zwang, hat gezwungen",
+    "reason": "invalid_head",
+    "head": "zwang"
+  },
+  {
+    "raw": "zwischenzu sein, ist zu, war zu, ist",
+    "reason": "invalid_head",
+    "head": "zwischenzu sein"
+  },
+  {
+    "raw": "zu gewesen",
+    "reason": "invalid_head",
+    "head": "zu gewesen"
+  },
+  {
+    "raw": "stimmte zu, ",
+    "reason": "invalid_head",
+    "head": "stimmte zu"
+  },
+  {
+    "raw": "hat zugestimmt",
+    "reason": "invalid_head",
+    "head": "hat zugestimmt"
+  },
+  {
+    "raw": "(CH) ¡D: Imbiss; A: Jause",
+    "reason": "invalid_head",
+    "head": "(CH)"
+  },
+  {
+    "raw": "zwarIch glaube, es hat keinen Zweck, sich",
+    "reason": "regional_alias"
+  },
+  {
+    "raw": "zu bewerben. Der Job ist sicher schon",
+    "reason": "invalid_head",
+    "head": "zu bewerben. Der Job ist sicher schon"
+  },
+  {
+    "raw": "weg.",
+    "reason": "invalid_head",
+    "head": "weg"
+  },
+  {
+    "raw": "Ich zweifle nicht daran, dass Sie recht",
+    "reason": "invalid_head",
+    "head": "Ich zweifle nicht daran"
+  },
+  {
+    "raw": "haben.",
+    "reason": "invalid_head",
+    "head": "haben"
+  },
+  {
+    "raw": "Felix Brandl  |  München6  B1_Wortliste_0 4",
+    "reason": "invalid_head",
+    "head": "Felix Brandl | München6 B1_Wortliste_0 4"
+  },
+  {
+    "raw": "Goethe-Institut e.V. ",
+    "reason": "invalid_head",
+    "head": "Goethe-Institut e.V"
+  },
+  {
+    "raw": "Dachauer Straße 122 ",
+    "reason": "invalid_head",
+    "head": "Dachauer Straße 122"
+  }
+]
